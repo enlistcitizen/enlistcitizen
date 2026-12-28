@@ -1,0 +1,73 @@
+---
+layout: page
+title: "Star Citizen Referral Recruits"
+description: "Forgot which Star Citizen referral code you used? Find your RSI dossier name among the prospects and recruits of Enlist Citizen."
+code_in_preview: true
+share_card: star-citizen-referral-recruits
+last_changed: "2026-12-27"
+schema: WebPage
+head: referral-recruits-head.html
+---
+<section id="referral-recruits" class="roll band dark wide">
+  <div class="land story">
+    <div class="back">{% include picture.html name="mole-crew" sizes="max(100vw, 234vh)" load="first" %}</div>
+    <div class="chapter">
+      <h1 class="t1"><strong>Star Citizen <span class="hi">Referral Recruits</span></strong></h1>
+      <div class="text">
+        <h2>Who is on this list?</h2>
+        <p>I am <a href="https://robertsspaceindustries.com/en/citizens/DirectorGunner" target="_blank" rel="nofollow noopener">DirectorGunner</a>, and these are the players who signed up for Star Citizen with my referral code, <a href="{{ site.enlist }}" target="_blank" rel="nofollow noopener">{{ site.code }}</a>. Prospects have made an account but have not bought the game yet. Recruits have bought the game. If your name is under Prospects, buying the game makes you a recruit.</p>
+        <p>Every name on this list is an RSI profile dossier name. That is the name at the end of a profile URL, like robertsspaceindustries.com/en/citizens/<wbr>DirectorGunner. Display names are not listed, because they are easy to change.</p>
+        <p>Many players forget which referral code they used. If you find your dossier name here, you used mine, and it comes with <a href="/#advantages">extra benefits</a>.</p>
+        <p><a class="btn" href="#referral-list">Find your name</a></p>
+        <h2>How current is it?</h2>
+        <p>This list is static. I made it with <a href="https://citizendata.download/" target="_blank" rel="noopener">citizendata.download</a>, a free tool I built that backs up your Star Citizen account data to a file on your device. I update the list at random, after I do a new run, so a new name may be missing for a while.</p>
+      </div>
+    </div>
+  </div>
+  <div class="land story">
+    <div class="back">{% include picture.html name="star-citizen-guides" sizes="max(100vw, 186vh)" %}</div>
+    <div class="chapter">
+      <div class="text">
+        <h2>Asking for club access</h2>
+        <p>If you ask for access to <a href="{{ site.club_org }}" target="_blank" rel="nofollow noopener">the club</a>, your RSI profile dossier name will be checked against my live list on the RSI website, not against this page. When a player changes their name, the live list changes too. Taking an abandoned name from this page will not get you into the club.</p>
+        <h2>Losing your membership</h2>
+        <p>Your club membership may be revoked if we find out that your account was bought on the black market. It will also be revoked if you break the terms of Cloud Imperium Games (CIG), or my number one rule:</p>
+        <p class="rule-one">Don’t be an asshole.</p>
+        <p><a href="{{ site.test_org }}" target="_blank" rel="nofollow noopener">TEST Squadron</a> has the same number one rule.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="referral-list" class="lists band dark wide" aria-label="Prospects and recruits">
+  <div class="back still">{% include picture.html name="rsi-polaris-2" sizes="max(100vw, 178vh)" %}</div>
+  <div class="in">
+    <div class="sides" role="tablist" aria-label="Lists" hidden>
+      {% for list in site.data.referrals.lists %}
+      <button type="button" role="tab" id="{{ list.id }}" aria-controls="{{ list.id }}-names" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}"{% unless forloop.first %} tabindex="-1"{% endunless %}><span class="value">{{ list.total }}</span> <span class="t2">{{ list.name }}</span></button>
+      {% endfor %}
+    </div>
+    <div class="finder" hidden>
+      <label for="player">Search dossier names</label>
+      <input type="search" id="player" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <output for="player"></output>
+      <div class="letters" role="group" aria-label="First letter"></div>
+    </div>
+    {% for list in site.data.referrals.lists %}
+    <div role="tabpanel" id="{{ list.id }}-names" aria-labelledby="{{ list.id }}">
+      <h2 class="t2 whose"><span class="value">{{ list.total }}</span> {{ list.name }}</h2>
+      {% for part in list.letters %}
+      <div class="letter" data-letter="{{ part.letter }}">
+        <h3>{{ part.letter }}</h3>
+        <ul class="names">
+          {% for group in part.groups %}
+          {% for name in group.names %}<li{% if forloop.first %} data-start="{{ group.start }}"{% endif %}><a href="https://robertsspaceindustries.com/en/citizens/{{ name }}">{{ name }}</a></li>{% endfor %}
+          {% endfor %}
+        </ul>
+      </div>
+      {% endfor %}
+    </div>
+    {% endfor %}
+  </div>
+</section>
+{% include organizations.html %}
+{% include contact.html %}

@@ -1,0 +1,1139 @@
+lists:
+  - id: prospects
+    name: Prospects
+    total: "3,826"
+    letters:
+      - letter: "#"
+        groups:
+          - { start: "01", names: ["01-1y"] }
+          - { start: "0c", names: ["0ctopussycat085"] }
+          - { start: "0i", names: ["0iSAf0"] }
+          - { start: "14", names: ["141Ghost1411"] }
+          - { start: "1n", names: ["1NightVision1"] }
+          - { start: "1w", names: ["1WISE1"] }
+          - { start: "2-", names: ["2-Alpha"] }
+          - { start: "22", names: ["2274254"] }
+          - { start: "24", names: ["2411891"] }
+          - { start: "25", names: ["2504123", "2509640", "2596375"] }
+          - { start: "27", names: ["2728106"] }
+          - { start: "2_", names: ["2_Crows"] }
+          - { start: "32", names: ["32claw"] }
+          - { start: "38", names: ["3880195"] }
+          - { start: "39", names: ["3958966"] }
+          - { start: "3l", names: ["3lect"] }
+          - { start: "3x", names: ["3XD3"] }
+          - { start: "41", names: ["4136249", "415-Daemon"] }
+          - { start: "42", names: ["42069x"] }
+          - { start: "45", names: ["4560394750974320921"] }
+          - { start: "47", names: ["4798490"] }
+          - { start: "48", names: ["4813351", "4828721", "4838015", "4856273", "4870223", "4891819"] }
+          - { start: "49", names: ["4910871"] }
+          - { start: "4g", names: ["4godallglory"] }
+          - { start: "4r", names: ["4RASS"] }
+          - { start: "52", names: ["5226720", "5245-Smelly"] }
+          - { start: "53", names: ["535353"] }
+          - { start: "55", names: ["5525543"] }
+          - { start: "5t", names: ["5trings"] }
+          - { start: "65", names: ["657-457"] }
+          - { start: "6a", names: ["6asec"] }
+          - { start: "6r", names: ["6RaVz6"] }
+          - { start: "70", names: ["70053"] }
+          - { start: "76", names: ["762x51"] }
+          - { start: "78", names: ["781CGC187"] }
+          - { start: "99", names: ["99xDizze"] }
+          - { start: "9t", names: ["9T0es"] }
+      - letter: "A"
+        groups:
+          - { start: "A1", names: ["A10revelations58", "A1_OTS", "A1sek"] }
+          - { start: "A_", names: ["a_noob_plays"] }
+          - { start: "Aa", names: ["Aachoo2k", "AARENN", "AaronCD", "aasdfggre"] }
+          - { start: "Ab", names: ["abenek", "AboutCloud", "abowlapuddin", "abracadus", "Abrazan", "AbsolutelyOblivious", "Absurdian", "ABusyMiracle", "Abyron", "Abyss_Hunter", "abz_GODO"] }
+          - { start: "Ac", names: ["AceTheBountyHunter", "Ackermann56", "ACOI", "Acrellanc"] }
+          - { start: "Ad", names: ["adamekx77", "AdamElite15", "Adder1812", "Addrek", "ADELIOMORRIETA", "AdeptBarrel", "AdeptStat", "Admiral_Acererak", "Admiral_StyX", "AdmiralAlmas", "AdmiralHoney", "admma", "AdmOP", "AdvisoryLabs"] }
+          - { start: "Ae", names: ["Aet1us"] }
+          - { start: "Af", names: ["AFK_Operator", "afroviking"] }
+          - { start: "Ag", names: ["Agent-f", "Agentcold", "AgentCovamis", "AgentOMG"] }
+          - { start: "Ah", names: ["Ahger", "AhiGlover", "Ahirudduck", "Ahlat01", "ahoora"] }
+          - { start: "Ai", names: ["Aiden07", "aightket", "Aijir0", "Airw1n", "ais_man", "Aizen_101"] }
+          - { start: "Aj", names: ["AJIEIIIKA"] }
+          - { start: "Ak", names: ["AkaBram", "aktrovao", "akzxWDNMD"] }
+          - { start: "Al", names: ["AlanDestroyer", "Alastior", "Albaro", "Alcatel", "Aldrich_Tharakon", "alejopastor", "alekmax35", "Aleks4523", "AleksanderB", "Alerico", "AlessioTVC", "Alex_Bale", "alexanderDavid", "Alexei2004", "alexis2904", "AlfonsoJDCG", "alicewastaken", "alicewastakenig", "Alienordis", "Aligathor_Blue", "Alistair_FR", "Alistew", "AlitarSNM", "Allframe", "Alnn", "ALonelyChickenNugget", "AlpacalypseJP", "AlphaMoth", "Alsmark", "AltarfAnCathal", "alteyth00", "AluMNVP", "AlwaysDying"] }
+          - { start: "Am", names: ["AmanS1", "AmirHaPpY", "AmongUsHappyMeal", "Amordefuegos", "Amphesizer", "Amrahil", "AmTdO", "AmWxdShrudTTV"] }
+          - { start: "An", names: ["Anabolical", "AnalAnnihilator69", "aNaughtyTurtlw", "anderdb24", "Andi87", "Andipalle", "AndomEncounte", "andreinac6_7", "Andrewrc1912", "andryN7", "AnecdotalDreamer", "AngLeGameZ", "AngryBoomslang", "AnHer0", "Anomandaris_Purake", "anon12223", "anonymousme", "Anorak_1", "AnotherMonkey28", "AnselCZ", "AnsonY", "Anthiew", "anthonyffs", "ANTICRST", "Antly", "anto1306", "Anton_5858", "Antonio0pro", "Antonio16006", "AntonioLucas", "Antsinthepantsa", "AntThorax", "Anubisxian", "Anzuu12"] }
+          - { start: "Ao", names: ["aobrgezuiobzurgabozgrboanzbonragbnozuragbnozui"] }
+          - { start: "Ap", names: ["Apertur3", "aPex28", "Apex37", "Apex_Aphelion", "ApexRaptor69", "Aphex1993", "Aphobia", "Apollo2760", "apollo_lagrange", "Aporea", "APRILSHOWERS"] }
+          - { start: "Aq", names: ["AquaDrinksWater", "aquinity"] }
+          - { start: "Ar", names: ["Arabium98", "ARaNdOmScRaPBOT", "Arathurin", "Arbitrer117", "arbuz1kas", "ARCAD3", "ArcAngel84", "Archie-the-inventor", "archiedaner", "archmage_lyneca", "arcisu", "Arcshepard", "Arctonyx", "ArcturianEntity", "ArdentGrain", "ARealLemon", "Arf27", "Arkeoo", "arkorim", "Arktonis", "Arlister", "armankir", "Armaros101", "Arml0we", "ArmNumberNine", "ArmorX2", "Arnii93", "Arnostyle", "Arrk_01", "Arsenic1", "ArtElectronik", "artemis_b", "Artisnack", "Arvernu", "Arxari", "arxzza"] }
+          - { start: "As", names: ["Ascarlak86", "AshlendAU", "Ashraahq", "ashtonixx", "Ashtronautz", "askdjhfksjdhfksj", "Asmkv", "Assisty", "Asteronix", "Asthalis", "Aston16titan", "Astra98", "Astro_Wave", "AstroFiasco", "Astromud", "AstroPablo", "Astru2"] }
+          - { start: "At", names: ["Atery_Soluto", "Athenomix", "Atiicus", "ATLAS-75", "ATLAS-85", "Atom7k", "Atomic_Ninjaa", "atomicpark", "AtomicSpud", "Attacka"] }
+          - { start: "Au", names: ["Austrum", "authux", "Auxlar"] }
+          - { start: "Av", names: ["avalon-96", "AvALoN_Nv", "Avanger221", "Avenging101", "Aventox", "Avereez", "Avery-The-Idiot", "AvesomusGames", "Avilemax"] }
+          - { start: "Aw", names: ["AWaFiK"] }
+          - { start: "Ax", names: ["Axelem1", "AxHere420", "axu82", "Axzt10"] }
+          - { start: "Ay", names: ["Ayvengo"] }
+          - { start: "Az", names: ["Azet007", "Azreal-lightspeed", "Azsumas", "Azteko"] }
+      - letter: "B"
+        groups:
+          - { start: "B1", names: ["b1tur8o"] }
+          - { start: "B3", names: ["B308E", "B33rb0ttl3", "B3COY"] }
+          - { start: "B_", names: ["B_h_m"] }
+          - { start: "Ba", names: ["bacca1997", "BackwardsBoost", "Badass1261", "BadCompany77", "badfellowman", "Badger_Spot", "BadWolfSL80", "BaftyCrastard", "Baispen", "BalluAkbar", "Balubas", "Bambizz", "Bandicoot733", "baolong", "Barbarian_Bob", "BarbatusDraco", "barbereu", "BARKEM", "Barnabous_P", "Barney500", "Bart_Veld", "bartekmarze", "Bartex409", "Bartosz29", "basically_Lukaku", "BasiqTechniq", "basmane7", "BassPlayah", "battleaxebax", "Baylins", "bayturan", "Bazai", "Bazikus", "Bazlezz7"] }
+          - { start: "Bb", names: ["BB0430", "bballjha25", "BBLDrizzy", "bbtakesskill"] }
+          - { start: "Bc", names: ["bcgen"] }
+          - { start: "Be", names: ["beaaaaaaa10", "beaalmera", "beaalmera10", "Beachbum95", "Beannib", "BeanzTheCat", "Bear-Grills", "Bearded_Space_Viking", "BearGor", "beastmodehomo", "beaversoup", "beef22", "Beefaronii", "BeefCasseroleman", "Beefsginerroot", "Beepinex", "Beezerblanks", "Beiruch", "BEKAZP0LICJI", "Belapuss", "BeLikeMe", "bembesh", "bemyguest", "benlobin", "Bennybabbage", "BenVanix", "Benzaiten", "Berengar94", "Berentox", "Berrex", "BeTold", "BetterBags", "BetterGetADoctor", "Bezzerman"] }
+          - { start: "Bf", names: ["Bfjfjf"] }
+          - { start: "Bh", names: ["bhaledPUPPY", "Bhammu", "Bhronko"] }
+          - { start: "Bi", names: ["biatchone", "biazuorbragbragbuirbagiubiuragbiuragviub", "BidiPs4", "BIG-SHIPPER", "BigBodyBusiness", "BigBoiloi", "bigc1964", "bigchaneldaddy", "BigChungus42", "bigmacs", "Bigmanpranks", "BigMario87", "BigMatticus", "bigmo1883", "Bigniqqa", "BigToally", "Bilby2", "billcolonoscopy", "billo7", "BillyTheButcher2k", "BingoBuilt", "BioShock2302", "Birty", "Bishopon", "BitQube"] }
+          - { start: "Bj", names: ["BjornTheFist"] }
+          - { start: "Bk", names: ["bksnipik"] }
+          - { start: "Bl", names: ["Black_Foot", "blackhawk4563", "blackhawwk", "blackhawwks", "BlackHoleRipper777", "Blacknight151", "blacksmith_legend", "BladeBerta", "bladejojojo21", "Blaksy", "blamboo", "BlasterBob1234", "Blayzeman", "Blazinglight", "Blessed_Kiwi", "bliblablubb", "BlindCleric", "blitzadam", "Blixster053", "Blobber85", "blorpongo", "Blue-Lantern", "BlueCandy101", "BlueDiode", "BlueDragon2404", "Bluemaker", "BlueMuppet", "BlueSpader", "BlueSt4r", "BlueTechRS", "BluHNT", "blurr1011"] }
+          - { start: "Bo", names: ["boamin-mam", "boatOV", "Bobbbobberson", "Boden69", "BodhiMiddleton", "BodzioGrochasky", "boggry", "BoIts", "bolcon", "Bomber_Crazy", "BonbonsDealer", "Boneys26", "BongoLaCrema-deleted", "BonifaceC137", "bonjourpipi", "BonoboBanana", "booger3465", "BootyBooger", "Bortogan", "BouncyCowgirl", "boychan", "boypizza"] }
+          - { start: "Bp", names: ["BPembs"] }
+          - { start: "Br", names: ["BR0K3NH1LL", "br1ckify", "Br3AK-76", "Brainpein", "Brandingo", "Bratpfanne_007", "BravePip", "BravyHunter", "Brayden_09", "BrazModafoke", "Brazzervity", "BrbaNeg4r", "Breaker17", "BredStikh", "BrentmeisterFX", "brianhbl", "Briefer", "Brimstone298", "BritishFox12", "broke2711", "BrokenHelmet", "BrokePotato", "Bronkozaur", "Bronzaurus", "Brosse", "BrotherBear2", "Broxolm", "BrunoBattilana-LBaLxetC", "BrunoZPD", "Brusi", "Bryanspqr"] }
+          - { start: "Bt", names: ["bts01"] }
+          - { start: "Bu", names: ["Bubusita", "bufi69", "BullG", "Bumbas", "BungoClapton", "Bunman", "BunnySmacker", "BurntPrawn", "BurySzwagier", "Butlah75", "buxZy"] }
+          - { start: "Bx", names: ["Bxnny0431", "Bxnshee88"] }
+          - { start: "By", names: ["BYNbryaia", "ByNeon", "byte06"] }
+      - letter: "C"
+        groups:
+          - { start: "C-", names: ["C-I-E-G-E"] }
+          - { start: "C0", names: ["C00kies4RAFD"] }
+          - { start: "C3", names: ["C3nt1x"] }
+          - { start: "C4", names: ["C4rdi0"] }
+          - { start: "Ca", names: ["cabramacho", "Caddus", "caffetin", "Cainerr", "Call_Me_Max", "Callan100", "CallmeDrDave", "Cambex", "Came_Man", "CameronAlexanderPye", "CamKenji", "Campoo", "CannyRat", "CapitanWoly", "CapSnuggles", "Captain_AD", "Captain_Pumpo", "CaptainBolleck", "CaptainHookJP", "CaptainMorgs", "CaptainTerry", "CaptianDone", "captin_sirius", "CaptSadBoi", "CapYH", "Caricas", "Caritowo", "carl_jones", "Carma-Noir", "Carriag", "CarriageKick", "CartonOfMilk", "CastorRevenant", "Catastrophy18", "catgowah", "Catpixe"] }
+          - { start: "Cd", names: ["CDF_Shadow", "CDNMR"] }
+          - { start: "Ce", names: ["Ceefa", "Ceer", "Cel3st1al-O", "Celtsman", "CenturionWojak", "Century_Hong"] }
+          - { start: "Ch", names: ["Ch3ngy", "CHAD0M", "Chad11491", "Chaos51", "Chaos_P", "ChaosQuasar", "Chaosxkiller90", "ChaoticEntity", "Chapineda", "CharlesTheGinger", "Charmings", "Charr-Charr", "cheerzzz", "Cheesebugga", "CheeseCake_024", "CheeseMonger69", "Cheezy1", "cheifnhamoinesu", "chemd4wg", "cher_yar", "CherishyourFreedom", "Cherrymunch", "Cherusker057", "ChetFaakerr", "Chett72", "Chickenbomb1", "chillguytomax", "Chillious", "Chillixl", "Chimchar", "chimor11", "ChinChinMaru", "ChipKing95", "Chipp3rz", "chreev13", "Chris-SK", "chris01d", "chris620", "ChrisBWrap", "ChromosomeHomosome", "Chronoxomy", "chrubble", "Chryzta", "chtcode", "chubbyarab", "Chuck37", "ChuffMomo", "ChunksOfDeath", "ChunkyBeef", "Chutney_Tjops"] }
+          - { start: "Ci", names: ["Cibulka", "cicciograziani96", "Cidlink", "Cilloo", "Cini_Minis", "CinnamondWind347", "cinsel_icerik", "Citizen-0021", "citizen-0121", "Citizen_Pando", "CitizenLoha", "CitizenRune", "Citoyen-Espace"] }
+          - { start: "Cj", names: ["CJ97"] }
+          - { start: "Cl", names: ["Clamjam77", "ClassAFelony", "claver92", "ClearOFF", "ClepUp", "CleverRaven", "Climz", "Cloners", "cloudb4ng", "CLUBISBACK"] }
+          - { start: "Cm", names: ["Cmdr_Giggity", "cmdrfizzzy", "CmdrTom", "Cmenator"] }
+          - { start: "Co", names: ["CO0_K", "Co27", "coastie94", "CobalYT", "cocki", "Coco3DGaming", "Coco_Prod", "Cocorito", "Coded_nz", "codig", "Cody-Sharingan", "Coffee_Tom91", "Colmax", "Commander-Spock22", "CommanderC130", "CommanderRavn", "Communist_Maverick", "Communist_Party", "ComradeToeKnee", "Conceptualizer", "Concourse", "Confurm", "Conray13", "Conspirxcy", "CookieExE", "CookieMasterTM", "CookieStorm", "CookieTree123", "coolavy", "CoolTreeHouseMan", "Copernove", "Corax0r", "Corias", "cornishgamesnight", "Corny28", "Cosmic_Payload", "CosmicVidar", "Cosmocop", "Cosmoloki", "countbleck", "CountLandon", "CovidKiller", "Coyote03"] }
+          - { start: "Cp", names: ["Cpt_Hooky", "cptdarth", "CPTONI"] }
+          - { start: "Cr", names: ["Craftlove", "Cranberry_Dan", "crash_test_dummie", "CrashInfinite", "Crayoneer", "CrazyCarey", "Crilat", "Crimson_Quasar", "CrimsonGold", "cristaccio", "CrocopKampfente", "CROPINUCUS", "Croslink", "Crossgert"] }
+          - { start: "Ct", names: ["Cthedom", "CthUwUlu"] }
+          - { start: "Cu", names: ["Cu-Ius", "Cuarzo", "Cub29", "Cucas", "CuddleMyBall", "Curlytame", "cursem", "Cute_teddybear00"] }
+          - { start: "Cx", names: ["cxcvxc"] }
+          - { start: "Cy", names: ["CyberNosok", "CyberPlayer", "CyberPrizrak", "Cyborgmantis", "CycTaker", "Cyrax84", "Cyrbil", "Cyzzle"] }
+          - { start: "Cz", names: ["Cz_Camoflauge"] }
+      - letter: "D"
+        groups:
+          - { start: "D0", names: ["D0m1nuZ"] }
+          - { start: "D3", names: ["D3ATHVIP3R", "D3epA7al", "D3korum"] }
+          - { start: "D4", names: ["D4fit", "D4M1TC4L", "D4NV4nd4m3D", "D4rkBoyPT"] }
+          - { start: "Da", names: ["Dabigrock64", "DaBroKiwi", "Dad-Bod-MoJo", "daekuuma", "Daemonikle", "Dagin", "Dahlsim60", "Daimhin", "daiuzhekupit", "Dakketh", "Dakwill", "DALLEYY", "damien_max59492", "DamiKan", "Damiso973", "DaMix_GTX", "Damkos11", "Damnvirus", "DaMolmo", "Dan_Ames", "Dan_Sylveste", "Daneel_Gil", "DangerRanger37", "Daniel-kim", "daniel8022", "DaniJDM", "Danis1", "danjock", "DannTheManDK", "Danny_Smiles", "Dannydave43", "Danyelss", "dargonlordx", "Dark_Buba", "Darkage_SC", "DarkestNigthmare", "Darkgr37", "Darkhunt94", "darklight20_shadow", "Darkness2k", "Darkoray1", "DarkPossum", "DarkRaistlin", "DarkScrap", "DarkWythz", "Dart-Zeta", "Darth_Moonraker_Goodguy", "DarthGamer1428", "DarthRictus", "DarthTantis", "Darvid", "DashRendar283", "Daster771", "Dastogu", "DaveDrogon", "Davegod", "davek12", "Daviispaviis", "DavrK", "DawnNet", "DawzeyJ", "Dayl3x", "Dazenvision"] }
+          - { start: "De", names: ["De_Annon", "DeadBunny21", "Deagscannot", "death_barrel", "Deathender17", "Deathwatch1030", "deblugger", "Deedler13111", "Deekeboy", "DEFECTNIY", "Defender2670", "Deffjogan", "DeGrandDuke", "DeityXO", "Delanglez", "Delavegas", "DellMafia", "delta69", "DeltaAlfa11", "DeltaJT", "DeltaLazer", "demendet", "DementedShicken", "DemocrataD", "Demonfighter", "denaszune", "denetree", "denismrtz", "DeOrbitedOne422", "Der_Marc3l", "der_senoxis", "DerBaron38", "DerPimmler", "DerTCgamer", "DerZotar", "Desbarmitar", "DeSkar", "Desolater4", "desperado115", "DestELYK", "Desuver", "Desyncx", "deusphobia", "Devera", "Devidoll", "DeviiIL", "Devilke", "DevilMayStrike", "DevouringSwarm", "Dexoxix", "dexterNFL", "Dezikso"] }
+          - { start: "Dh", names: ["Dhavidy"] }
+          - { start: "Di", names: ["DIabolical_Duck", "DiceX4", "Dictatortark1", "diefve", "Diegoaa12", "DigitallJ", "DigitalWarrior75", "Diki001", "Diler0", "Dilutednoob89", "dimauzbek", "DimMakTouch", "dingdingdingding", "DINGER_KAIN", "Dinglepop", "dingopirate3000", "dinodash", "dipolarmushroom", "Disco-Ninja", "disenchantment", "DivineGuardian", "Dizzy_alkalb"] }
+          - { start: "Dj", names: ["Djavo_Ernaga", "djloverboy2"] }
+          - { start: "Dm", names: ["Dmon26"] }
+          - { start: "Do", names: ["Doctor_Health123", "Doctor_Lov3", "DoctorVectevis", "dodo_dog", "DokterBal", "Dom_Pietro", "DomangoMatto", "Domcus", "DOMIFREAK", "DON-Wolf", "DonaIIzZ", "donedid", "Donex5", "DontBLion", "doom119", "Dorokin", "DottyDot", "dou3e", "DouglasCardoso", "DoutorK", "Douxgzu", "DoyleDynamics"] }
+          - { start: "Dr", names: ["Dr1Dan", "Dr_VVaffles", "Dracobara", "Dragonauth", "dragonred_10", "DragonVenom", "Draso07", "Drayekk", "DrBakerCat", "DrBigBlackLips", "DrBorys1884", "DrDan16", "DrDefenestrator", "DrDida", "DrDisrespectMyWife", "dre_An_s", "Dreamfall2", "dreamsoundzz", "DreamyBG", "DressedWings", "DrextaX", "DrFusselkopf", "Drisq", "DrLada", "DrLupin", "DRNI", "Drobbit", "Droid_Serif", "Droko-Nulven", "DrPung", "drRyi", "DrSyntex", "DRthekidd", "drummerpap", "DryGuy", "DryMocha"] }
+          - { start: "Ds", names: ["Dsloany"] }
+          - { start: "Dt", names: ["DT_C"] }
+          - { start: "Du", names: ["DuckingSomething", "Ducky_Quackington", "DuMusstWeg", "Dundeed", "Dundun2137", "Duplo9", "DURANE", "DurinTheDeathless", "duro15", "Duschl", "Dusker77", "DustanGunn", "Dustin51461", "DustyAlabaster", "Dustytusken", "DutchMatrixQuaid", "Duvitank"] }
+          - { start: "Dw", names: ["DwersII", "dwilling"] }
+          - { start: "Dy", names: ["DyceIns", "Dyers", "Dynamxx", "dynqstyEdits"] }
+          - { start: "Dz", names: ["dz99"] }
+      - letter: "E"
+        groups:
+          - { start: "E3", names: ["e3p1c9am3r"] }
+          - { start: "Ea", names: ["Eagle_Eyez", "eaterii", "Eazael"] }
+          - { start: "Ec", names: ["ecent", "Eczak00"] }
+          - { start: "Ed", names: ["eddaitakumi", "eddieh5150", "Eddstrk", "EddyMabomba", "edforth", "edgylukas", "EdMoto", "Edstellar", "Edwasd13"] }
+          - { start: "Ee", names: ["Eerereennn2005874"] }
+          - { start: "Ef", names: ["efgp"] }
+          - { start: "Eg", names: ["egofelipp"] }
+          - { start: "Eh", names: ["Eh0110"] }
+          - { start: "Ej", names: ["eJ4CKt", "EjinRenos"] }
+          - { start: "Ek", names: ["ekeproductionz"] }
+          - { start: "El", names: ["Elarii", "Eldiz", "Eldontherard", "ElectricPeanutR", "Electrify", "Electriqul", "Elektrisk_visp", "Elementaire", "Elikabu", "Elikiit", "Elimentin", "elirith", "EliwoodGoot", "eljuanan", "ElKhuo", "ellervisdk", "Ellisar", "Elmo381", "ElPablito", "ElpeoPuru", "ElQueNiFuNiFa", "Elrils", "ELRULAS1999", "elsega97", "Elserviletta", "eltonsson", "Eltumal", "Elynx_Toxic"] }
+          - { start: "Em", names: ["Em1nem", "Embezler", "Emiliann", "EmperorSeb1", "EMPShades", "Emsez"] }
+          - { start: "En", names: ["Endetekko", "energydata", "Enerus", "Enerves", "enliFire", "Ennryuu", "EntomaZeta", "EnvisionShadows"] }
+          - { start: "Ep", names: ["Epicgamer69", "eptison"] }
+          - { start: "Er", names: ["Eraborn", "Erebus17", "Eren-Jaeger", "eribett", "ericksmith", "EricXWJ", "Erik1111", "erik_warner", "ErirGless", "Erisiel", "Eruhyn"] }
+          - { start: "Es", names: ["escape747", "escaped_conman", "eSmil3y", "estebanjdiaz", "Estebanr25", "Estebanr250"] }
+          - { start: "Et", names: ["EternalVortex", "Etherr"] }
+          - { start: "Eu", names: ["Euthan_Eyes"] }
+          - { start: "Ev", names: ["Ev3lyn", "evab90", "Evenelmo", "Eventbus", "EvilHatStand", "EvilIncarnate"] }
+          - { start: "Ew", names: ["ewanrikki1"] }
+          - { start: "Ex", names: ["eXactPlay", "eXamDE", "eXamInSpace", "example123abc", "ExcQuBe", "Exlines", "ExoMemphizz", "ExpensiveExploration", "extc", "Exusia"] }
+          - { start: "Ey", names: ["Eyria", "Eyziii"] }
+          - { start: "Ez", names: ["Ezarkas", "Ezdonic", "ezehe", "Ezrayy"] }
+      - letter: "F"
+        groups:
+          - { start: "F3", names: ["F3R11"] }
+          - { start: "Fa", names: ["Fabian_Koala", "Fabreh", "FabryB83", "Facundo833", "Fallaga", "FallenAngelEms", "Falls07", "FaN1Lo", "fancypanties", "Fantomas1181", "Faolan007", "Fasbi", "FastFireFast", "fastjack1810", "Fastsnipercow", "fatherkrug", "Fatpandas", "FattyBoomBaddy", "Favoq", "Faydealized"] }
+          - { start: "Fc", names: ["FCJ"] }
+          - { start: "Fe", names: ["FedorGREAT", "FedZed", "fefefeq", "FeffeX", "felinecorgi", "FelixJim", "felogreen", "FELONKELLER", "FemBoiSlayer", "FEN1X64", "FerA1", "Fergle11", "Fergusaur", "Ferionic", "Ferkoda", "FerroxFox", "Fetterus9", "Feyden", "Feyth74"] }
+          - { start: "Fg", names: ["fgfgdd"] }
+          - { start: "Fi", names: ["FierceEire", "Fifth_Quarter", "Filetto", "Filippo0807", "FillipeBarrretto", "Filouteries", "filows", "Fin1cky", "Fink_the_Mime", "Finneyy", "Firau88", "Fire003HD", "FireFlow-X", "FIXERSCORE141", "Fizzie", "FizzyJeff"] }
+          - { start: "Fj", names: ["Fjoer"] }
+          - { start: "Fl", names: ["flaceju", "Flagro", "Flake95", "Flametaz", "Flash-Gordy", "Flavos", "Flimmer", "flintmonkey", "Flintowsky", "FlipperTooth", "flix119", "flmcastro", "FLX-L", "Flyge", "FlynnForever"] }
+          - { start: "Fo", names: ["FOBFather", "FocalCascade", "foenem", "foggiercoot", "Footed_Faun", "FordPraefect", "ForeHeadLicker", "Forgedih", "Fortnam6", "Foxymomma2S"] }
+          - { start: "Fr", names: ["Fr34kz-Jaegermeister", "Fractal369", "Fragger155", "Francescotti", "franciis", "Franco_Ferrra", "FRANCOexumation", "Frandini", "FrankOcean552", "FrankoGR", "Franman", "FRED_99", "Freddosaurus", "FredRechid", "Freekill009", "Fregglyy", "FreierTag", "Friedel84", "friedeltheduck", "FriendlyJo", "Friish", "FronkDonk1", "Frosti2221", "frostymailman", "FrozenConz", "FroZtyy", "frxnkmz"] }
+          - { start: "Fs", names: ["fst_char"] }
+          - { start: "Fu", names: ["FumingDrop", "FUNDAM3NTAL", "FunnyPotato", "fuPz007", "furiousfish", "furost", "FuzionDroid", "Fuzzyduck", "FuzzyR3DPanda"] }
+      - letter: "G"
+        groups:
+          - { start: "G-", names: ["G-Splitt"] }
+          - { start: "G0", names: ["G0DR4TH", "g0kuz"] }
+          - { start: "Ga", names: ["GA1222", "GaborEturhcs", "Gabryxx97", "Gadjah", "Galactic_Guru", "Galaktusziemia", "gamebroza", "GamerChex", "GameRizza", "Gameshot676", "Gamisgate", "gammx", "Gangsta-Gaben", "Ganslinger", "GansterL", "Garasu13", "Garbadon", "Garingas", "garrydairy", "garwooduk", "GASATRON", "GAsplund", "gaspower70", "gavitron-85", "gavitron85", "GavriilX", "Gawdlly", "gazzz7"] }
+          - { start: "Gc", names: ["GCVX00", "GCVX1w"] }
+          - { start: "Ge", names: ["Geast149", "geatchot2", "geenobranda", "Geeto", "GemaPom", "Genaxxas", "GenBrainbow", "Gendaris", "General_Shark", "genesissiretm", "Genfuld", "Genixor", "geogeo18", "Getphazed", "GetReadyFreddi", "getyawappersout", "gewurztraminer"] }
+          - { start: "Gh", names: ["GhaboDhabi", "GHOST_KaseTV", "Ghostlord666", "GhostSpartanz", "Ghosy31"] }
+          - { start: "Gi", names: ["Giaco30", "GiammyArco", "gianlo98", "Giao_Plutao", "Giardoo", "GigaBallz", "gijs2k19", "Gildart", "GinaV98", "GinoSgravo-DELETED", "Ginton_Argentarius", "Giorgio-4", "GiPi", "Giraffle69", "giritama", "Giurlani"] }
+          - { start: "Gl", names: ["GlaciusVerglas", "GlaedrElda", "Glenullin", "Gluc0sePapi"] }
+          - { start: "Gm", names: ["GMargallo"] }
+          - { start: "Gn", names: ["Gnapette16", "gnrilainrlianbguivar"] }
+          - { start: "Go", names: ["goboman2086", "god_level_noob", "godeater576", "godfather519", "Godpirate", "Godzilla_76", "GoFastEatAss", "Gogogog", "Gokel", "Goldenrubyfish", "GoldKingOMP", "goldradio", "Goliath000", "goneval", "GoodFellaa", "GoodOlSmokey", "GoodSirMonkhouse", "GoodZeZ", "GOOGZ9", "Goomba10", "Goombee", "goosabee", "Goostav", "Gordon_Memsay", "GordonFromGordon", "GordonHandsy", "Gouzi001"] }
+          - { start: "Gp", names: ["gp2107"] }
+          - { start: "Gr", names: ["GR0UPS", "GraceANDahalf", "Granaz", "GrandMasterBash", "GrandShoki", "GravityofNaivety", "Greenfish98", "Greenlamd", "Greenman96", "GreenSheep00", "Gressi", "Greyling", "Greynar", "Griffin_Beak", "Grim-Harbinger", "GrimMike7", "Grimmreaper371", "Grindhof", "Grissallia", "Grizzlyadon", "Groot-007", "Grooveandboogie", "Grovie", "Grumpyness", "Gruselino", "Gruthius", "Gruubo", "Grzzly"] }
+          - { start: "Gt", names: ["gtasanskrit", "gtasanskrit11"] }
+          - { start: "Gu", names: ["Guddi0", "Guffystar", "guhhh", "guitro", "Guldam29", "gulligus", "gumapolska", "gupacci", "gustawolny", "Gutschibandana1"] }
+          - { start: "Gw", names: ["GWilko", "GWJN"] }
+          - { start: "Gx", names: ["Gxbriele", "gxbrii", "GXOST_02"] }
+          - { start: "Gy", names: ["Gynoide"] }
+          - { start: "Gz", names: ["GZSnets"] }
+      - letter: "H"
+        groups:
+          - { start: "H0", names: ["h0liiiic", "h0rny_octopu55"] }
+          - { start: "H8", names: ["H8ff0000"] }
+          - { start: "Ha", names: ["Hackieyes", "Hackwoscht", "Haesall", "Hafniz", "haggblads", "Haize7", "halok688iller", "HalRydberg", "HalThePirate", "Hamasha", "Hamihoss", "HamishWHC", "HAMMERFIST117", "Hank2", "hansyhop", "HaolePat", "happyclayton", "Happyyy", "har-12", "Harro_2001", "HarryNapel", "Harvest_999", "Haschii_DE", "Hauadorth", "Haydorr", "Hazza1308"] }
+          - { start: "Hb", names: ["HBond7"] }
+          - { start: "Hd", names: ["hdiai123", "HDMonarch"] }
+          - { start: "He", names: ["He1evete", "HeartDisease-deleted", "HeavenBringer", "Helevete", "hells_sword", "HellVein", "Henant", "HenryWards", "HereforRSI", "HeroicDose", "HerrFlow", "Hessellund", "HeungMinGuu", "HexManic"] }
+          - { start: "Hh", names: ["Hhhhgf"] }
+          - { start: "Hi", names: ["HiddenSwift", "HighAnxiety", "himhim123", "HimmelU", "Hippocripz", "Hirino", "HiRoInTheFire", "HisDivineShad0w", "Hitmey"] }
+          - { start: "Hk", names: ["HKruemel"] }
+          - { start: "Hl", names: ["HLMilk"] }
+          - { start: "Hm", names: ["hmmswag"] }
+          - { start: "Hn", names: ["hnjgthjhtgh"] }
+          - { start: "Ho", names: ["Hobie74", "hoemama", "HoFlungPoo", "hogrid", "holdmybeer07", "Hollywood606", "HolyAlexx", "HolyCrob", "HoM4R", "homeboundblues", "hookgrande47", "hoorahee", "Hopelesst", "HopeMcMawery", "Hornster98", "HorRipLe", "hotbank", "HotelMike", "HotSoap", "Howieap", "HOWTOLAND"] }
+          - { start: "Hs", names: ["Hskaug83", "hsrohrbaugh"] }
+          - { start: "Ht", names: ["htb1976"] }
+          - { start: "Hu", names: ["Huekid", "huevoXL", "hugecloud", "HughMann66", "HumblyBeard", "Humrowner", "Hunfer", "Hunnox", "HunterIonize", "Huppendorf", "Huronboros", "Hust1ePuff", "Hutman_yt", "Huusfelt", "Huy3ko"] }
+          - { start: "Hy", names: ["Hydrapxnic", "hyf1209", "hypnos84", "Hyppopota", "HypxrBeam", "hyssop"] }
+      - letter: "I"
+        groups:
+          - { start: "I3", names: ["I3arricade", "I3I4cK0uT", "I3ofer"] }
+          - { start: "I8", names: ["I8UrCake"] }
+          - { start: "Ia", names: ["IAMBANANAInc", "IamELJefe007", "iamNexa", "IamUntamed", "iAmVoRTeX", "iantes"] }
+          - { start: "Ib", names: ["IBimsEinsBubi", "IBismarck"] }
+          - { start: "Ic", names: ["Icantthinkofanything", "icarnator", "iceblast0", "IceIsMyDrip", "Iceyi", "ich_bin_eine_Biene", "IchBinBehindert", "IchirouTheDemon", "IchKommMorgen", "icush", "iCyan", "icycooch"] }
+          - { start: "Id", names: ["IDC_DontCare"] }
+          - { start: "Ig", names: ["igalvez", "Igohas"] }
+          - { start: "Ij", names: ["IJoeyboyI"] }
+          - { start: "Ik", names: ["Ikiam", "ikksoo"] }
+          - { start: "Il", names: ["ilain6", "ildiopeperone", "iliq", "IllicitRanger13", "IlluminatiConfirmed", "iLLUMiNOU5", "ILoveAsbestos", "ilyasnlcool"] }
+          - { start: "Im", names: ["Im-Pickle-Rick", "ImalaI", "imcapnbasch", "ImChief", "ImDevil666", "immi_1990", "ImperialKirk", "Imperox", "ImRushify", "ImTooDrunkForThis", "Imunator"] }
+          - { start: "In", names: ["InCrt", "Incyson", "IndigoIrish", "InertiaI", "Infern099", "InfernalTempest", "infinity_nik12", "Inpesca", "insanem0nk", "Interzoo", "IntruderMan", "Invento66"] }
+          - { start: "Io", names: ["IotaReality"] }
+          - { start: "Ip", names: ["IPRO_duvan10"] }
+          - { start: "Ir", names: ["iRaction", "Ireliable", "IRenterprise"] }
+          - { start: "Is", names: ["isabellaguna", "isawall317", "Isick069", "ismailemec", "Ison03", "iSorrix", "Istrador", "Istrador78"] }
+          - { start: "It", names: ["it0pas", "ITHILATAN2026", "IthusGamingTv", "Its_Snake", "ItsBeeee", "itsJuggerfux", "itskrooh", "ItsMeBenny1", "ItsSpecialGreg", "ItsTobix", "Itz_Mistic", "ItzCJ"] }
+          - { start: "Iu", names: ["iunamed"] }
+          - { start: "Iv", names: ["Ivanollo05", "Ivanpelle05", "Ivaprag", "Iviswager5", "Ivntm", "IVokzI"] }
+          - { start: "Iw", names: ["iwannaplaydatgame", "iwannaplaydatgameido"] }
+          - { start: "Iy", names: ["iYOZORA"] }
+          - { start: "Iz", names: ["Izak_CZ"] }
+      - letter: "J"
+        groups:
+          - { start: "J2", names: ["j2wiiiish"] }
+          - { start: "J4", names: ["J4SHIN"] }
+          - { start: "J_", names: ["j_coelho17", "J_Theis"] }
+          - { start: "Ja", names: ["ja_bizzo", "JackGreyBones", "JackPS", "JackyCola3110", "Jacobius", "JacquesLeJardinier", "Jade_Rabbit", "jadonmat", "JaegarJaques", "Jaegermeisterin", "JaegerTheMandalor", "Jafarios142", "Jaicen83", "Jak_Daxter", "jake22599", "Jakkuno", "jaktrosma", "Jalbry", "James247", "James2712", "James3366", "jamieNERO", "Jamius", "JankieCZ", "janosik_fighter", "Janvii", "JanxMoltar", "japple", "Jaqubb", "Jaren2", "Jarkys", "Jarnacle", "jasdakilla", "Jasper_H", "JavOneVigevan", "Jaws888", "jay1440p", "Jay7235", "Jay_Solo", "Jayjay2309", "jaywarri", "JazeBaa", "Jazzben", "JazzyR"] }
+          - { start: "Jb", names: ["JBhitsthe3"] }
+          - { start: "Jc", names: ["JC-83", "jckcoke", "jcl945"] }
+          - { start: "Je", names: ["Jeanet", "Jebsky", "Jeck44", "jeebusss", "Jefferius", "JeffreyPena", "Jeflulzz", "jehti001", "Jelena28", "Jendesu", "JensMischl", "Jerry729", "Jethbro", "Jetsku", "JetstreamGun"] }
+          - { start: "Jg", names: ["Jgalori"] }
+          - { start: "Jh", names: ["Jhbrg", "JHere", "jhnivy", "jhon0629000000"] }
+          - { start: "Ji", names: ["Jibblets", "Jiggymantic", "jihad420", "Jimborg", "jimbulux66", "jimjy98", "Jimmyb01400", "JimmyOnion", "Jingo9211", "JiRen74", "Jithvan", "JivoBango162"] }
+          - { start: "Jk", names: ["jkarky", "JKINGROBOT", "jkjk", "jklw10"] }
+          - { start: "Jl", names: ["jlf13"] }
+          - { start: "Jm", names: ["JMarskey", "jmeshambles80", "jmf007", "JMILES", "JmlGV"] }
+          - { start: "Jo", names: ["Joav9989", "joebengali51", "JoeHenDa", "joel499", "John789", "JohnBosi-TaXadyhO", "JohnExford", "JohnG12", "JohnJones00", "Johnno71w", "JohnnyBSL", "johnnyculapte", "JohnSheppardSG1Atlantis", "JohnyRandom", "JoJotheClown", "Jolo_OI", "Jomitc", "Jomot", "JonasBlue", "jonnydoy121", "Jonothans", "Jonsonwick", "Jonx", "JopasYT", "Jordbersmak", "jordivendrell", "JoReeko", "JorGens", "Jorz007", "jose115", "JosefVoe", "josemnv", "joshdotgif", "JoshMH", "JoshShe", "Josu10", "jotri", "Joulan3167", "Jovenss"] }
+          - { start: "Jp", names: ["jpxfd"] }
+          - { start: "Jr", names: ["Jrivas", "JrMember", "Jroan"] }
+          - { start: "Js", names: ["JSBlongsight"] }
+          - { start: "Jt", names: ["jtirado9801"] }
+          - { start: "Ju", names: ["JuanitoBananas", "juanjime", "JuanSebastianElCano", "JuezGriesa", "juggienaut1", "JuicyFruit006", "julianZzz", "juliovoughan", "Junglefox-deleted", "Jupus", "jursifer", "Juselo", "Just_Ignorant", "justarandom1", "JustCarlitos", "Justdvni", "JustFiedler", "JustGoos", "JustinLeet", "Justluukieboy", "JustTimK", "justTrell", "juvo"] }
+          - { start: "Jw", names: ["jwaldron"] }
+          - { start: "Jx", names: ["Jxnxs173", "JxstSlay"] }
+      - letter: "K"
+        groups:
+          - { start: "K1", names: ["K1TB_1"] }
+          - { start: "K4", names: ["k4l4m33t"] }
+          - { start: "Ka", names: ["KaBlam10101", "Kachimo", "kacpera1969", "kadore", "Kageshoyi", "Kaichedito", "Kaiirax", "KajzerVonKajzerka", "Kakito_1", "Kalderic", "Kalikor", "Kalinia", "Kalocin", "Kamenlol", "Kamileczekx", "KamiloBrat333", "Kammer20", "Kamp3r", "Kamyx001", "KanadaDan", "kanan1M", "Kandarkov", "Kantdestroyer69", "Kappa_Eksdee", "KapqaE", "Karatepumbaa", "Karlos79CZE", "kasamass1563", "kashkq3l", "Kaspayer", "KasperHansen", "Kathvatar", "Katrophel", "Katsuragimis", "kaumodakh"] }
+          - { start: "Kb", names: ["Kbliixz"] }
+          - { start: "Kc", names: ["KC_brit", "kcg_lol"] }
+          - { start: "Kd", names: ["kdag", "KDeSiiGnz", "kdraltntas"] }
+          - { start: "Ke", names: ["KebabGod", "kebabs", "keenanHateN", "KeepVS", "Keewtal", "KeldMeld", "KellyMcKools", "KemerGP", "Kemised", "Kemms", "kenaiis", "KendalBot", "KenjoSkywalker", "KennyBoyo", "kentatsum", "kenzi_os", "Keokis", "Kepers", "Kerai", "kerbix", "Kerenkov", "Kermir", "Kernel_Klink", "kevensmhth", "Kevgretor", "Kevin211083", "Kevlar_x", "Kewpied", "Keybobs"] }
+          - { start: "Kg", names: ["KGBallz", "KggM720"] }
+          - { start: "Kh", names: ["Khalid", "Khramas"] }
+          - { start: "Ki", names: ["KianKian0505", "Kiargo", "kibby1572", "Kibitron", "KiinGKonG", "killarz", "Killermansaw", "KillerOfHell", "Killme13", "Killswitch799", "kimanoman666", "Kimba_Yvandu", "Kimerfin", "kimsi0602", "Kindredzen", "King-Fox", "King_Krysus", "KingCosmo95", "KingMeseus", "kingrandomgame", "Kingxton2", "KiritoExe", "KiruLesark", "kiryllo", "KitsuragiL", "Kittennn", "KiwiLip", "KizakazZ"] }
+          - { start: "Kj", names: ["KJTx2"] }
+          - { start: "Kk", names: ["KKoncorde"] }
+          - { start: "Kl", names: ["klacid0s", "klick1klack", "kljkl", "KlonedAspect", "KluEvo", "KLXX"] }
+          - { start: "Kn", names: ["kneekahliss", "KnightBeru"] }
+          - { start: "Ko", names: ["KobeWade", "KoichiBlyat", "KomaTheScorpion", "KombatCheese", "KommandantAtCW", "KOPOBA", "KornetATGM", "Korpax", "kota-01", "KotBonifacy", "Koteczek2142", "kotlecior", "kotomitako", "kotorixv", "Kowning", "KozikTheOne", "Kozmk12"] }
+          - { start: "Kr", names: ["Krabs33", "Kracktus", "KradMoon", "KradNevar", "Kraesar", "Kraiban", "Krakensky", "Krampmasta", "KrazyKrow", "Kreeivo", "Kreicliff", "Kricarma", "Krishuncw", "krn88", "Krolax", "Kronaby-deleted", "KronkDroid", "kronyx28", "Krosh721", "Krumbold", "KrushalF"] }
+          - { start: "Ku", names: ["Kubo_l", "Kulheim", "KultaJaska", "KurtCobien"] }
+          - { start: "Kv", names: ["kvzvkov"] }
+          - { start: "Kx", names: ["Kxjxjzjz", "Kxnoo", "Kxxim"] }
+          - { start: "Ky", names: ["KyaaSKADI", "kyaii", "Kyle1of1", "kylebyaka", "Kyllon", "kymblc", "KyrimzoN"] }
+      - letter: "L"
+        groups:
+          - { start: "L0", names: ["l0n3ris"] }
+          - { start: "L3", names: ["L3Gran", "L3VI05-deleted"] }
+          - { start: "L4", names: ["L4LIT4"] }
+          - { start: "La", names: ["La_Deglingue", "Laff3n", "Lafinwitu", "lagtussy", "lakce", "LalaFleur", "LanaRhodx", "Langlache", "Lanzinger1", "Larsm1980", "larsus", "lashalt", "lasomarin", "Lassemaica", "Laurenceology69", "Laurencio", "Lavadinho", "Law_Breka", "layton_481", "Lazavik", "LazyDaoist", "lazyfps", "LazyOperator"] }
+          - { start: "Lb", names: ["lBlackMagickl"] }
+          - { start: "Lc", names: ["lC3MAN"] }
+          - { start: "Le", names: ["Lebenberg", "leean1", "Legae", "LegendaryLoot4Soul", "legofallout", "Legunator2025", "Leiban", "Leifeh", "Lekkito", "lelek2kk", "LELEPLAY", "LemiTheGod", "LemmaH96", "Lemon_M", "Lemoncon", "Lemonys", "lemzkie666", "Lencheck24", "lenincito", "Lennontaylorbaldwin", "Lenny1337", "Leno764", "lenorux", "Lenteva", "leogamingpie12345678", "Leokeer", "Leomsilva", "leon36000", "Leonela", "leRaven649", "Lestatdwise", "lethal_viperz", "LeViol", "Levoda", "Lewski_19", "Leynn", "Lezrak"] }
+          - { start: "Lg", names: ["LgElliott", "lgmarques"] }
+          - { start: "Li", names: ["liaoyuan117", "LIARFOREVER", "LicardoSC", "Lich-Bane", "Lightman144", "LightningBolt16", "lightworx", "Lil_Bookshelf", "Lil_Lama", "lildrughill", "Lillian_Sanguinara", "LilPPenergy", "lilRobertG", "Lilvy", "lime_sorbet", "LIMP_NOODLES", "Link98", "Lintenz", "Lio_the_Mad", "Literax_x", "lithopaedion", "liviupir"] }
+          - { start: "Lj", names: ["LJ_beaker"] }
+          - { start: "Ll", names: ["llDWSll", "llekel"] }
+          - { start: "Lm", names: ["LMPMischief"] }
+          - { start: "Lo", names: ["Loc777", "LOCAEASY", "Locke0", "LoesS", "LoFiLingo", "loggylunch", "logitechspeakers", "loicbyl", "Loki15", "LolekPindolek", "lolzahXXX", "LonewolfAK", "LongtimeOrchid4", "loopengin", "loosveld", "lord_of_loser", "LordBatur", "LordCarver_bmmd_esq_III", "Lordchunkythegreat", "LordDragonclaw", "LordEntropia", "LordFluffelo", "LordFreiza", "lordkah", "LordKnekt", "LordKyubei", "LordMcG", "LordOfDoom_LoD", "Lordwalmax", "lorenzodeaf", "LosTheos", "Losus", "lotus2038", "Louis-J", "Louis_Riel", "LourdePrime", "Lovell1"] }
+          - { start: "Lr", names: ["LrdBate", "LrdRahl"] }
+          - { start: "Ls", names: ["LSLees"] }
+          - { start: "Lt", names: ["LtCAtlas"] }
+          - { start: "Lu", names: ["luangsm", "LubieKapuste", "Luca98t-deleted", "LucaCo", "Luciusx", "Lucky04", "Lucky_Nya", "Lucritius", "luddeboi123", "ludwig125813", "Luffy5thGear", "Luftenhaz", "lujas", "LukasMatej-4ht8lReZ", "Lukaxiv", "Luke_Skyworker", "lukedom0", "Luken90", "LukeReDrum", "LukoWasTaken", "LulaBr19", "lumanlunae", "LuMaxX_on_XBOX", "LunaticDonut", "LuoYii", "Lupus_Indomitus", "Luuckyy", "LUURARD_NL", "Luusje"] }
+          - { start: "Lx", names: ["Lxrfy"] }
+          - { start: "Ly", names: ["Lynessa", "Lynett", "Lynxys"] }
+      - letter: "M"
+        groups:
+          - { start: "M-", names: ["m-sonnenfeld"] }
+          - { start: "M3", names: ["M3rcyKi77"] }
+          - { start: "M4", names: ["M4TT3S_185"] }
+          - { start: "M_", names: ["m_Karton"] }
+          - { start: "Ma", names: ["maatiigarciaa", "Maby11", "Mac-Attac", "Mac_Pheorais", "Maccadelic", "MACES27", "Machy71", "macropus1123", "Madalorain187", "Madjik_fred", "MadKingRevykton", "Madlocks", "MadLogieBear", "MadnessPeek00", "Madslash12", "Mady256", "Magnotti", "MagnusThePagan", "magtheridos", "mahanakorn", "MajorAlert", "MajorMonsterMunch", "Makabros", "makkecch", "Makusya", "Malcewicz", "Malcolm_Reynolds2517", "Malignant_T", "Malisage", "Malkor666", "malpiarz2115", "Mamaley", "MamiferoReptil", "Mandiingolorian", "MangledChaos", "MangoJuicey", "maniac52", "Maniakasss", "Manic323", "ManoDeDios", "mantiss42O", "Manualghost", "MaowMaow", "MaPe3_1", "Marc0512", "marcelm72", "Marco934k", "marcohdz55", "MarcOwaR", "Mardok142", "Maritimer36", "MarkAngel", "markio", "Markot", "Marksparky95", "MartasHyper", "Martyyy_Brown", "Marvelinfinite828", "maryjanezz", "MASHM0NSTER", "MaskinistN", "Master_Ali", "masterap", "Mastercardadsadsa", "masterluca117", "matekaa01", "Materchif92", "Mathyr", "matiaslassalle-zDE7h1Ax", "matijacar", "Matini97", "matkovSI", "Matsoh", "Matsumara", "mattacheff", "MattaM1234", "mattborges", "MattCauthon", "MattDaPenguin", "matte9626", "matteuo", "MattPrado", "matty1242", "MAtty540", "Mauno37", "maverick5574", "Mavli", "Max_Rain", "MaxHadron", "maxm11", "maxtankgod", "maxwell9111", "maxymaximum", "Maydek", "Mayur07M", "Mazausz"] }
+          - { start: "Mb", names: ["MBYESS"] }
+          - { start: "Mc", names: ["McAlisterClunkin", "McBraeyes", "McCluck03", "McFlory", "McNuggi", "Mcp1989", "mcxsalo"] }
+          - { start: "Md", names: ["md5hessher"] }
+          - { start: "Me", names: ["meatsock", "Mechmage", "Medusaa", "meek_58", "MeepIsHere", "MegaDump", "Mejiarma", "melcy", "melicarr24", "melo_industries", "Meltiing", "Melynxx", "Menachi", "Menat", "MendigoRico13", "Meniawy", "MentallPollution", "Mente_Fria", "Meothrandir", "Meowxist", "Mephie0", "Merchers", "Merckury", "mercxry", "mertd922", "Merzavets228", "Metaviz", "MetryStar", "Metsujin", "Meusen"] }
+          - { start: "Mi", names: ["Mias_ua", "Michadr", "Michaelion", "michall6", "Michalx69", "MickEnd", "MickeyClay", "MickMich", "microfold", "miechuu", "Miezekotze", "MiggulQuiszak", "MightyDark", "Migs0522", "MIGUELSEMILLAS", "Mihachu", "Mihaifrte", "Mikados", "Mike-Brasil", "Mikimaru", "mikipizza", "MikleSok-sAjw2NyW", "Mikono-Elias", "Milamber33", "milkthecalf", "Millzy1", "mindofaty", "Mindthief", "miniiRouf", "MiniMan10", "Minion1353", "Minion_24768", "MiracleNight456", "mirarimirari", "mirko_was_take", "Misiax9000", "MissFelurian", "MissKappaLaPP", "MissouriMarine", "Mist3r_T", "MistCrunch", "MisterSenyor", "MisterTocino", "mitch093", "Mitzukaze", "MIW"] }
+          - { start: "Mj", names: ["MJays", "mjstujopy"] }
+          - { start: "Mk", names: ["Mking_was_stolen", "Mkingthapa", "Mkngg242"] }
+          - { start: "Ml", names: ["ML_Gaming_6692", "Mleko_Chrzan", "MLGfruitshoot", "Mlody_Wilku74", "mlook1"] }
+          - { start: "Mm", names: ["mmate0"] }
+          - { start: "Mn", names: ["MN333"] }
+          - { start: "Mo", names: ["mo914444", "Mocanu", "Mocomono", "Mogli6", "Mohit_k1", "Moist42088", "Mokes1991", "Mole_Mann", "Molokaii", "Momomeetelmo", "Mongobongo", "MonkeyJK", "Mono_Red", "Monobunny97", "MonoR0", "Monsie", "MoonBadger1972", "MoonsEssence", "mooson52", "Moralantics", "morethanthree", "Morgaknite", "Morttamus", "MoSeZ", "Moskkk", "Mossata", "Motionsense", "Motja", "MOTLWC", "Motoo", "MovingMike", "MOx-Alali", "Mozaios"] }
+          - { start: "Mp", names: ["mp5lng", "mpsilva"] }
+          - { start: "Mr", names: ["MR-MARSTON", "Mr_Acuna", "Mr_Bowman", "Mr_Fluff_Nasty", "Mr_Franklin", "Mr_Gunn", "Mr_Mustang", "Mr_riche_rich", "Mr_Shtyne", "Mr_Trust", "MrBasemann", "MrBigH", "MrBiscuit832", "MrBllack", "MrBuzzzl", "MRc_Firestone", "Mrcoasty", "MrCoopertje", "MrCubeZA", "MrDoubleS", "MrDummnuss", "MrDynimite", "MrGas", "mrgoulie", "MrHaPpY2077", "mrhidden", "MrHighland27", "MrHistory", "mrjoeneo", "MrLWolf007", "MrMassy13", "MrMasterFeed", "MrNoz", "MRoose", "Mroowka", "MrotsDnasedurad", "MrPenwin", "MrPigeon1", "MrPigeonMan3", "MrRagu", "MrShuuuu", "Mrsidewise", "MrSimoGames02", "mrspankalot-deleted", "MrStrata", "MrStretcho", "MrTeabeutl", "MrThee", "MrWakkaaMann", "MrZingy"] }
+          - { start: "Mu", names: ["muffnjamboree", "Munchmo", "munlock", "Munnyfor20", "MuPPeT_on_TouR", "MuskaXd", "MuteMouse"] }
+          - { start: "Mv", names: ["mvalmaggia", "mvlabat2000"] }
+          - { start: "Mx", names: ["MxzuOGE"] }
+          - { start: "My", names: ["Myardi", "Myghil", "MyNameIsSimonnn", "mysPash", "Mysterio21", "Myszkolowy", "MythosGER"] }
+      - letter: "N"
+        groups:
+          - { start: "N0", names: ["N0chteil"] }
+          - { start: "N_", names: ["n_v_n"] }
+          - { start: "Na", names: ["NachoJaque", "NagapieCZ", "NahXirok", "Nail42", "Nail_ChuckZ", "NailsDaChamp", "NaiomiVagatas", "nairnea12734", "Naka2020", "Nakeen", "namhpn", "nandar", "NANOVIRUSZ1", "NaoRaph", "naraaaaaaaaa", "Narci", "NasHelin", "NasserCitizen", "Nassimou", "Natetwtv", "Nathanultra0107", "Nato481", "Navasorlando", "Navillus20", "navyvet", "navyvet93"] }
+          - { start: "Nb", names: ["nbrando", "NBZTchoupi"] }
+          - { start: "Ne", names: ["NebelCracker", "Nebulous-Blazer", "Neckels", "necrey", "NecsT", "NedFlounders", "Neerwarrior", "nefariousGrowler", "nehomar19", "neither1nor0", "Neodacat", "neophrythe", "Nephillius", "Nephox", "Nepitune", "nepridumat", "neptulus", "Nerix-Tadifam", "NeroWalker", "Nevekyzarc", "NeverNorbo", "Newbiee", "nexis123", "NEYMAR12"] }
+          - { start: "Ng", names: ["ngij2562"] }
+          - { start: "Ni", names: ["NiallUK", "nicetho", "NichtKifferNoah", "Nick0280", "Nick040", "Nicklas05nielsen", "NickPin", "NickScythe", "nickspells", "Nickster777", "Nicksterno", "NickyG678", "Nickynoir", "NicL-LxP8CPHk", "nicolashs", "Night_Fa11", "Nightmare227", "NightSentineL", "Nightwolfhunter", "nik889i", "nikidotcom", "NikkiQuick", "NikoHCitaXDVR", "Nimjabeb", "NinjaDemon", "ninjhe", "ninkey", "NInthJeans", "NioGlix", "Nirran", "Nisp2", "Nivekthedestroyer"] }
+          - { start: "Nm", names: ["nmx7"] }
+          - { start: "No", names: ["no0Nobody0on", "Noble_Dornian_Scott", "NoctusFox", "Nodziu", "nogoslawionyy", "nojka", "Nokiatom", "Nomad141141", "NoMaTT", "nomrtofu", "Nonane98", "NorbertBreizhL", "NormalGaussian", "NorthFury", "NorthSZN", "NorwegianBastard", "Noryn", "Norzol", "NoShipPlayer", "Nospam1234", "NotDavideReus11", "Notherdam", "NotSirLagsAlot", "notstew", "nottinghamlace", "notweebxd", "NounoursUS", "novaxd", "NovemZ", "NOXTAIPAN"] }
+          - { start: "Nr", names: ["nRat", "NRombouts", "NrsRyuk"] }
+          - { start: "Nu", names: ["NubNutz", "NudeSpaceDude", "nuiaolrndfvuioabrnviabrnug", "NuttyDutty"] }
+          - { start: "Ny", names: ["Nyn-e", "Nyxefy"] }
+          - { start: "Nz", names: ["nzhurdaiobdriulbnvuzriaeonvurahbgiparng"] }
+      - letter: "O"
+        groups:
+          - { start: "Oa", names: ["OAFSquirrel"] }
+          - { start: "Ob", names: ["OberonAltair", "obertron1", "obicanblowme", "obscelete", "ObscureWanderer"] }
+          - { start: "Oc", names: ["Octo_Stache"] }
+          - { start: "Od", names: ["Odilein", "Odysseus198456", "odysseyOne"] }
+          - { start: "Oe", names: ["oemna"] }
+          - { start: "Of", names: ["ofelix20", "offmup"] }
+          - { start: "Og", names: ["OGFlake"] }
+          - { start: "Oh", names: ["OhioElch68", "OhLordFaR_ATP"] }
+          - { start: "Oi", names: ["Oigroig"] }
+          - { start: "Ok", names: ["okokas2"] }
+          - { start: "Ol", names: ["OlafStarszak", "OlBra", "oldfield-dk", "Oldslayer", "oliv1985", "olixilo", "ololes"] }
+          - { start: "Om", names: ["oMayes", "Omega567", "OmegaWolf69", "OMGitzBigD", "OmiTheHomie"] }
+          - { start: "On", names: ["Ondrejisko101", "One2kill", "one3545", "OneCrustyLad", "Onigo", "Oniramu", "OniZebre", "OnkelBiff", "onlytommy", "onoffMEDIA", "Onyx_The_Oni"] }
+          - { start: "Oo", names: ["ooley"] }
+          - { start: "Op", names: ["OperatorGamma", "OptimusSupreme"] }
+          - { start: "Or", names: ["OrehOnyah", "Oriarty", "Orkstommpa", "Orona", "OrtusOrigin"] }
+          - { start: "Os", names: ["oscarley", "OscarTheNug", "oshtolz", "ospinasalud", "OstraKukurydza", "Ostro7", "Oswald101"] }
+          - { start: "Ot", names: ["Otrodok", "Otterless"] }
+          - { start: "Ou", names: ["Outdatedero"] }
+          - { start: "Ov", names: ["Ov3rture", "Ovcel", "Overdose00"] }
+          - { start: "Ow", names: ["Owaipii", "Ownmanatee"] }
+          - { start: "Ox", names: ["oxeof", "Oxiras"] }
+          - { start: "Oz", names: ["Ozeanis", "OzSmallz"] }
+      - letter: "P"
+        groups:
+          - { start: "Pa", names: ["paabo", "Paczek", "Paladin-83", "PalKut", "PancakesIncluded", "PandaBoyfriend", "Pandachrist", "Pandurfox", "PanKeyJey", "Panws", "PanzerOfTheLake", "PaoloGerosa", "PapaAplhaTango", "PapaBearrs", "PapaMando", "PapaPapi", "PAPPU", "Parenica_2", "PascalG", "paschka13", "Paseeo", "Pasik1", "Paszu", "PathofLock", "Pato124", "Patolino0077", "Patze999", "Paulo_Georgino", "Paulrod", "paumagic98", "Pawcio1231", "pazson"] }
+          - { start: "Pc", names: ["pcko73"] }
+          - { start: "Pe", names: ["Penguinning", "perewes", "Peroi", "perpetuum-mobile", "Perpex", "persau", "PerseusXG", "persiusq", "persuccello", "pete-g", "Petropysk"] }
+          - { start: "Ph", names: ["Phanterus", "Philberly", "PhilCR", "Phistandantilus", "PhoboTheRobo", "Phoenix15002738", "PhoonN", "Phothos", "PhrogMan98", "Phundry"] }
+          - { start: "Pi", names: ["Picklerickjr", "Picwic", "Pidak", "PiffWiestje", "Piggiesmalls", "pimmelberger", "PineappleGames", "PineWind44", "PinguJuice", "Pinupgirl", "Pioter1", "PipaRod", "Pirate_Staz", "PistonPeter", "Pitrs1", "PixelBombe", "Pizdator", "Pizzaburrito"] }
+          - { start: "Pk", names: ["pkrzysiekk"] }
+          - { start: "Pl", names: ["Plaagen", "plie95", "Ploxizissmus", "PluginCrank", "PLun4", "PlushTyrant"] }
+          - { start: "Pn", names: ["PnD_BoBo"] }
+          - { start: "Po", names: ["PocketPheonix", "Poenzor", "PointFire", "PointyWhitehat", "pojiniom", "Pokang", "Polaratic1K", "poldsnake", "Poltday", "Polyrius", "poopyroopy69", "PoorStorky", "popfred123", "Poppy_Hoodrat", "Porco_Rosso_II", "Poseidonisme", "PostAdrian", "Potatoboyz", "PotPotato_Gaming", "PowerKingRagnar", "PoZxSoN"] }
+          - { start: "Pp", names: ["PP99NL", "ppk910"] }
+          - { start: "Pr", names: ["Pr3acherman", "PRANCING_PONYS", "PraNor", "PrateekSharma", "Preece03", "Preserved", "Presidia", "prestokeyo", "pri3k", "Pricethe87", "Primarch_Aurelius", "PrimeLnx", "Prince_Vegeta", "Problemm", "ProCan7w7", "PROJECTEN1GMA", "Proktor27", "Prometeus00", "ProN00BGamer", "Prophetmgs88", "ProtezaMozgu666", "protono123456", "Proxato"] }
+          - { start: "Ps", names: ["ps3333xsj", "Psanaurius_Baenre", "Pseudocookies", "Psido", "psionCZ", "PsychoStryke", "psyder", "psykedelic"] }
+          - { start: "Pu", names: ["PublicCallsign2", "pud74", "Pudliszek", "Pudnpy", "puffersquaffer", "Puish", "PulseRHD", "PurePleasure", "Purple_Divinity", "PurpleAki3", "PussyPirate"] }
+          - { start: "Pv", names: ["PvtBudgie"] }
+          - { start: "Py", names: ["Pydrez"] }
+      - letter: "Q"
+        groups:
+          - { start: "Qe", names: ["qeqtAZ"] }
+          - { start: "Qp", names: ["qponba"] }
+          - { start: "Qt", names: ["QTurtleO"] }
+          - { start: "Qu", names: ["Quad_B", "Quagondogo", "QuakeR_5906", "Quality951", "QuantificatR", "QuAnTuMmm", "Quappo92", "Quarel", "QuiGonQuinn"] }
+          - { start: "Qw", names: ["Qwert_Poiuy"] }
+      - letter: "R"
+        groups:
+          - { start: "R1", names: ["r1kk4ster"] }
+          - { start: "R3", names: ["R3mes", "R3stricted"] }
+          - { start: "R4", names: ["R4DIUZx", "R4YGUN"] }
+          - { start: "Ra", names: ["Ra1VoR", "RaaVan", "rabidwolf23", "rack95", "radeksame", "radeONE", "RadicalEnder", "RadicalRadish7", "Radio_Actual", "Radion535", "Rafalello", "Rafiki27", "Ragdulagrec", "Raghnar31", "RagingGoblin678", "raglopa", "RagnarPDX", "Raider_88", "raizogaming", "Raks1988pc", "Rakso7PL", "Ral7r", "Ralelu", "Ralle_the_best", "Ralraee", "ram5iron", "Ramanux", "ramfrog", "ramoncorquiz", "Ramses93", "ramzykhaled5000", "Randh", "Rankela", "ransomatp", "Rany974", "RaphaelPL", "RaptorDF", "Rapulstinky", "RarestMouse", "Rarety", "Raspevo", "Rasputinss", "Rasyak", "Ratcheted", "rattray96", "Raummm", "RaunchyLoveBear", "rayguns", "RayhSayer", "raymonzam", "Rayson6", "Raze1-1", "RazorbackTurtle", "Razukai"] }
+          - { start: "Rd", names: ["Rdfdfdfdufddf", "rdmstreetone"] }
+          - { start: "Re", names: ["RE3ED", "real_fab", "RealDonPotato", "ReallyChris", "reaperbp993", "reavvYY", "reaxysr6s", "Reckless150681", "Red007Master", "Red_Dash666", "RedFred567", "RedPepper01", "RedWelsh", "Redwolf36071", "reewdcdf", "ReggaeMan321", "ReinerBraun", "Reklum", "releasedate2069", "Rellly", "Remedium", "RemerezJr", "RendV", "Reno42", "Replicant666", "ResidentTriHard", "Rethef", "RetroFlow01", "Retrolation", "Revnaa", "RevOtto", "rexteram", "Reyes093", "Reymondz", "REZAONEEYE"] }
+          - { start: "Rf", names: ["RfnSockett"] }
+          - { start: "Rg", names: ["RGabry21", "rggsg"] }
+          - { start: "Rh", names: ["rhsparta", "rhuan_santos", "RhysioBraven"] }
+          - { start: "Ri", names: ["Ricardocanoc", "RicenPeas", "RiceyLovesSpace", "richard-games007", "Richard_Riddick", "RickCtv", "rickoerle", "ricoimf", "Ricwin", "Rience69", "Rikdum18", "riksta87", "Riku1", "Rinkotsu101", "RiruNaphiel", "riskytony", "Ristol", "RivenWarder", "rivn", "Rixnit"] }
+          - { start: "Rj", names: ["Rjcv101"] }
+          - { start: "Rm", names: ["RMcNasty01"] }
+          - { start: "Ro", names: ["ro3W", "Roben-1417", "robertexmfc", "robeyjmory", "RoboCopRC", "Robson_RWS", "Rocka16", "Rockboris", "Rocko_en_fuego", "RocKstaR_007", "rodeocarburettor", "Rodishka", "Rodix", "RodLegendGuy", "RodolfoCara21", "Rogorules", "RogueSkeptic", "Rogwan421", "RollPier", "Rolman2012", "Rongobongo", "RoninBe", "RonnyTodge", "Rookia", "RoomInaShroom", "roostekukk", "Roroni", "Roryarlo", "RoseCityReaper", "Roughstough", "Routs", "rowysock", "Royaltyz", "roykale", "ROZLEvsKEKEC"] }
+          - { start: "Rp", names: ["rplcs"] }
+          - { start: "Rs", names: ["RSKtee", "RStefan", "RSTTT"] }
+          - { start: "Rt", names: ["rtk211"] }
+          - { start: "Ru", names: ["RubixVI", "Ruby_The_SilkWing", "RubyWolff", "rudesby", "Rudwig112", "Rumaguk", "runlevel6", "Rusowyc", "Russellpt666", "Ruu-b"] }
+          - { start: "Rw", names: ["RWThereYet"] }
+          - { start: "Ry", names: ["RyanC2005", "Rycutan", "RydenEmber", "Rylesy", "Rysquid", "RyuujiY"] }
+      - letter: "S"
+        groups:
+          - { start: "S1", names: ["S1CKA", "S1r_Sep"] }
+          - { start: "S2", names: ["s2osti"] }
+          - { start: "S4", names: ["S4mCr0w"] }
+          - { start: "S_", names: ["S_h_a_d_e"] }
+          - { start: "Sa", names: ["saad15890", "SABERKEHDER", "SableStarcrusher", "Sad_Guy", "SadGhostt", "SadMordekaiser", "sadusec", "sadwibu", "saeezx", "Sagerice", "saigongima", "Saijax", "SaintUltraviolett", "Salamancing", "SaltJar", "SaltyMegumin", "samiknight", "SamuelLowry", "sandman80", "Saniok", "Sansaan", "SantiShootin", "Santpinerom", "SapientWolfe", "sarcenalico", "Sarsh7", "SaschaE", "Sasso032", "Sassybro7", "Satan_McNuggets", "SatanTeemo", "Sato87", "Saucemaster01", "Saul-T-Nuts", "savi250X", "Savus-OG", "Saw-Tooth", "saylorT"] }
+          - { start: "Sb", names: ["SBA_ELECTRONICS"] }
+          - { start: "Sc", names: ["SC_Island", "Scaleus", "ScapeSlayer", "Scarfax", "Scaryfuzzball", "Schnezler", "SchroBro", "schromminger", "Schwami_Nuvey", "Sciencecat", "Scinfaxi07", "ScoF", "ScoopiBloopi", "ScottAyyyy", "scottonus", "Scr4ppyOG", "ScratchMatchWin", "screamrejex", "Screeze", "screwauger", "scrimitzu", "Scrumper", "ScubaHodge", "Scwibs", "SCxM0RTALxAG0NY"] }
+          - { start: "Sd", names: ["SDDFBD", "SDMxJames", "sdsd324"] }
+          - { start: "Se", names: ["SeaBiscuit456", "SeamusZelaznyHarper", "Seanbarrett", "SeaPie", "Searing", "sebahi", "sebel1992", "SebniaPino", "SeekerOfMalthus", "Seenix", "seepage", "sejmr", "Sellen", "SEMI008", "Senne", "sento0815", "SepuLa", "Seregon7z", "Sergeant_Whiskeyjack", "SergeyUA-CYgu2mJI", "sergiohandal", "Sergiu255", "Sergules", "ServinMinors", "Setsunasa", "Seweey"] }
+          - { start: "Sg", names: ["SgtBinky", "SgtGroat"] }
+          - { start: "Sh", names: ["Sh0tti", "Shad0wRonin", "shadow_elenter", "ShadowChicken", "ShadowCrowRay", "shadowdragon254", "ShadowLandz", "Shadows22", "ShadowThouth1", "ShadwMan", "Shady-NZ", "ShakeZula", "shakochako", "Shamaniak", "SharK-83-Brazil", "shArKBoii", "SharkZordGamerYT", "Sharpcyrcle", "ShaurmozZzy", "Sheiiko", "ShigeMur", "Shimek58", "Shin5543", "shingaar", "shintarou", "Shiro_Wolf", "Shiyuuki212", "shockwaverl", "Shoebill007", "Shokke", "Shoot23", "shortiee", "ShosuroWhite", "Shottz", "ShowMeSunset", "Shr00my", "SHUAA"] }
+          - { start: "Si", names: ["Si3sta", "Sid_Qi", "Sidemeister", "SifuSatoru", "SigeLexi", "Signet00", "Siiraevana", "Silent-Eisenherz", "SillyWilly220", "Simione94", "Simmpe", "Simobusce", "SimonBrenner", "simonroe", "Sinatraa", "Singular_Expanse", "Siniyx", "Sinne2", "Sinwe", "Sinyamester", "Sir_BobFrank", "Sir_Otto", "SirCute", "SirDuncanTheTall", "Sirenia02087", "SirJarc", "SirMaikel", "SirMrMeister", "SirPestanex", "SirTalkAL0t", "SirTalkALot", "sithis88", "SITIANISA", "siwy1818", "SixGear", "Sixxx7"] }
+          - { start: "Sj", names: ["sjaak010", "sjking009"] }
+          - { start: "Sk", names: ["Sk4rd-DELETED", "Skaghy", "Skamoosh", "skarbo31", "Skatesb", "Skerle", "Skiiie", "Skillu", "SkinnyBepis", "Skrar94", "Skul_12", "SkullMonkee", "SkunX420", "skyfrk", "SkyKittenz", "skywgrd"] }
+          - { start: "Sl", names: ["Slapy36", "Slayer26k", "SleepCobe", "sleepyreapy", "Slicksimo", "Slickwolf", "slimgodx", "SlimJ93", "Slimpai", "slkRL", "slowberry", "slumpman", "Slurpyy", "Slushh", "slyferus1", "slyyguy", "Slyzer90"] }
+          - { start: "Sm", names: ["SmDazz", "Smeecko", "Smeeto", "SMELLYCAKEFARTS", "Smiiil", "Smiley18", "Smithstar", "SmokedGouda", "Smokey_Hill", "Smolikji3", "smoq8888"] }
+          - { start: "Sn", names: ["Snakeeyes762", "SnazzyGuru", "snibo", "Sniffler", "SnifflingMoon", "Snikens", "Snipetro", "SnippiestArc", "SNOA", "snowcrp12", "snowcrp2", "snowcrp3", "snowfaun", "snowman1335", "snowmanjones", "Snowy0340", "SnowyGT", "SNPastaKing", "Snupp"] }
+          - { start: "So", names: ["so434hi", "SoAKillmister", "SodaPap", "SoDShin", "SodyB", "SoftUltraKing", "soge_king", "SoGGy_Cereal", "SoggySausage", "Soknik", "Sol_Nyeusi", "Solsireduarteggg", "some-cool-kid", "some_gear_no_idea", "SomeRandomBrit", "Somerandomguy1", "Sophia-Gloom", "Soroc", "Sosit4", "Soul298", "Soulcrow", "soupinabasket"] }
+          - { start: "Sp", names: ["SP4C3W0LF", "SP4CE-R4T", "Space5108", "spaceaap", "Spaceace5704", "SpaceBlack", "SpaceGuitarz", "SpaceHannu", "SpaceJunkii", "SpaceMonkey67", "SpacePetasaas", "SpaceRaiders", "SpacerRacer", "SpaceSophist", "Spade5", "spainns", "spandaxe", "spankymlr", "Sparrex", "Spartuxus", "spctre", "Specialbrew", "SpEcTeR_Cobra", "Spetzi", "Spezies-8472", "Spheres", "Spicer60", "SpicyDink", "SpiderCZ", "Spiderspy007", "Spinacas", "Spirit_Miku", "Splatman", "spleenmuncher69", "Spodniak1", "spolonkeh", "Spooler-V", "Spoonboyyy", "spranckx", "SpunkyMonk", "SpunkyRaven", "SpyterPodloga"] }
+          - { start: "Sq", names: ["Squawkykaka", "Squidy1290"] }
+          - { start: "Sr", names: ["SrDuncan", "SrKukas_GZ_KLK"] }
+          - { start: "Ss", names: ["Ssinss", "SsoftTacoss", "SspaceWalruss", "ssyco"] }
+          - { start: "St", names: ["ST4RB0Yxl", "Stachustar987", "stan_ode", "standolores", "Stankyy", "Stanler", "star-jamude", "Star-Reach", "Star-Scorpion", "Star_Alliance1", "StarArti", "Starborne-Crusader", "StarCrusaderr", "STARGOD87", "starkiller48", "starljos", "starlonga", "Starlord3j", "StarlordBen", "Starman98", "StarStalk3r", "StarTin", "STarTRekGUy", "starypijay", "Staticalx", "staticstoner", "StaticWasTaken", "SteampunkPumpkin", "Steezly", "Stefan0592", "StefanSK36", "Stefiisti2000", "Stegozaure", "STELARYS", "StellarOWL", "stelus", "Stennnn", "steo_calle", "StephenPastrami", "stickyrick", "stiman", "stingingnettle", "Stoneman1", "StoneThrower", "Stracka6", "Stragne_Effect", "Stratergery", "Strawberry-Milk", "Strimer71", "stupicidal", "Styrene"] }
+          - { start: "Su", names: ["Subtile21", "sufaxtrem", "SugarBeatz", "SuizidoAwesome", "Sukuna_Ryoumen", "SumBigTestTickles", "SumthingLikThat", "SunFIower", "Super-DeLuxe", "Super-Massive-Black-Hole", "SuperChickenWrap", "SupermojoXL", "Supernatcho", "SuperZKE", "Suphira", "Susha", "SushiJoy", "SushiV", "suspy"] }
+          - { start: "Sv", names: ["Svillyn"] }
+          - { start: "Sw", names: ["swaarty", "Swangslow", "swe-trojan", "SweetTrashhh", "SwiftDark", "Swooxa"] }
+          - { start: "Sy", names: ["Syeko", "Sykoo", "Syler254", "Sylv8080", "symvar", "Synsexy"] }
+          - { start: "Sz", names: ["szczuropies", "Sztefyn", "szymiq", "Szyszkaa48"] }
+      - letter: "T"
+        groups:
+          - { start: "T-", names: ["T-Bury", "T-GM11"] }
+          - { start: "T0", names: ["T0by_2903"] }
+          - { start: "T1", names: ["t1tan98"] }
+          - { start: "T_", names: ["T_Bug", "t_duraes"] }
+          - { start: "Ta", names: ["tabsumayne", "TACH2", "Tackelbarry", "Tacodora", "Tacticalint", "TactlessTactician", "Taistelupossu", "TaizX", "TakoLovesDinosaurs", "TalonGrimwing", "tamorak", "Tamriel119", "Taniria", "Tauva101", "Tavvent"] }
+          - { start: "Tc", names: ["TC1A05", "Tchi_Apet"] }
+          - { start: "Te", names: ["Teakmc", "TeamShizzy", "teb28912", "Tee4474", "TehObeng", "Tejket", "TeJkuu", "Tekilla_K2", "Teleokenisis", "temp69", "Tempest_Era", "Terminaattori", "Terminator99", "TerrariaBossatron", "Tervnado", "TessLamb", "Tethus", "Texas_made80", "TexMexCD"] }
+          - { start: "Tf", names: ["tfloating"] }
+          - { start: "Tg", names: ["TGucks"] }
+          - { start: "Th", names: ["TH3BISON92", "th3reaperskullpt", "thacheeze", "Thaladra", "Thanem", "Tharongir", "tharos96", "ThatGuyNamedAA", "ThatSomeGaming", "ThatTiredRookie", "ThatVlam", "ThcMohawk", "thcogom88", "The-AHR", "The_Daddy_Steve", "The_Decrypter", "The_Finest_Hour", "The_Glek", "The_Governor_94", "The_Mr_M", "The_VoidX", "TheADH3", "Theadverssary", "thealpha97", "TheAnaIWhisperer", "TheAncientHero", "TheAstronio", "TheBadBunny", "TheBalec", "theblazingak", "TheBreenis", "TheCongregation", "TheCosmicWave", "TheFapMaster", "TheFlyingFish737", "TheFrostedLynx", "TheFudgeLord", "TheGuns", "TheHarpoon", "TheJessTer", "TheJetfighter", "Thejoker89", "TheJoker_773", "TheKaralis", "TheKaseeJade", "thekimi", "TheLaw91", "TheLordBecker", "TheNeedForSleep", "Theoda", "TheOneTrueMagic", "theonewhostoodstill", "ThePokerJoker", "TheProudScot", "TheRealdovahkiin", "THEREALSAZMAN", "TheRealSora", "TheRealSparky", "TheReddForman", "TherionProject", "thesanctifedone", "TheScientists", "TheSDK007", "TheSkyRifter", "thesoldier21", "TheWarriorVIP", "TheyLoveJay", "thiagoha", "ThinkItsClose", "Thlippy", "Thomas_Premium", "thommic", "ThorhallKarrsson", "thorschwartl", "Thrash93", "ThrasymachusCre", "Thwibble"] }
+          - { start: "Ti", names: ["Ti-Flo", "Tiaffou", "Tiamoo", "TickleAPickel", "Ticklez113", "Tigercrem", "Tilde_Hypen", "Timetravel_1", "TimmyD", "Timmytentoes", "Timsmartuk", "tina12", "tineye", "TingusPinggus", "Tiolenir", "tiozze", "Tito32", "TitoDaMagnifico", "titus55", "TizButAScratch13", "Tiziano3000"] }
+          - { start: "Tj", names: ["Tjampen", "tjerven10"] }
+          - { start: "Tk", names: ["Tking12"] }
+          - { start: "To", names: ["tobenines", "TobiHbk", "Toddums", "TodVonHinten", "Tohru-chan", "Tokai_Hibiki", "TokoYulip", "tokuma", "tom_tofi", "TomAce77", "tomatocatsup", "Tomitza", "tomixx312", "Tomooama", "Tomthagoat", "TonePort", "tonino_1985", "Tonivagyok", "tonk1973", "Tonkadsu", "Too_Much_Coffee_Man", "Tookey423", "Torlik", "Torpedros", "TotallyNotTom", "totoly", "TOTORINA", "Tottie", "TouchyMcFeely", "toxixas"] }
+          - { start: "Tp", names: ["tpc3"] }
+          - { start: "Tr", names: ["Trafalgarr", "TrainBerry", "Trajanos", "tram19", "Treddian", "Treewarrior", "TrendkillJ", "triksmi", "Trilestion", "Trimack00", "TrimGibbon", "Trinket1", "Tritoni", "Troglosy", "Troji", "Trollledyou5", "TroumatiKo", "trshbrd", "truen0ir", "trxcks", "TrxiPrime", "trysaak"] }
+          - { start: "Ts", names: ["TS1lence", "Tsingman", "TSM_CYTHEGAMER", "Tsompanos", "tsrivathsan"] }
+          - { start: "Tt", names: ["TTalonz", "ttv-ziad_gamerzilla"] }
+          - { start: "Tu", names: ["TullyRock", "Tuneg", "Tunegg", "tuteI"] }
+          - { start: "Tv", names: ["TVWally"] }
+          - { start: "Tw", names: ["twinnpen", "twisted247", "TWPalma"] }
+          - { start: "Ty", names: ["Tykje616", "Tymikrul", "Tymur", "Typisch82", "TyrantsEye", "Tyrian123", "Tyrone31"] }
+          - { start: "Tz", names: ["Tzanek", "Tzestrox"] }
+      - letter: "U"
+        groups:
+          - { start: "U1", names: ["U1PNS", "U1TVs"] }
+          - { start: "Ua", names: ["UAI456"] }
+          - { start: "Ub", names: ["Uberkraft69"] }
+          - { start: "Uh", names: ["Uhrherz"] }
+          - { start: "Uk", names: ["UKS_REAPER"] }
+          - { start: "Ul", names: ["ulisses10000", "Ultratigo"] }
+          - { start: "Um", names: ["Umbra4", "Umdaj"] }
+          - { start: "Un", names: ["Uncooll", "UngersBungers", "UnikueeNQuixoticTv", "UniqueAssistant", "UnknownLifeForm", "unknownusername", "Unlidia", "UnlikeableDemon", "UnreadyFeline"] }
+          - { start: "Up", names: ["updog1001", "Upexerated"] }
+          - { start: "Ur", names: ["UranusDarkness", "Uruelo"] }
+          - { start: "Us", names: ["user1b4a93asv", "Usually_Dope"] }
+          - { start: "Uu", names: ["UumpaLoompa"] }
+          - { start: "Uw", names: ["UwuSheath"] }
+      - letter: "V"
+        groups:
+          - { start: "V0", names: ["V0R7EX"] }
+          - { start: "V3", names: ["V3l0ciR4ptorDE-deleted"] }
+          - { start: "Va", names: ["Vaders", "VaIIis", "val3t0", "valentinomannara", "ValeriusCrow", "valfre_23", "Valhalla_74", "Vamp0", "vampzyi", "Van_San", "VANBrady", "vanedak", "vanestarcitizen", "Vanillabeans", "VanillaMystery", "Vankoenigen", "Vano20008", "vanPuddu", "Vanqest", "VANTEROUS", "Vardek01", "VariShari", "VarMirro", "VaynillaUwU"] }
+          - { start: "Vc", names: ["VCIRONY", "vconrer"] }
+          - { start: "Ve", names: ["VectorRPD", "Vectorwastaken", "VedersGaiss", "Vedoj", "vega16", "Vegan_Jesus", "Veganshooter", "vegemyte", "Veiteusz", "velnor", "Vemtex", "Vendaval", "VentoFrio", "VernoTTV", "VertedIntro", "Verzaakman", "vesmircz", "VessNRML", "Vex_Rocket", "Vexecutor", "VexingEvening22"] }
+          - { start: "Vh", names: ["vhcrack"] }
+          - { start: "Vi", names: ["VibeChecker", "Vicedrake", "Vict0", "Victhor91", "VictorStein", "VikingGaming", "VikingQ", "VillainVonBadGuy", "Villarq", "Vincinator", "VINN_FR", "Vinyahil", "VIPE99", "VirtualFax", "VirusTito", "VisPufos", "vitorfirehouse", "Vixiniti"] }
+          - { start: "Vk", names: ["VKREAPER", "VKTest"] }
+          - { start: "Vl", names: ["Vladbahamut"] }
+          - { start: "Vo", names: ["Vocks", "vofv99", "VoidBeard", "VoidKC", "Voithos", "Vojtzyk", "Voltacy", "voodood", "vor_crypt", "Vorcille", "VoronvVaux", "VortexPT", "Votename", "Votiz", "voxilicious"] }
+          - { start: "Vr", names: ["vrooooooooom", "Vrtual"] }
+          - { start: "Vt", names: ["vt1b8", "vTryhar", "VTserA"] }
+          - { start: "Vu", names: ["Vudrin"] }
+          - { start: "Vy", names: ["VyCCar", "Vyner", "Vyolent", "Vyzedrix"] }
+      - letter: "W"
+        groups:
+          - { start: "Wa", names: ["Waaxer", "wacpanwaz", "Waerlak", "Wafaduck", "Wagalogos", "Waivren", "WakandaJacJac", "Wallace_Willow", "waltl", "WanderingJew11", "Warmachine0608", "WarMaester", "Warpigz11", "WarThunderr", "WarWolf7", "WasabiMantis", "WasiliDerE", "wawawiwa", "Wayne2312"] }
+          - { start: "We", names: ["weasl3y", "Weecley", "Weeping_Paragon", "WeeQuirkybog", "Weeres113", "Weezlebe", "Weqb123", "Werrne", "Westfield-Panda", "westy40", "Wez65"] }
+          - { start: "Wh", names: ["WH1TE_KN1GHT", "Whackmeat", "whatever8080", "wheatys1", "Wheel_Darragh", "wheelsx2", "WhiskeyOneFour", "WhiskeyTangleFoxtrot", "WhiteChocolateRainDrops", "WhiteCube", "WhiteGL", "Whitenoiselp", "WhitestOfWight", "Whitex22", "Whoami1337", "whttfadi", "Whyisallthenameiwanttaken", "Whyku", "whysobad"] }
+          - { start: "Wi", names: ["Wiccandude", "WichoSand", "WickedWabbit", "wieje_w_hUi", "WifeAggro", "wiksas", "Wilit_09", "Will001", "Willyfiddler", "Wine-Snob", "Wippy117", "wis_h", "Wisby0", "Wisby31", "WiseMachete", "WittyGuppy", "Wixxarion", "Wizcome", "WizCyberMaster"] }
+          - { start: "Wo", names: ["WOLFBL00D", "Wolffe-CC3636", "WolfGreyAU", "WolfIRL", "Wolfowy", "Wolfram76", "Wolznor", "Wombot1", "Woody2001", "woolycray", "woopnoice", "Worthy87"] }
+          - { start: "Wr", names: ["WR30M", "wreckr68"] }
+          - { start: "Wt", names: ["WT_haha_ttv"] }
+          - { start: "Wu", names: ["Wulfric5", "wunkk"] }
+          - { start: "Wv", names: ["WVTTIVETH", "wvy"] }
+          - { start: "Wx", names: ["WXR_Sync"] }
+          - { start: "Wy", names: ["Wycked222", "wyglad"] }
+      - letter: "X"
+        groups:
+          - { start: "X3", names: ["x3Quin"] }
+          - { start: "X8", names: ["X80-08X"] }
+          - { start: "X_", names: ["x_mixer_x"] }
+          - { start: "Xa", names: ["Xaimelix", "Xalkibud", "Xaniri"] }
+          - { start: "Xb", names: ["xbdboy", "xBubbles"] }
+          - { start: "Xc", names: ["XcelieZ", "XCEVIN", "xcyberwolf", "XCygnus"] }
+          - { start: "Xd", names: ["xDeltaFoxtrot", "xdfallenbx"] }
+          - { start: "Xe", names: ["XEDF4", "xEisVogelx", "Xemnas2012", "xenaro_arrow", "Xended", "xenom0rph1", "xeontopproc"] }
+          - { start: "Xg", names: ["xGibbo18"] }
+          - { start: "Xh", names: ["Xhydraax"] }
+          - { start: "Xk", names: ["xKenobi12"] }
+          - { start: "Xl", names: ["xlJokeRlx"] }
+          - { start: "Xn", names: ["xNacho97"] }
+          - { start: "Xp", names: ["Xperimental_Y"] }
+          - { start: "Xr", names: ["XR4N", "xR_SiLenT", "xRoseko"] }
+          - { start: "Xs", names: ["XSandokan", "xsavio", "xSP1K3Yx"] }
+          - { start: "Xt", names: ["Xterminator737", "XtremBluesocke"] }
+          - { start: "Xu", names: ["Xuzi1"] }
+          - { start: "Xx", names: ["Xx_1997_Asian_financial_crisis_xX", "XxAssassinFireX", "xXBullWinkleXx7", "xXCASP3RXx", "xXHARAMBEXx", "XxScFaDixX", "XxseifMohamedxX", "xXShamziXx", "xxxSlayerxxx"] }
+          - { start: "Xy", names: ["xyles201299", "Xyrvs", "XYZ3211"] }
+      - letter: "Y"
+        groups:
+          - { start: "Ya", names: ["YaBoiJosh1", "YahirZ7", "Yakii", "Yami-Raiton", "Yamoima", "Yamungus", "Yanlyn", "Yasui", "YaYaroslav"] }
+          - { start: "Ye", names: ["YEREMY", "YerOldMatuu", "Yeshurun_Ben_Tzion", "yessy", "YezModdy"] }
+          - { start: "Yg", names: ["YGD_101"] }
+          - { start: "Yi", names: ["yinas", "YINBLAZE", "yizzler"] }
+          - { start: "Yk", names: ["Yknarf", "yKyPoK_rPiBHiK"] }
+          - { start: "Yo", names: ["yoByBaer", "yojasanchez23", "Yonkai", "Yoryo", "Yosiiz", "YouKnowMe-BTW", "YoungThugGage12", "YourMomsBF", "yoyokingcut", "YozuLoL"] }
+          - { start: "Yp", names: ["ypotato"] }
+          - { start: "Yt", names: ["yTjayTrace", "YTwrmoolon"] }
+          - { start: "Yu", names: ["Yugle", "yumakyra"] }
+          - { start: "Yy", names: ["Yybermaster"] }
+      - letter: "Z"
+        groups:
+          - { start: "Z1", names: ["z1oma"] }
+          - { start: "Z3", names: ["Z3-18259", "Z3DeltaGhost", "z3k3th3fr3ak85", "Z3N_1TH", "Z3ROC00L", "Z3roS4n"] }
+          - { start: "Za", names: ["za1x", "zaaztheworm", "zabivaka", "ZackFair22", "ZacTheLegoManiac", "Zaddyy", "zaetheus", "zakir03", "Zakochanyyy", "Zalasta1988", "Zallac", "Zamzonite", "ZanonSpace", "Zao97", "zaza6464", "Zazy"] }
+          - { start: "Ze", names: ["ZedTheEntertainer", "Zelaronix", "Zenknez", "Zennace", "ZenyZen", "ZephyrVI", "ZerkXU", "Zerohootzson", "ZeroPointRanger", "ZeroWidth"] }
+          - { start: "Zf", names: ["zFreezie"] }
+          - { start: "Zg", names: ["zGalactose"] }
+          - { start: "Zh", names: ["ZhenyehLCY"] }
+          - { start: "Zi", names: ["Zimbo1", "Zinoviev", "ZioPelu", "Zipplip", "Zirfrit", "Ziskow"] }
+          - { start: "Zm", names: ["zmabrnai10"] }
+          - { start: "Zo", names: ["Zodiak_09", "ZOENTP", "Zombiebunni", "Zonni", "ZorgFrogstar", "ZOYT1"] }
+          - { start: "Zp", names: ["zp04", "zprice89"] }
+          - { start: "Zs", names: ["ZswirL"] }
+          - { start: "Zu", names: ["Zuar", "Zuran_Adaal", "ZuriXP", "ZuseCastor", "ZuuZuu"] }
+          - { start: "Zy", names: ["Zyrekai"] }
+          - { start: "Zz", names: ["zZwiebel"] }
+  - id: recruits
+    name: Recruits
+    total: "4,584"
+    letters:
+      - letter: "#"
+        groups:
+          - { start: "0b", names: ["0B51D14N"] }
+          - { start: "0r", names: ["0Rikuu"] }
+          - { start: "0s", names: ["0siris85"] }
+          - { start: "12", names: ["123squatcho", "12money12"] }
+          - { start: "13", names: ["1345_Raven", "13Anthon37"] }
+          - { start: "19", names: ["19MiGa89"] }
+          - { start: "1a", names: ["1AlexRo1"] }
+          - { start: "1c", names: ["1cosmo1"] }
+          - { start: "1s", names: ["1StarYelpReview"] }
+          - { start: "1t", names: ["1tabbz"] }
+          - { start: "20", names: ["2001ODYSSEY"] }
+          - { start: "25", names: ["2506787"] }
+          - { start: "26", names: ["269"] }
+          - { start: "2e", names: ["2Easy4MyLvL"] }
+          - { start: "2g", names: ["2G1CUP"] }
+          - { start: "36", names: ["3690"] }
+          - { start: "3t", names: ["3TToTheB"] }
+          - { start: "42", names: ["420Kalippo"] }
+          - { start: "4l", names: ["4li3N"] }
+          - { start: "52", names: ["52Soup"] }
+          - { start: "5_", names: ["5_0Ace"] }
+          - { start: "6s", names: ["6sc"] }
+          - { start: "7u", names: ["7uck3y"] }
+          - { start: "7w", names: ["7Wolf"] }
+          - { start: "89", names: ["89416"] }
+          - { start: "8b", names: ["8BitNoodle"] }
+          - { start: "8l", names: ["8lines"] }
+          - { start: "99", names: ["997guy"] }
+          - { start: "9_", names: ["9_jay"] }
+          - { start: "_a", names: ["_Arasaka"] }
+      - letter: "A"
+        groups:
+          - { start: "A5", names: ["a5pect"] }
+          - { start: "A6", names: ["a6-1x"] }
+          - { start: "A_", names: ["A_CMDR_HOSE", "a_Fa", "A_Legendary_NOOB"] }
+          - { start: "Aa", names: ["AA_QuantumCoffee", "Aaeru", "AAF099", "Aaldorabi"] }
+          - { start: "Ab", names: ["ABCDIA", "abe0814", "Abediah", "Abendlatte", "Abouttodie", "abrb_1", "Abrodolf-Lincler", "AbsoluteLad"] }
+          - { start: "Ac", names: ["AcademiaDeManeleDanBursuc", "AceHunterKiller", "AceM37", "aceripper3326", "Achius", "Acid_HCL", "AcidBeast", "Aconite1809", "Actionfez", "ActualDiablo", "ACTUALOLDFART"] }
+          - { start: "Ad", names: ["ADA-TR", "AdamC256", "Adamrara", "Adarael", "Addlee", "Adelo", "Adeodatus_Maximus", "Adeqtz", "admiral_gnar", "Admiral_Voss", "AdmiralRobinson", "Adrath", "adrew010", "AdriaDuri", "adrian_gray", "adykman", "AdzGoldy"] }
+          - { start: "Ae", names: ["Aedhun", "Aegis-Prime", "Aegix1", "Aerosikth", "AesopFunk", "Aevin174", "Aeyther"] }
+          - { start: "Ag", names: ["Ag3ntPaper", "Agamemnon81", "Agentsuicide", "Aglamar", "AGUILUCHO14", "Agyaggalamb"] }
+          - { start: "Ah", names: ["AhAhy", "Ahgal", "Ahlguhl", "aHordOfninjas", "AhoyJakey"] }
+          - { start: "Ai", names: ["Aidsxn", "Aikopotato", "ailift", "AimBhaap", "AItF4"] }
+          - { start: "Aj", names: ["AJ494", "ajaxuk", "Ajkole", "AjTax"] }
+          - { start: "Ak", names: ["AKAtheKid", "AkatoshBeliar", "Akemar", "Akilliyon", "Akula-Class", "akx1911", "Akxash06"] }
+          - { start: "Al", names: ["Al_B_Darned", "ALADEENx1337", "Alahna", "Alaney", "Alareya", "ALargeBox8963", "AlbatorVirtos", "Alcalyne", "AldoArtellium", "alegatorman", "Alegender", "Alekkz", "ALEKSIS_SENPAI", "Alex_Z1", "AlexanderStark", "AlexDavid", "alexleob", "alexlex", "alexmfv", "AlexRexage", "alexskinner", "alfie_str", "algorithmtrue", "alhen84", "Alibi_Top", "Alienpotato", "AlienWraithbane", "allanwski", "Allemw3", "allensgl", "Alloy15", "Almost-Alive", "Aloowak", "AlphabetLDR", "AlphaDolphin", "AlphaRasse", "AlphaWolf_NL", "AlphaZ3R0", "AlphaZeroSix", "alqaeda911", "Alrik_Hauser", "Altarias", "altax74", "alterros", "altraccoon", "Alumabina", "Alvazhar"] }
+          - { start: "Am", names: ["Amaltea", "Amazin69", "Ambull", "Amez73", "AMI2U", "Amido", "Amonious", "Amorphine", "Amouxx", "AMS_DK", "Amzaki"] }
+          - { start: "An", names: ["AnaBananza", "AnAshenSoul", "Anchordale", "Andemandse", "Andr_OS", "AndreaWalrus", "Andrelius", "Andrew-S", "ANDROMEDA_GG", "Andy-37", "Andy_US", "AngelicFireHeart", "Angeliquee", "AngryAnderson42", "AngryReiklander21", "angus2", "AnilJason", "ANJ07", "Ankonian4", "Anonymal", "AnotherSpaceMan", "AnthonyRosemann", "Anthronaut", "Antonyruzz", "AntwonnTV", "Anyoof", "Anythingwrks"] }
+          - { start: "Ao", names: ["AODViperXVI"] }
+          - { start: "Ap", names: ["Aphasiac", "Aphoz", "APlushTeddyBear", "apmudkip", "Apocalyptik_Green", "Apollothg", "Apothis6869", "Appleohhh", "Applez", "Apprivoiser"] }
+          - { start: "Aq", names: ["AquaticCat"] }
+          - { start: "Ar", names: ["Arcade-Gannon", "ArcadiaDarell", "ArcaneSky", "ArcAsh", "Archangelus", "Archiantos", "ArcticAltoid", "ArcticMonarch", "ArcticNights", "Ardynis", "AresThaGod", "Aretoth", "Argemous", "Argoliz", "Argos02", "Arguingoblin", "Argwyn", "AriDev", "Arikratio", "Arkguil84", "ArkRoayle", "Arkryl", "Armyofducks", "Arniston", "Aron_Orri", "Aroura202", "Arpan101", "ARReXGaming", "Arsenic2", "Art_emis", "Arthuro_Romano", "Artificial_actor", "Artizolum", "artspider_pl", "Arwast", "Arwrock", "ARyukA7"] }
+          - { start: "As", names: ["ASDFFD", "Ashera138", "Ashhyy", "Ashrie", "AshTheDash1", "Ashxur", "asims13", "Askold", "ASquishyNerd", "AsRii", "Assaultin", "AssistantGunner", "Asstroo", "AsterionVT", "Asteriskbeta", "AstraNoctua", "astrickias", "AstroCasto69", "AstroMosq"] }
+          - { start: "At", names: ["Ateeq112", "athlon1215", "atkaz", "ATKillz", "Atlas042", "Atomic-Monkey", "Atropoz", "AttackingBerlin", "aTTaX47", "Attivoh"] }
+          - { start: "Au", names: ["audajo", "AuLevain", "Aureate_24", "Auryx024", "Aus33", "Aus_M", "AusarXII", "Austin04j", "Autarky", "Auvi-Soul"] }
+          - { start: "Av", names: ["Avekoz", "Aven0x", "Averyr", "Avionauta"] }
+          - { start: "Aw", names: ["AwakeTheSleepyDobby", "Awesome_dude", "AwesomeAres", "Awesomus54", "aWildPhantom"] }
+          - { start: "Ax", names: ["AxelMeya72"] }
+          - { start: "Ay", names: ["Ayayrin", "aydn", "AyoMysta", "Ayrtoncan", "Aytch05", "AyyyyyLmeow"] }
+          - { start: "Az", names: ["Aziraphale75", "Azkhandar", "AZN_CSpann", "AZR43L-23", "Azramel", "AzSenpai", "Azza_knight", "Azzy_Tek", "AzzyOne1"] }
+      - letter: "B"
+        groups:
+          - { start: "B-", names: ["B-Bird", "B-Echo"] }
+          - { start: "B0", names: ["b0esi", "B0SCH"] }
+          - { start: "B1", names: ["b1g14807"] }
+          - { start: "B3", names: ["B3LLARD", "B3x1y"] }
+          - { start: "B_", names: ["b_7"] }
+          - { start: "Ba", names: ["BA5TERD", "BabaBooey692", "Baby_Zeus82", "Babygrunz", "Babyhunter22x", "babykeem1", "Baco504", "BadBlood-Steve", "BadFate", "BadGam3r", "Badge2812", "Badger27", "badgifter", "Badnob102", "BadxKid", "Baertiga", "bagelur1", "Baghul", "BailerBot11", "Baitfish", "Bakaw", "Baked_Lemon", "Balblair", "baldsam", "Ballsactian", "Ballybaba", "BambusbjoernTV", "BAMFWarior", "BananaMoo", "Bananarama_8", "Bananenklops", "BanchoDrenson", "Bangeranger", "Bankiestyle", "Banshee_Constantin", "Baragon45", "Barastus", "Barba-Negra", "Barbaration", "Barbatos786", "Baron_Crumbly", "BaronBoring", "BaronVonBoom289", "Barrnold", "BarterHat", "BarTid100", "BassmanBlender_tro", "batfiowoof", "Battle0333", "BattleDaddy", "Bauringardt", "baveruper", "BAWZDEEP69", "Baxtergamer"] }
+          - { start: "Bb", names: ["BBB0430", "bbmanzz", "BBQ_Bum_Crack", "BBspeedyee2", "BbyGrl"] }
+          - { start: "Bc", names: ["BC_Astromancer"] }
+          - { start: "Bd", names: ["Bdog4evr", "BDX-Ronin"] }
+          - { start: "Be", names: ["Bealko", "Beansconsumer14", "Beanz-Aus", "Bear_Poo", "Bearbad", "BeardTox", "Beastly710", "Beck_Bristow", "Bee-Bo", "Bee66", "Beemo0", "Beenjii", "Behringer", "Ben-Obi_Wan", "benedictbutton", "BenedyktG", "BenHurX", "Benjieboy", "Benjwri", "Bennetttt", "BennJG", "BennyACE", "BennyBenardo", "bernardo9233", "Berwars", "berylrsi", "Betaxiti", "Beulshite"] }
+          - { start: "Bf", names: ["BFZ_The_Chief"] }
+          - { start: "Bg", names: ["BGBY-KN"] }
+          - { start: "Bi", names: ["Bicuspid", "Big-Red-40", "BigBadCainO", "Bigbadcraig", "BigBean99", "BigBoik", "bigbootymama", "BigCheif", "BigChunk", "BigDaddyTortuga", "BiggyB24", "BigH7", "BigHairyMan", "BiGHamoXL", "BigHop", "BigJoolsy", "bigmacss", "bigmonke", "bigreginator", "BigSligger", "BigSoccerMan", "Bigt984", "bigtone23", "Bigwes57", "Bigwheeel", "BigWheels", "BillbaSwaggnz", "BillieHatsEilish", "BillieMcCripple", "billster2006", "BinBasher", "Bindage", "bingbong420", "BingisBungus", "binsf", "BioJack", "Biotanics_MT", "birddog74", "Bisetetturans", "bizkick", "Bizzy9393"] }
+          - { start: "Bk", names: ["Bketch23"] }
+          - { start: "Bl", names: ["Bl8ke", "Blaankket", "BlaazayBee", "black_swordsman", "Blackdeath48", "BlackHoleKiller", "BlackholeSpecialist", "Blackjack88", "blackjack_brim", "Blairwitch", "BlakeInTaketv", "blanitzaone", "BlankaDtP", "Blase1324", "Blasterboy2021", "BlastZero", "Blaze_CoBe", "blazednconfused", "Blazing207", "BloodVyp3r", "Bloodyderp", "BloodyKlaus", "Blue_Solo", "Bluebulls", "BlueEcho43", "Bluehood", "BlueMoonRocks", "BlueSlayer_79", "BlueVey", "BlueWhale957", "BlueYonder", "Blutdog", "Blyythe"] }
+          - { start: "Bn", names: ["Bnkleen030"] }
+          - { start: "Bo", names: ["Bob32hi", "boba_flett", "BobBobby", "Bobby_b35", "Bobert_9", "bobfourapples", "Bobtarded", "BobySinklar", "Boedeken", "Boewen01", "bogdanovic", "Bogotar", "bohiii", "BoiledPotatoes", "bokqz", "Bolagi", "BomberHarris", "bonecrew", "Bones-299", "Bones505", "Bongsniffer", "Boofer69", "BOOMfromEarth", "Booron", "BoosterSeat", "BoozeNoobs", "borbs27", "Bored_T1", "BoredAFM9", "bosnicH", "BossyX99", "botafo", "BotEthan5999", "BotosYeti", "BouduSteack", "bounce220", "bozza2081"] }
+          - { start: "Br", names: ["BR-Javierdiv", "BR-Mango", "BRad233", "BradAlright", "Bradfrombu1", "Bradley2k", "brady2020", "BraedenA", "Brandon-Swart", "Brannagan", "BrassFist77", "Braveicarus", "BrigadierChristijn", "BriggenDudex", "Briska222", "Brizzle1", "broaderalloy", "BroodMN", "browserinho", "Brozzart", "Bruchpilot21", "BrutalHips", "Brxxz"] }
+          - { start: "Bs", names: ["bscrews", "BSF_Bonehead", "BSneaky", "BSoup", "BStory"] }
+          - { start: "Bt", names: ["btekiller"] }
+          - { start: "Bu", names: ["bubb1gum", "BubbaSparxx", "BubbleBaths", "BubbleNutz", "bubbybrooks", "Bubl3-Gum", "Buck_Flintrock", "buddasquad", "Buddy6045", "BuddyDude", "Buffas", "BuIIseye", "BuilderRobot", "Bumra", "BunchesOfPunches", "Bunkatronic", "Bunnings_Warehouse", "BurlapSlap", "Burlitz", "burn30363", "buskid", "Buster_highman", "ButterDickJones", "Butterorz", "buzzedword"] }
+          - { start: "Bv", names: ["bvanlar"] }
+          - { start: "By", names: ["Bye_Cunt", "ByMonti15"] }
+      - letter: "C"
+        groups:
+          - { start: "C-", names: ["C-a-v-e-m-a-n"] }
+          - { start: "C0", names: ["C0caCoffee", "C0ffeeBlack", "C0WB0YBEBOP"] }
+          - { start: "C1", names: ["c13v3r13y"] }
+          - { start: "C3", names: ["C3celiaa", "C3K"] }
+          - { start: "C4", names: ["C4n3d1d1o", "C4P_TV", "C4TN1P"] }
+          - { start: "C_", names: ["C_CaliBer74"] }
+          - { start: "Ca", names: ["CA_S1imer", "Cab76", "Caboose1054", "Caboose_1", "CabQrow", "CagierToaster", "Cain_abel", "cajun67", "CakeHD", "Calarey", "CaliberCon", "Caligach", "CallMeFab24", "Callmetheguy", "CallMeTyler", "callumk9783", "Camelkop", "CammyS3", "CamoSnowman", "CAMPOOO", "CanadianBaconEH", "Candrac", "Candrbal", "Candyman599", "cangJ", "CanOfCreamSoda", "CanyonDaMan", "Cap_Ezzolo", "CapArcona", "Caprediam001", "Capri95", "Capt-Insano", "Capt-Porridge", "Capt_Jim_T_Kirk", "Capt_Mithrandir", "Capt_Patrick", "Captain-Seth", "Captain-Warlock", "Captain_Cargo_Shorts", "Captain_Jturn", "Captain_Potato_Head", "Captain_Pox", "Captain_Sparkie", "CaptainAurora", "CaptainBigGuns", "CaptainClive", "CaptainKlaus666", "CaptainKottler", "CaptainKrongle", "CaptainMeeshMeesh", "CaptainPeekMe", "CaptainRetard-O", "captainthornes", "CaptainTJS", "CaptainWazu", "CaptainXil", "CaptFitz", "CaptMako", "CaptXenon", "CarbonNedrac", "CardSilver", "Caribou-Food", "carllevin", "Carlssun", "CarlTheDuck17", "Carmana", "Carnai", "Carpaccio", "CarsonLee", "carsonvii", "Cartoonkiller", "Casablmpkin", "CashBallaTMoney", "Casiah", "Castle11", "CastorPolllux", "Catachan-martijn", "CatBoyLover", "Catpie86", "Catreina", "Cattman05", "Caverin", "cawac", "CazadorG117", "CazMan"] }
+          - { start: "Cb", names: ["cbasss", "Cbeebo"] }
+          - { start: "Cc", names: ["CCG-RIOT"] }
+          - { start: "Cd", names: ["Cdiddle"] }
+          - { start: "Ce", names: ["Ceaceless", "CedrickOlivier", "ceilingworm", "Celynnec", "CeritusOrbis", "Ceyella"] }
+          - { start: "Cg", names: ["CGKGALATIC", "cgtaw19"] }
+          - { start: "Ch", names: ["Cha1n", "ChaKiiE", "Championz", "Chan_DC", "ChantZ", "Chaoskilljoy18", "Chapjacked", "check-fire", "CheekiBreeki02", "cheeseob_c-137", "CheesyOranges", "CheesySack", "Chelsis", "ChemicalBurn", "ChemVet", "Cheops86", "Chev447", "Chewbacca82", "Chewbroccoli", "Chewer", "ChewyGogurt", "Chibi_Chi", "ChicoTheSultan", "Chief-Vegas", "ChielusMaximus", "ChillSunnn", "ChillyMonkeyII", "ChineseBat", "ChipotleNapkinz11C", "Chipsdevil", "ChironDragon", "ChlorophilG", "Chocolatchocobo", "Choombah", "CHOPPY666", "Chops27", "Choriku", "Chorpp_Salaad", "Chridos", "chrisalexei21", "ChrisFPS", "chrisone", "ChrisPChickenz", "ChristianHarten", "ChristofferNOR", "Chromegon", "ChromeJokerz", "Chron0naut", "chronicula", "Chubble", "Chuckmylife"] }
+          - { start: "Ci", names: ["CiaVick", "Cigi", "Cigla", "Citizen-1796", "Citizen-905", "CitizenXarv"] }
+          - { start: "Cj", names: ["CJCHUNK", "CJJester45", "cjsquadwipe", "CJStink07", "CjTheDj0"] }
+          - { start: "Ck", names: ["CKLAR36", "CKuehl619"] }
+          - { start: "Cl", names: ["CLANKERT", "ClarityCorp", "Claseman-SK", "ClaudeZac", "cleetus-the-5678th", "CLEMENTPHD", "CloakyHunter", "ClosestMink987"] }
+          - { start: "Cm", names: ["CMDLoco", "CMDR-Nifty", "CMDR_Cornwallis", "Cmdr_Quency", "CMDR_Soup", "CMDWILLPWR", "Cmidz"] }
+          - { start: "Cn", names: ["CnEgaming"] }
+          - { start: "Co", names: ["Cobra9301", "COBRA_Chewy", "Cobra_Hammer", "CocaColaCan", "CoCoShaNayNay", "Coda_K", "Codec64", "codilate", "CodyDubs", "CoffeeAddictus", "Coincut", "COL-Jurten", "ColeWest", "collinsd121994", "ColStoryBob", "CombatGrandpa", "Comeback1310", "comemsst", "Commander_Cuddles", "Commander_Hades", "Commander_Outlaw", "CommanderGoliath", "CommanderStormSnPi", "Commissiar", "Comotosis", "Conducted", "Conexant", "congdc96", "conn_36", "Connectsx", "Convoca", "Cook13Fox", "CooksBasicBR", "Cool-Kid", "Coolguyapo", "Copper_Skys", "copperchomper", "copyyrite", "Corbatron", "Corgmeister", "CornCheeze", "CornerGamerPR", "CorruptedDevil", "corruptedmajor", "CosmicCrusader1031", "CosmosRG", "CosMoxia", "CouldntMakeAGoodName", "Coupelord", "CovertShiba", "Cowboy83", "CowboyZed"] }
+          - { start: "Cp", names: ["cpsilva", "CPT-Joshua", "Cpt-Syphilis", "CPT_Abaddon", "Cpt_Dixon_Buttes", "Cpt_Jambi", "Cpt_Melchor", "CptDarling", "CptFreddie", "CptGonzoh", "CptSgtMcWankFist"] }
+          - { start: "Cr", names: ["CrabbeMan", "crackin247", "Craigling3", "Cramhar", "Crannogs", "CrapBlaster", "Crazy1412", "CrazyContraption", "CrazyDulfin", "CrazyMofo75", "CrazyMud", "CrazytheOne", "CreamBeanMachine931", "creativeatheart", "CRIM999", "crimothy", "Crimson_Lord", "CriSpSSmacks", "Critz", "Crocodilelumps", "CrohnerPlays", "CrookedCrim", "CrossTieGaming", "crowAT", "Crusader_Chavez", "CrustyCalamity", "cruzer77", "Crxwnzy", "crygal", "Cryms0n", "Cryodrakon", "Cryptec", "crypto_cropping", "CryptoMak", "Crysrr", "CrystalCap", "CRYSTALS0UL"] }
+          - { start: "Cs", names: ["csebjorn", "csp8t"] }
+          - { start: "Ct", names: ["CT-4392", "CTekGuy", "Ctesiphon", "ctormis2000", "CTRL_FREAK"] }
+          - { start: "Cu", names: ["cubatking", "CubytoZ", "Cudgje", "Cultist-Zero", "cum_bubs", "Cumfart420", "CurlusBreadus", "Cuumin"] }
+          - { start: "Cv", names: ["CVLTLofty"] }
+          - { start: "Cw", names: ["cwesbur"] }
+          - { start: "Cy", names: ["Cyan_Omnivore", "CyanParadigm", "CyberPersona", "Cyborgium", "Cyco85", "CylerDerGrosse", "Cynex_fLx", "cynical23", "CynicalHijinx", "CYPR35"] }
+      - letter: "D"
+        groups:
+          - { start: "D-", names: ["d-arrien", "D-Classify"] }
+          - { start: "D0", names: ["D023R"] }
+          - { start: "D1", names: ["D1SM0"] }
+          - { start: "D3", names: ["D3LT4_1", "D3THftw", "D3V01D"] }
+          - { start: "D6", names: ["D6ni"] }
+          - { start: "D_", names: ["D_Stizzle"] }
+          - { start: "Da", names: ["Da-Goat", "Da_weJ_Andrew", "DaBigKaluna", "dabulda", "Dabutta77", "Dack40", "DaddelZeit", "DaddyChoGath", "DadinKelch", "Dadmac1", "DadVibes", "DaeBear", "Daedalus38", "Daegen", "Daewin", "daexpert", "DaGriffon", "DahDude", "Dakast", "DakhPhan", "DakStarcaller", "Dale2020", "DAMAG3D", "DamagedMasck", "Damastor", "Damien153", "Damone93", "DampDruid", "Daneash", "DaneBTW", "DangerRandy", "Danielele", "danielnicee", "DaniKriSTAR", "danimalvagio", "Dankatron", "DankDrake", "Dankologist", "DankSchrader", "Dannyjones7313", "DannySlidez", "danyalsarfraz", "Daphd", "Dariel_q", "DarkAgentZero", "Darkess", "Darkfoe69", "darkman_ger", "Darknxss", "DarkshadowsB4", "Darktrauma", "Darkvarsbro3", "DarkWolf99", "Daroma", "DaRouv", "DarthChiefKeith", "DarthDoger", "DarthDogma", "DarthSpence", "DARTHVAPYR", "DarthWraith", "Datawar", "DatGingerDude", "daunngoe", "dauthi84", "Davertz", "David191103", "davidbd", "DavidHC", "dawaggie", "Day_23", "Daybreaker16", "DayZeroTV"] }
+          - { start: "Dd", names: ["DDaniels", "DDOSS10", "DDowa"] }
+          - { start: "De", names: ["De-ci", "De5ert_N1nja", "De_Klos", "De_Muz", "dea_gunner", "DeadEddd", "DeadLastPlace", "Deadly-StarPut", "DeadlySin6", "DeadlyViking", "DeadMeat_DMG", "Deadspace08", "DeadWolves", "Deagleton", "DEATH-DMD-SMKR1", "DeathsPendant", "deathtob", "DeathTrooper48", "DeBACHle", "Decible", "Declan1080", "Decotheux", "decypher93", "Dedash1lp", "Deddo_Kinedo", "Deeboh", "DeeKayZ", "DeepDeere", "Default_KD", "defconik", "DEFIANT_CN4", "DefinateQ", "defnotatroll", "Degree0", "DEHunter58711", "DeliMaster", "Delios92", "DelotzGamer89", "DeltaNiche", "DeltaVictor2", "DELUUXE", "DementedSausage", "Demmio", "Demmmin", "demo93", "dennis96", "deodatus", "Deoroid", "Der_macher", "DerEisendrache", "derjambel", "dermykins", "DerNick", "DesertTiger", "Despo42", "Destinywastaken", "Detbubblegum", "detou4", "DeuexPayne", "Devastation56", "Devils-Son", "dewzy7", "DexesLTU"] }
+          - { start: "Dg", names: ["Dgeorge0693", "DGian"] }
+          - { start: "Di", names: ["DiabloDeParadis", "Dibloxx", "Dick_Reckard", "Die_Panda", "digedope", "DigiInc", "DigitalZahntechnik", "DiiDabbel", "DimaV2", "Dimon69", "Dimonoider", "Din_Alex", "Dinda", "DingieExtreme", "Dinglebungles79", "Dinko1982", "Dinomite78", "DirectorGunnerTries", "Dirk_Frimmout", "Dirt-Farmer", "DirtDiver1976", "DirtyDanTheSpaceMan", "DirtyOughtSix", "DisarmingAxe", "Disco_Dave21", "discreetbeat117", "Disheul", "Diudor", "DixieNormous69"] }
+          - { start: "Dj", names: ["dj94100", "Django_Heraclitus", "djodjo0", "DJofSparta", "Djuno"] }
+          - { start: "Dn", names: ["DNFDD"] }
+          - { start: "Do", names: ["Do_Dirty", "Doc_Morbidius", "Docan", "DocBumbershoot", "DocDoogi", "docprz", "Docsnake7", "Doctor-D", "Doctor_Artemis", "DoctorPorpus", "DoctorTimelord", "DoctorxPlague", "Dodgeviper377", "dodoThedog", "Dog9R", "doGNR", "DOK90", "Dokkibuy", "Dome5k", "Domhamsandwich", "Dominic1153", "Domrinth", "DomsterFire", "Don-Schoen", "Donalic", "DonKab", "donkeyshit", "Donlerik", "Donvicta", "Doomnomitron", "DooMPT", "Doomsabre", "DostlukHarmony", "DownCastRain67"] }
+          - { start: "Dp", names: ["DPeasyacc"] }
+          - { start: "Dr", names: ["Dr-Djinn", "Dr_Kush", "Dr_Mando", "Dr_Maze", "Dr_Monster", "Dr_Waffles", "DracoDuck", "DraconicNewt", "Dracul_Shadar", "Draiven", "Drakonnen", "DrakToxx", "Dralluf71", "Dratous", "DraukaRalh", "DrawFX", "DrBlake", "DrD00bie", "Dredyn", "DrEg0", "Dresdenn", "Dreuu", "DrewGiggity", "Drewster8", "drexy21", "DrForerunner", "DrGNOLA", "DriftyZ", "Drishti_Freq", "DrkWolf79", "DrNoobimon", "droczy", "DroolingOgre", "DropBear243", "Droxuz", "DrScholz", "Drw0206"] }
+          - { start: "Du", names: ["DubTank", "Dubzy_tv", "Duces42", "duckforlife", "Duckhkiin", "DuckingDan", "DuckWithAnI", "DudeMitHut", "dugfeiugfegfigfi", "dukeninja", "dumpsterbarbie", "DustinD-Man", "Dutch224", "DutchLemonade", "dutchwhitey", "Duvirian"] }
+          - { start: "Dw", names: ["Dwarf_Star", "DwayneAlizondo", "Dwiley97"] }
+          - { start: "Dx", names: ["DxddyRavenn"] }
+          - { start: "Dy", names: ["DY-N0", "dylangoodwin112233", "Dylanonlive", "Dynamite_Donny", "DynamoRed"] }
+          - { start: "Dz", names: ["dztrx"] }
+      - letter: "E"
+        groups:
+          - { start: "E-", names: ["E-Q"] }
+          - { start: "E_", names: ["E_B", "e_e_e_w_o_k", "E_Norma_Stitz"] }
+          - { start: "Ea", names: ["EAGLE1776", "EarlRaz", "Earsling", "Eazy_E789", "Eazzle"] }
+          - { start: "Eb", names: ["EbrithilSL", "Ebzard"] }
+          - { start: "Ec", names: ["Echo-420", "Echo_3", "Echobitz", "EchoRomeoActual", "Eckhar", "eCoLL", "EctoOne"] }
+          - { start: "Ed", names: ["Edden", "EddieZero86", "Eddylikesblue", "Eddyspaghetto", "eddywilk", "EDFkurisu", "EdgeEP", "Edrias", "EDS-Medical"] }
+          - { start: "Ee", names: ["ee3509"] }
+          - { start: "Eg", names: ["eggwithpants", "EgoMaw"] }
+          - { start: "Ei", names: ["eifachleibach", "Eightndz", "EinsFunfZich", "Eise88", "EisenTom", "Eisstahl"] }
+          - { start: "El", names: ["El-pep", "El_Pollo_Germano", "Elaian27", "elantris", "elcobenoz", "ElCucuy12", "ElderCLOWN", "Eldercrisis", "Eleffect1337", "eleke_beleke", "Element-Delta", "Elessarr", "Eleven44", "Elexxtricity", "Elgroscave", "EliasMcFly", "Elija08", "EliteVenom03", "Ellar_Lennon", "ELLET1", "Elluminati", "Elmasta3", "ElNayef", "Eloquently", "ElPazos", "ElPrimus", "Elroy2121", "Eltemaru", "Eltxiru", "eluwasiema", "ElysianEyes"] }
+          - { start: "Em", names: ["eMattCraig", "Emberclad101", "EmbossP3pper", "EminenceInShadow", "EminentONE", "Emmera", "emon777", "Emoragequit", "emp_ty", "Emperador_letal", "emtbag"] }
+          - { start: "En", names: ["Enachee", "Ender_Eric", "Enderhay", "endsss", "Enduser29", "Engazan", "Engineer_Leek", "Enilan", "EnlistCitizen", "Enol90", "EnricoUniverse", "EnsignJacket", "enteee", "Entraility"] }
+          - { start: "Eo", names: ["Eopsin"] }
+          - { start: "Ep", names: ["EpiccB1zz0", "EpicMisanthrope"] }
+          - { start: "Er", names: ["ER-Flux", "ergy22", "Erik-skills", "ErikoZetto", "Erillaz", "Eritsuu", "Erlbarn", "Erogun", "Eroos", "Erquill", "Erymanthus", "ErzaIsWaifu"] }
+          - { start: "Es", names: ["Escalatorking", "Esesel", "ESL-Z3M4v", "EsMi"] }
+          - { start: "Et", names: ["Etaphosphate", "Eth2526", "Etherwynd", "Eththos", "etzackly"] }
+          - { start: "Eu", names: ["Eubule", "Euclid1179", "Euphoria412"] }
+          - { start: "Ev", names: ["ev0_o", "evanrabi", "EvenChance", "EveRaven", "EverythingH8sMe", "Evildude101", "EvilRoySlayed", "Evo_Cry", "EvotecDE"] }
+          - { start: "Ew", names: ["EwardIlluminator"] }
+          - { start: "Ex", names: ["Exalto", "ExcaLib3arr", "Excited_Kettle", "Exegerseis", "Exerus", "ExLevEv", "ExpandedCape", "ExPeeCt", "ExplosiveHedgehog", "Exquizard", "ExRaiser", "Extraktus", "ExtremeGizmo122"] }
+          - { start: "Ey", names: ["EyeSoup", "eyjolfurge"] }
+          - { start: "Ez", names: ["Ezleive", "EzM0N3Y801", "ezr23", "EzraTheGreat"] }
+      - letter: "F"
+        groups:
+          - { start: "F1", names: ["F1edermausmann"] }
+          - { start: "F3", names: ["F3arlessGhost25"] }
+          - { start: "Fa", names: ["Fabrus", "FabulousCargo", "FaceModern", "FAIMAN", "Fajin", "Falador1981", "Fallen120", "FallenLeaves", "FalseCrown69", "famastik442", "Fang_95", "FangoWolf", "Fanrik", "FantaLemonn", "farmerr", "faroutg", "Farsight112", "FarsteVennum", "farter123", "Fast_Car", "FatherBill", "Faufnier-666"] }
+          - { start: "Fe", names: ["Fearix", "Fedz-z", "feetup", "FeignZephyr", "Feldisser", "Felix_Viatorum", "felixbackarnes", "Felixthecat16", "fencinbenson", "Fer0m", "Ferblur", "Ferrex", "fettuccineplayboy", "Fevincanerhis"] }
+          - { start: "Ff", names: ["FFC_Lord"] }
+          - { start: "Fi", names: ["FidelCashflow12", "FierceHellfire", "FierroF", "fierydragon3", "FilipZerjav", "Fimbulv", "FingolfinRSI", "Finn_Voight", "Finnsta", "finquand", "Finschko", "FireFxtAce", "Fireking1115", "FireStorm998", "FirstGibbon", "Fishwa", "FitzChivalry_95"] }
+          - { start: "Fk", names: ["fknra"] }
+          - { start: "Fl", names: ["Fla5hback", "FlaemZ", "Flagioz", "FlakHD", "Flakreate", "Flamien", "flamingrazeslayer", "Flash90", "Flashbang_86", "FlasHvFaL", "Flashwaniak", "Flasky", "Flav0rT0wn", "Flawless01", "FleetEngineer", "Fleggz", "FLETCHEM", "FlexBro", "Flintdad76", "Fliphsie", "Floeren", "FloKiton", "FloopyFlop", "Floppaganda", "Floppy_28", "FloridaWoman", "FlowBeatBox", "Flowmass", "FloydTheShark", "Flubberkutje", "FlushedFire", "Flut", "Flux_Iron", "Fly0VER", "Flying_Toaster01", "Flyingbboy"] }
+          - { start: "Fo", names: ["foggyboy", "Foncu", "Fonzarelli_Jr", "FoodStampBandit", "FOOFIGHTER2424", "footpicmp4", "formula2307", "Forsworn_Quasar", "FourTwentyDK", "FousmanGr", "FoxTrot120", "foxtrot420"] }
+          - { start: "Fp", names: ["FPS_Faded"] }
+          - { start: "Fr", names: ["Fr1ck3", "Frank_Pros", "FrankDonk69", "Frankie117", "Frankx0x", "Frankynat0r", "Frawstyy", "Frazmister", "FreddieBebopJnr", "Freddyg62", "FreddyInDaClub", "FredMeebly", "FredyTheChicken", "freebacon", "Freevader", "Freezer-man", "Freezy099", "FremenBlade", "FrenchVanilla", "FreshOJ", "FreshPepper", "Frey95", "FreyrONott", "FringeTransit", "Frinty", "Friscoz", "FrostBite7686", "Frozen_Predator", "fruitybear25"] }
+          - { start: "Fu", names: ["Fuggerhugger", "FullTimeDragon", "FULLZILLA", "FunFunFranko", "FunkyBlaster", "funzy181", "fupeng", "Furious_FA", "FurryTime", "fussK1DD"] }
+          - { start: "Fv", names: ["Fvanp"] }
+          - { start: "Fx", names: ["FxPuzzle"] }
+      - letter: "G"
+        groups:
+          - { start: "G-", names: ["G-Rano"] }
+          - { start: "G0", names: ["g00dwin75", "G0dking", "G0ld3n_Fr33m4n"] }
+          - { start: "G3", names: ["G33n4n"] }
+          - { start: "G4", names: ["G4T0"] }
+          - { start: "G_", names: ["G_I_Joseph"] }
+          - { start: "Ga", names: ["Gabb0dsq", "Gabe0305", "gabemelero", "GabrielHellmark", "GalacticGecko", "Galames", "GalaxyGlide", "GalaxySixtySix", "GallaghersGhost", "Galzaroth", "gamer169", "gamer_993", "Gamerbot43", "GamerSteve", "GAMExOnly", "Gangjuju", "Gardilar", "Garlors", "GarstigerGecko", "Garyperke", "GauchoPanda", "Gawsome0", "gazuaa"] }
+          - { start: "Gb", names: ["GB4"] }
+          - { start: "Ge", names: ["GebrateneEnte", "Gecoco", "Ged63015", "Geekster1127", "Geezee", "Gelders", "GellerVoid", "GELON4DE", "GeneralCallahan", "GeneralParrot", "Generation137", "GeneReynolds", "GenghisKhansSon", "GenghisPrime", "Genixorz", "Genthes", "Gentle13", "Gentlespie", "Geonidus", "George15", "Georgeito", "GeorgVonFrundsberg", "GER-Trolly", "GERAMY", "Gerinhier", "German_Space_Pilot", "germanleader"] }
+          - { start: "Gg", names: ["ggm589"] }
+          - { start: "Gh", names: ["Ghargon", "GHilliECK", "GHOST-3", "ghost-nl", "Ghost_Cry", "GhostFaceChilla", "ghostharibo", "GhostWarriorAlpha", "Ghozst1"] }
+          - { start: "Gi", names: ["Gi4Joe", "Gibbonz", "gilsaws", "Gin8", "GingerGeneral", "Gingerinspace1", "GioniBravo", "giorfjan", "GIRAFFE_LEE", "GirthDrake", "gitox12", "Gizmoticon", "GIZZI_TheBest"] }
+          - { start: "Gk", names: ["gkka"] }
+          - { start: "Gl", names: ["Gladi0s", "GlamisDuneTrash", "Glatharth", "glemau", "glovejoy"] }
+          - { start: "Gm", names: ["Gman2425", "GMAN420"] }
+          - { start: "Go", names: ["Goblinz0", "Godiva", "GodKen", "GodofMonkeys", "Gojolus", "GoldEagle45", "Goldoning", "Goldorakk", "GonZodiac", "Gooba01", "Goobiac", "Goobor", "GoodGuyMatty", "GoodKid", "GoodStaff", "Googooplex78", "Gooosse", "GooRo", "GOREXX", "Gorlicon"] }
+          - { start: "Gr", names: ["Gr33N_MaGiik", "Gr33nT3a", "graffixkid", "Grafy", "Grantito", "Grasse", "GraviitY_XXIV", "gravitone", "GravyTrain4", "graydarkwhite", "Grayration", "Greed-Dasher", "GreekEcho", "Greemich", "GreenDoge", "greenfar72", "GreenMangO", "GreenPh4ntom", "Gregory666", "Greig0141", "Grengun", "GreyBjorn", "Greylupi", "GreysonRain", "Griff-Danger", "GRIFST3R", "Grimlock0508", "Grimmor", "Grinblish", "Grinch1", "Gringus", "Griniely", "GrinningKat", "Grischem41", "Griziel", "GrizzlyAR15", "Growlerr", "GrumpyOldMecki", "GrumpyToeNail"] }
+          - { start: "Gt", names: ["gtnicholas", "GTNJamesbond", "GTron"] }
+          - { start: "Gu", names: ["Gu33er", "GuacamoleToby", "GucciiGary", "gunanna", "Gunthr", "Gunut", "guru2k02", "gusebumps", "Gustopha", "Guszera", "guyzer0"] }
+          - { start: "Gz", names: ["Gzwar"] }
+      - letter: "H"
+        groups:
+          - { start: "H-", names: ["H-a-m", "H-Finch"] }
+          - { start: "H0", names: ["H0b0kin", "H0WLER"] }
+          - { start: "H2", names: ["H2so4ice_01"] }
+          - { start: "H8", names: ["h8rr"] }
+          - { start: "Ha", names: ["Hadluf", "Hagard", "Haithwaite", "haiyu", "Hajonk", "Hakon-1", "Hal3000", "Halck", "Halic0n", "haluter66", "Halyzz", "HamiMelon", "Handsome_Peasant", "Hangs-So-Low", "HANKinHD", "Hannes-Flesner", "Hans_G", "HappieUnicorn", "Happy_Merchant", "HappyMiner", "HappySaddy", "Haran_Benjo", "Harbleknobs", "Harbulary_Batteries", "harmonb", "Harrgunn", "HarryDanglerMKI", "Harsku", "haryshlongo", "Hashibal", "HassKriss", "Hattifnatt", "Hauptumgebung", "Hauronolitiax", "Havoc_One", "Havvok14", "Hawkears", "Hawkoboy", "HazzaG19"] }
+          - { start: "He", names: ["HE47HN", "HeadlessHorse", "HEADSHOOT_KIT", "Headturna", "HeartTickler", "HeavensDevil", "Heavyarmskai", "hedgehog88", "Heinz127", "HelixToday", "Hellcat01", "HelloFriends1", "Hellstyx", "Helmaks", "Henezdeaop", "HennerzTheGreat", "Henrexe", "henrik9898", "Henriur", "herbiehancuck", "Hernels", "HeroBeanie", "Heroshiy", "HerpoTheFoul", "hertzdonut", "HERZZO", "Hessi81", "HeulDoch98", "Hex_the_Warlock", "Hexenic", "HexicAldent"] }
+          - { start: "Hf", names: ["HFH_Maulwurf"] }
+          - { start: "Hi", names: ["HiddenMonkey77", "Hideniso", "Higeiris", "HighDro619", "HIGHLANDZ_916", "Hiimconor", "Hikaru959", "hilul1992", "Hinkulainen", "Hippothamus1337", "Hipsturd", "Hiro_YourDarling", "hixD"] }
+          - { start: "Hj", names: ["Hjalee"] }
+          - { start: "Hm", names: ["HMCSFMF2007"] }
+          - { start: "Ho", names: ["Hobbnob", "Hodgkiss", "Hokey", "HokiWu", "HolmeSweetHolmes", "Holsy", "homehome15", "HonoredChief", "Hoodmaster", "Hopeia", "Horikachi", "Horizonn", "Horokussa", "Horse_Boii", "hotshowers", "HowDoYouLand", "HowlSpartan", "Hoygans"] }
+          - { start: "Hp", names: ["HPCAN", "hppilot1000", "hpw917"] }
+          - { start: "Hr", names: ["Hrishmeister", "hrLander"] }
+          - { start: "Ht", names: ["htecamo"] }
+          - { start: "Hu", names: ["Huck83", "Hue_Jassman", "Hughmo", "HuhWizzle", "Hunelballoshs", "Hunte", "Hunter-Baron", "HuntingWolf99", "Hurein94", "HuyT"] }
+          - { start: "Hy", names: ["Hy9erNova", "HydraOrion", "Hyjack5", "hyldal9012", "HYP3RRR", "HyperChilliMan", "Hyperfinity", "HyperHornet", "HyperionX1", "hYYdra"] }
+          - { start: "Hz", names: ["HZOOMB9666"] }
+      - letter: "I"
+        groups:
+          - { start: "I_", names: ["I_am_a_DLC", "I_Amped_up"] }
+          - { start: "Ia", names: ["iAbood94", "Iacerta", "iamacrazyman", "iamnyx", "IamViper", "IAN_AG"] }
+          - { start: "Ic", names: ["Ic4ru5Ph3ll", "IcarusFBE", "IceHound", "IceKube", "Icemet", "Iceraptor", "Icey007", "IceyIc3", "Ichig00", "ickbaba", "icomsic", "IconicGosling", "IcyRain"] }
+          - { start: "Id", names: ["ID-Ghost", "Identic", "idontwantraviolis"] }
+          - { start: "Ie", names: ["Iefniek", "Iegor", "ieued"] }
+          - { start: "If", names: ["If3k"] }
+          - { start: "Ig", names: ["Iggernears"] }
+          - { start: "Ih", names: ["Ihaup", "ihlmon"] }
+          - { start: "Ii", names: ["IIAdamII", "IIIFoxhunterIII", "iiLokii"] }
+          - { start: "Ik", names: ["Ikaari", "iKempa", "Ikrive"] }
+          - { start: "Il", names: ["Il-Drugo", "ILightfiftyI", "illasarus", "ILLeniumfalcon", "Illustalkero", "IlMandrino", "ILONGI", "iLUK"] }
+          - { start: "Im", names: ["imClarkzy", "ImDad", "ImGenius", "ImIsaac", "Imitablemeat", "ImJustDubzzz", "ImLarsh", "imMonkie", "Immortalking4", "ImNotSoSureBro", "Impaled69", "Imperial_Halal", "iMrHyde", "ImScreamin", "ImSloth", "imZolo"] }
+          - { start: "In", names: ["inckie", "IncrediblyBased", "Inertia314", "Inexus888", "infamous_gritty", "InfernaleTheOne", "Infinitas13", "infinityaruz", "InfluenzaAH1n1", "Inknectu", "Inmo_omni", "InOvation2k", "InSaned", "Insomnialatenite", "inspector_cat", "Interfectoren", "InternetExplorer503", "InvertedTaco", "INvitus007"] }
+          - { start: "Io", names: ["IoriDyson", "Iosua"] }
+          - { start: "Ip", names: ["iPlayPc"] }
+          - { start: "Ir", names: ["irlk", "IronBannana", "ironicfate18", "Ironus_Maximus", "Irrwahn"] }
+          - { start: "Is", names: ["issamezany", "Isthisadream"] }
+          - { start: "It", names: ["Itachi_Uchiwa", "ItarianStarrion", "itch_is", "Its_Bry", "Its_Maz", "its_saga", "ITSB1GR3D", "ItsBrandonOh", "ItsjeboyResve", "ItsmetheGhost", "itsmeveee", "ItsYourFather", "ItYourSenpai", "itzBrandqn", "ItzScarecrowYT"] }
+          - { start: "Iv", names: ["Ivan_Kalita", "IVIOLATE", "IvoryKnife"] }
+          - { start: "Iw", names: ["iwantafrosty"] }
+          - { start: "Ix", names: ["IXNightshadeXI"] }
+          - { start: "Iz", names: ["IzennX", "Izsvan", "IzyGam1ng"] }
+      - letter: "J"
+        groups:
+          - { start: "J0", names: ["J03J03", "j0nez"] }
+          - { start: "J_", names: ["J_Rage"] }
+          - { start: "Ja", names: ["jaahnn", "jaap-lallie", "jaaypeea", "JabberWocki", "Jack33", "Jack_Decay", "Jackd353", "JackNavarre", "JackNEddie", "Jacko318", "jackofastora", "JackoPear", "Jacktack", "JackVilla", "jah_peter", "JahLion", "jajustinx", "jake867", "Jakes1750", "Jalon", "JamesAtWar", "JamesIvarsson", "JamesJazz", "JamesNervous", "JamesPstrong", "Jamesson", "Jammess", "Jannglee", "Jannik13", "japanese_mango", "Japsae", "Jaro79", "JarvisDog", "JasonX1", "Jasron", "JaTeFoDy", "Javscat", "JaxAttax", "jaxXtheXripp3r", "JaxyBoi", "jay2617", "jayfazr", "Jayian", "JayR8981", "JaySqueeze", "JayTheCargoKid", "JayWhiteOne", "jazzclub"] }
+          - { start: "Jb", names: ["JB_48"] }
+          - { start: "Jc", names: ["JChux", "JCPOT", "jct0213-deleted"] }
+          - { start: "Je", names: ["JeanLessale", "JediHustle", "JediSensei", "Jeegan", "jeganerikke", "Jegga1", "Jel_99", "Jenno25", "Jenor", "Jet05", "Jethrowup", "JetiTheYeti", "Jetrosario1", "Jetty20", "jeyynets"] }
+          - { start: "Jf", names: ["JFKgotRekt"] }
+          - { start: "Jg", names: ["jgamy", "JGBrimRocks", "JGeils81"] }
+          - { start: "Jh", names: ["jhomsey1"] }
+          - { start: "Ji", names: ["JibiLine", "JiggyD", "JimbusCrimbus", "JimmothyNeutron", "JimmyJohn", "Jimmythecow", "Jinxy2k", "Jirsch", "JitterBot"] }
+          - { start: "Jk", names: ["JK_Primetime", "JKU"] }
+          - { start: "Jm", names: ["Jmanstroker"] }
+          - { start: "Jn", names: ["JNCIP", "JNR_M4XY"] }
+          - { start: "Jo", names: ["jobobcowman", "Jockey_Jay", "Joe_Momma", "JoeBZ", "JoeCrisix", "Joeku", "JOEPON", "John_Smikk", "JohnKokki", "Johnny2pies", "Johnny_Rotten", "johnnyhrebar", "JojoJester", "Joker-Actual", "jokerYNWA123", "Jolerty", "Jomevielomans", "Jomoferris", "JonasHeist", "jonjonb101", "Joonlee", "Jooperd", "JooWishPenny", "Jornel_Loridia", "Jorrojo", "josekun16", "Josh1044", "Joshmanjones", "jotoisinspace", "JourneyDE", "Jowafa"] }
+          - { start: "Jq", names: ["JQL123"] }
+          - { start: "Js", names: ["jsherwood0", "JstLn", "JSTMatt", "jsuperior"] }
+          - { start: "Jt", names: ["Jthutson", "JTizzBizz"] }
+          - { start: "Ju", names: ["Ju2tM4c", "Jucifr", "JukaBear", "Julashek", "JulezRules", "Julian006", "Jump98", "Junairi", "Junarn", "Juniper_H", "JUR45516", "just_guzzi", "JustBronkoDE", "Justin158", "JustinStayBustin", "Justkhriz", "JustLunyie", "JustManatee", "JustMeRSN", "JustXBro", "JutonSC", "Juvos", "JUZOMI"] }
+          - { start: "Jv", names: ["JVK007"] }
+          - { start: "Jw", names: ["JWa1ker"] }
+          - { start: "Jx", names: ["JX1337", "jxelle"] }
+          - { start: "Jy", names: ["JymReaper"] }
+      - letter: "K"
+        groups:
+          - { start: "K-", names: ["K-Chase"] }
+          - { start: "K0", names: ["k00lkilla"] }
+          - { start: "K2", names: ["K2steel_4009"] }
+          - { start: "K3", names: ["k3v0c"] }
+          - { start: "K4", names: ["K4schii", "k4sH-xD"] }
+          - { start: "Ka", names: ["KABOII", "Kachiga", "KadenMcA", "Kadser", "Kahn_Geldhide", "KahunaChrome", "KAIEl_x", "Kainedog", "Kaiser-Von-LilHelm", "Kaito_Yizon", "Kaiyak21", "Kakabel", "Kal408", "Kalagru", "Kalco", "KalehHud", "KalElME82", "KalypsoDC", "Kamisama910", "Kane_Vargas", "Kanenax", "Kanyewest69", "KanyeWForPresident", "kapl144", "kaprutt", "Kaptan-Evren", "Kapteeni_Aalto", "Kara_Avril", "Karazy", "Karfusu", "Karibaroxx", "karlthorne", "karolekk", "Karvq", "KataliVT", "Katar1975", "Kaunewy", "Kawa1l", "kay_dreaming", "KayneS", "Kazemanzako", "kazmik", "Kazuya_75"] }
+          - { start: "Kb", names: ["KBK96"] }
+          - { start: "Ke", names: ["keedster", "Keeeno", "KeezysWxrld", "keithbulka", "KeithTheBat", "KEJA850", "Keksgesicht", "Kelrun", "Kelzer", "Kennor", "KenoK-42", "Kenpach", "Kenways01", "Kerens", "Kermit100", "Kervin0", "Kesius", "KevBot118"] }
+          - { start: "Kg", names: ["KGO"] }
+          - { start: "Kh", names: ["Khoda_430", "Khunoo1"] }
+          - { start: "Ki", names: ["Kidwell", "KiiiX", "kikharito", "Kilfane", "kilianz", "KillerCucumber", "killerhut69", "Killerkooly", "Killeyzib", "killMOOSEkill", "KillStealz", "KiloEazy", "KiloEight", "kilted_troll", "kimarhy", "KimerianBlade", "KimGalland234", "KimJongUno", "Kimmi1", "Kindagubb1", "King-Phisher", "King_Offa", "kingblump", "KingHhyyted7", "KingJingaling", "KingKai", "KingNovaPrime", "KingOfBears", "KingofPatar", "KingofTheHyl13", "KingSavage2000", "KingSteel", "KingZeroKiryu", "KinkedPineapple", "kinus1", "Kippekont", "Kippers77", "Kirfac", "Kiritospaceblaster69", "Kirt213", "Kirufureimu", "KittyItalianBoy"] }
+          - { start: "Kk", names: ["KKnD1129"] }
+          - { start: "Kl", names: ["KLAUS-ACE", "Klendatu", "klyed1"] }
+          - { start: "Kn", names: ["knaack", "Knight_Draig", "Knight_Night0115", "KnkyMcButtrBall", "Knorry", "Knowngorilla"] }
+          - { start: "Ko", names: ["KoalaBalla", "KoiCat", "KoichiTaroz", "Koko101", "Kola11243", "Komoheric", "konnj", "KonstantK", "Konungdr", "KOOPA69", "Koppucmo", "kos1k", "koudaik"] }
+          - { start: "Kp", names: ["KPTN-DevNull"] }
+          - { start: "Kr", names: ["Kraken1-1", "Krakyn", "krasmazov", "Krawboio", "krazy_ian", "Krimsiik", "Kripzz", "Kris_cross", "KristineAnderson", "Krogan-Wrex", "KrrockZ03", "KrustyKommander", "Kryop", "Kryptonitee28", "KrystynSRL"] }
+          - { start: "Ku", names: ["Kuchi007", "kundajakcepCZ", "KUNGFUQ", "Kurav", "Kurisu97", "Kurni", "KuroiRaijinSama", "KuroVR", "Kurren", "Kurt771", "Kurt_J", "KushColin", "Kushin", "KushMuffin", "kustqm", "Kuszi"] }
+          - { start: "Kw", names: ["Kwozzy"] }
+          - { start: "Ky", names: ["kylehall", "Kysah"] }
+      - letter: "L"
+        groups:
+          - { start: "L0", names: ["L0-R3", "L00pBack", "l0calh0st"] }
+          - { start: "L3", names: ["L3387", "L3CHe", "L3Gi0N_40"] }
+          - { start: "L_", names: ["l_rawr_l"] }
+          - { start: "La", names: ["LA27", "LACHIEOC", "Lacyroby85", "Ladish", "LaggyCrxw", "Lagoose", "lALeel", "Lamb0rghini100", "lamtel", "LandoStarCitizen", "Lanimus", "larsieparsie", "larsler13", "LastOnvoy", "Laszler", "LatourOfc", "Latrus", "LatteTime", "Laughing2099", "lavenderrabbit", "Law-holder", "LawBourne", "Lawwtz", "laxspartan007", "Lazagram", "Lazurite", "lazycephalopod"] }
+          - { start: "Lc", names: ["lClonedl"] }
+          - { start: "Le", names: ["Le-batard-de-Kosigan", "Le_Ja", "Leadfodder", "Leaky_Teapot", "LeavesUnderSun", "LeBaronBlanc", "lebawra", "Leeky569", "Leetlebeetle", "Legacynzw2019", "Legend_Xiang", "legitdude076", "legittt", "leighsmithuk", "LeleOnGaming", "lellosnow", "lemmingbo4", "Lemontus", "lennert1982", "lennx", "Leon-s552", "leon5v", "Leongxly", "leonistosg", "leozap", "LeslieThaDefilr", "LeviMat", "Lewis32", "LewysGeorgee", "lexurious", "Leyalee"] }
+          - { start: "Lg", names: ["lGinger-Ninjal"] }
+          - { start: "Li", names: ["Libertines", "Lieght", "Lieutenant_Dan_Taylor", "Liftted", "LightSky", "lightxbearer", "lil_giss", "Lildrummaboi1", "LilGhosty", "LilJimmy", "LilKodak", "lille_aasi", "LilPissedOffToast", "Lilskoobi", "lilsmurf94", "liltaco24", "LimeOne", "limuruu", "Linne", "Linus-Mandrake", "Liphor", "Lister-Fiend", "litchef02", "Littig1996", "Little_Cato", "Littlet0452", "Livaii2408", "Lively_Miller"] }
+          - { start: "Lk", names: ["LKSoosa023"] }
+          - { start: "Ll", names: ["llight1"] }
+          - { start: "Lm", names: ["LMFYP", "LMR69"] }
+          - { start: "Lo", names: ["LoamRoamer", "Loatheasone", "Local_Asian", "localgh0st", "Lodes950", "LoftyLeaf", "Logamers", "LoganDatDog1", "logeyniedz", "Logosveritas", "Loj91", "LoliPanzer", "Lone_Shadow14", "LoneWulfen", "LongSchlongBandit", "Loofa", "Look_This_Up", "Loontic20", "loots_alots", "Lootwig", "Lopez305", "Loppi", "Lord-Foxinabox", "Lord04", "Lord_Soupbutt", "Lord_YJ", "Lord_Zetranix", "LordCohiba", "LordDobersift", "LordExcalibur", "LordOfMonkey", "LordPH", "LordSixth", "LordSukkerlyn", "Lorenzo_87", "Lorenzo_Selzam", "lorenzoarrebenta99", "Lorva", "Lost_Pingo", "Louis_Wood", "louisandmatt", "Loupio74800", "LowQualitySpoons"] }
+          - { start: "Lr", names: ["lRumrunnerl"] }
+          - { start: "Lt", names: ["LtChaosP"] }
+          - { start: "Lu", names: ["luap6", "Lucas12h", "lucasabah", "lucifer1205", "LuckyPoison", "LuckyxDevilx", "Luddich", "Lufonx", "Luft-Waiffu", "Luhwonkum", "Luke1990", "LukiDaKid", "lukiluke", "LuNaChris", "LunaK335", "Lunpi", "Lupescair", "Luriel627", "Lurio", "Luukerrr11", "Luve-IX", "LuxAmantis"] }
+          - { start: "Lx", names: ["LxndrSonGoku"] }
+          - { start: "Ly", names: ["Lycanon", "Lykan3D"] }
+      - letter: "M"
+        groups:
+          - { start: "M0", names: ["M0gli", "M0N74R0"] }
+          - { start: "M1", names: ["M11LuS", "M1LXN"] }
+          - { start: "M4", names: ["M4tt14i"] }
+          - { start: "M6", names: ["M67"] }
+          - { start: "M_", names: ["M_rphy"] }
+          - { start: "Ma", names: ["MaartJuniOr", "Macawayne", "MaceWlndu", "Macgoogle", "Machac", "Machazerd", "MackinatorX", "Mad_Mulligan", "madcunt", "Maddogg", "MadePieBald", "MadJackHatter", "Madkrelar", "Madrigol", "MadSandstorm", "MadsBoss", "MadZoink", "Maellyiod", "maelstromFrost", "Maester_Gekko", "MagDonaldsLady", "Mageboots", "Mageous", "MagicMo", "magicmurray", "Magna_Skorm", "Magnus-Black", "Magnus987", "Maikdrumm", "Maillou98", "Mailmander", "Maivor", "Maizon", "majestic08", "Major_Fault", "Major_Havok", "Major_Massacre", "Major_Tom94", "MajorLeeBaked", "Makarov45", "MakeLoveNotWar", "Mako-TDW", "Makurang", "Malamute67", "MaleficMalice", "MaliciousPrick", "Malnavadasz", "maluqco", "MamboASM", "Mandaloriano96", "mandave", "Mandopudlian", "MangyMutt", "Mantikora3389", "Marasketel", "Marcos_Arelios", "mardocc", "MariahBlood", "Marketes", "MarkIsBroken", "marktheslayer22", "Markusb", "MarlboroCowpoke", "Marluna", "Marshmonster44", "martor", "Marusz", "MarxuDE", "MaryManta", "Masakari25", "masedgod", "Massiimo", "MassiveIrish", "Master_Cimi", "Masterjames06", "MasterMentat", "MasterShinobi84", "MasterYoda21", "Matches-Malone", "Materp", "MateuszFraniczek", "MathEnjoyer", "MatMeisterX", "Matmoo2", "MatskaT", "matssvendsen", "mattcooley67", "matte_med", "MattHatter24", "MattMachine27", "mattwez_18", "Maveric_1", "Maverick4638", "Maverick_77", "Max04", "MaximTheBear", "MaximussRex", "Maxiuxus", "maxmix", "Maxx4u", "maybepluto", "mayday150", "MayhemXT", "MayorDoctor", "MayZee"] }
+          - { start: "Mc", names: ["Mc-Creamy", "Mc_Dankey", "mcalduud", "McBrayden", "McGoo2000", "McGoo555", "McGreasy99", "McMooolie"] }
+          - { start: "Me", names: ["Meadowow", "MeatChips", "MeCroc", "MedicoDellaPeste", "MedicSaver", "Mediom", "MeechM", "meirl", "mejwak", "MekManiac", "Melvord", "MemeMasterLuke", "Menaced", "MeowGoesCat", "Meowtilater", "Mephistophe1ian", "merakoteam", "mercul", "Merena", "Mergalf", "Merit2ht", "merlata", "Merlin1306", "merlinsbones", "MesonAustenite", "Mestrah", "Metophobia", "Metroquadri", "metylester"] }
+          - { start: "Mf", names: ["Mfischii", "MFkr"] }
+          - { start: "Mg", names: ["Mgdej"] }
+          - { start: "Mi", names: ["michael_wieland", "MicroLunar", "Midnight_Calamity", "MidnightSpaceMonkey", "Midst_thieves", "midWst", "Miggemigge", "MikeHawk9696", "MikeLit-EMS", "MikeRusso1233", "mikhail-donavich", "MileHighGuuy", "miles6419", "MilkManscow", "MillenniumFox", "MindFlayeR57", "MindPlay", "Mineao", "Minimey", "MinimumWager", "Miningmanias", "miquu", "Mirals", "MircoHardcore", "Mirkonator", "Misaki2D", "mischiefmakers", "Mistakeswerejustmade", "Mistchivous", "MisterChedda", "Mistercruster3", "MisterJD"] }
+          - { start: "Mj", names: ["Mjoorn"] }
+          - { start: "Mm", names: ["Mmeister", "mmyatt95"] }
+          - { start: "Mn", names: ["MNM1226"] }
+          - { start: "Mo", names: ["Mod350", "Modaxe", "ModMassive", "Mofsera", "MoistMans", "MoisToast", "Mok3yXD", "moldysporks", "MoneyHunter6", "Moneymaker030", "monkeypips", "Monnotman", "MonoltihicStar", "MoodyCueBall", "mooikiye", "MookTheMan500", "MoonDoggye", "Moose-Meat", "MooseyPoo", "Moredread1978", "MorenDinHilser", "Morgenstar", "Morillo", "Morochan", "Morrison235", "Mort3nB", "Mortally-Challenged", "Mortarphine", "moserah88", "Moudus", "Mountainseeker"] }
+          - { start: "Mr", names: ["Mr32Bit", "Mr_Crusader_Man", "Mr_Fried_Rice", "Mr_Hanky_Man", "mr_mampel", "Mr_Mudcrab", "Mr_Navigator", "Mr_Repair_Man", "Mr_Shadow_24", "Mr_Sunshine001", "MrAlienLlama", "MrBaldBoy", "MrBiblyBoo", "MrBlocker", "MrBurnsJr", "MrChampo", "mrdie606", "Mrdizzy14", "MrGoodstar", "MrGreen13", "MrJulemanden", "MrkFuzzy", "mrkri", "MrLiable", "MrLongwood", "MrMaritimer", "MRMeeseekss", "MrNelly", "Mromppu", "MrP33bz", "Mrpotato12004", "MrRobinsson", "MrTheSquid", "MrUnknown3", "MrWane", "MrxRaZaRx", "MrZorki"] }
+          - { start: "Ms", names: ["MS91", "MSGTango"] }
+          - { start: "Mt", names: ["mtndewbajablast", "mttnmrm", "MTUNIT"] }
+          - { start: "Mu", names: ["MudxMalik", "Muffins_In_Space", "MujjO", "MulliAT", "MultiHunter", "Mundilfari", "Munimortal", "Musclebus", "MushudragonUSA", "MuskokaBear", "musliman", "muteprotest", "muudbone"] }
+          - { start: "Mw", names: ["MWill"] }
+          - { start: "My", names: ["MyCrowWave", "Mykimyke", "Mylene-Courtenay", "MyNameIsTobi", "Mynttin3n", "MyRottieTy", "MysteryShidder", "MysticalBear", "Mythfro"] }
+      - letter: "N"
+        groups:
+          - { start: "N0", names: ["N0ubit", "N0va_42"] }
+          - { start: "N1", names: ["N1ke231"] }
+          - { start: "N_", names: ["n_flash"] }
+          - { start: "Na", names: ["Nachuywamto", "NadeAxe", "NadeWin", "Nagnet", "Nalysis", "Namechangeme", "namedemperor103", "namelessAU", "NameWeg", "Namvie", "NannersEh", "NanoRebel", "Nanox930", "Narcissist_X", "Naresha", "Naspetin", "NateElit3", "NateG007", "NateTheGreat2022", "Nathanana", "NathanSnow", "Nathkrull", "Natsfan28", "Navaut", "navrocking", "NayXuh", "Naznarock", "Nazrem", "Nazza1307"] }
+          - { start: "Nd", names: ["nDomitus"] }
+          - { start: "Ne", names: ["nebulaluix", "Necr0spilia", "Necrodisiac", "Ned_Gerblansky", "Nedaeus", "NeetoIsntCute", "NeKit126", "Nemo0618", "Nemy_Zero", "neoisgaming", "Neomasster", "Neon_Tiger_DXB", "neoneoneoman", "Neonix350", "NeOpX", "Neptune8", "Neragg", "Neratix", "Neschmoth", "Nestah", "Nevan51", "NewChrollo", "newjeansneverdies", "Nexhype", "nexking", "Nezzy22"] }
+          - { start: "Nf", names: ["NFGprod"] }
+          - { start: "Ng", names: ["NGHTRNNR"] }
+          - { start: "Ni", names: ["Niccaman", "Nice660", "NickS055", "Nicmax5", "Nico_Harabura", "Nico_Swahgner", "Nicolas016", "NicOliveira", "NielsLb", "NieR_YoRHa", "Niermann", "NighthawkFearful", "Nightmare1385", "Nightmare3A", "Nika_Cheese", "nikobellllic", "Nikolaipilot", "Nikoli_Rikoli", "nil0330", "Nilam", "NilsonNilsonson", "Nimauria", "Ninerr", "NinetailKitsune", "Ninjacro", "Ninjahsage", "ninjar_dude", "NINTHGHOST", "Nisot", "Nitano", "Nitem-TV", "Nivlokian"] }
+          - { start: "Nl", names: ["NLR_Salty"] }
+          - { start: "No", names: ["No-Marcy", "no-money", "NoahFastel", "NoahMercy", "Nobbin01", "Noble-2-7", "noblenight16", "NobleSixB312", "Nodoro", "Noiisse", "NOJA04", "NoMaam", "NomadJD1", "Nomandy", "Nonni_da_Best", "nonoids", "nonsleep", "nonsolonoia", "NORDFURY", "NordicBattalion", "norgebs5", "Noridge", "Norlar", "Norman_Drake", "Northeye", "NorthParty", "NorthstarRonin", "NosferatuAmon", "nosync", "Not_A_Bear", "Not_The_Doctor", "Notawuss", "NotBoB99", "Nothematic", "NotLeooo", "notruwan", "Nova294", "NovaAdu", "NovaHunter85", "Novalone", "NovaRay", "Novasur", "Noypi21"] }
+          - { start: "Nu", names: ["Nubbish", "Nubcakez", "NudiePants", "NuggsMalone", "Nuhyh", "Nullsun", "NullUser", "NullZer0", "Numbtongue", "NutSeeker12453", "Nuttm"] }
+          - { start: "Nv", names: ["NVSBLE"] }
+          - { start: "Nw", names: ["nwolfe"] }
+          - { start: "Nx", names: ["nxls"] }
+          - { start: "Ny", names: ["Nyawul"] }
+      - letter: "O"
+        groups:
+          - { start: "O-", names: ["o-Archangel-o"] }
+          - { start: "O1", names: ["O1LER"] }
+          - { start: "Ob", names: ["Oboi"] }
+          - { start: "Oc", names: ["Ochette", "Octogamin", "OctopusMike"] }
+          - { start: "Od", names: ["OdabasKAAN", "oddbiscuit", "Oddity97", "ODDVIBEZZ", "ODINJ43K", "odinnator", "Odissis", "ODness", "ODS-07"] }
+          - { start: "Of", names: ["OffaToken", "officalMowMow", "officerobo", "OfficialHaaze"] }
+          - { start: "Og", names: ["OG-Yoda", "OG_Nessie", "ogMatthew"] }
+          - { start: "Oh", names: ["ohAMOR"] }
+          - { start: "Oi", names: ["OikoumE"] }
+          - { start: "Ok", names: ["OkiNori"] }
+          - { start: "Ol", names: ["OLD-NEWFIE", "Oldlionheart", "OldSchoolGambling", "OlekSeyemore", "Ollie05", "Olsca", "Olssy", "Oly-san", "Oly2k"] }
+          - { start: "Om", names: ["Omega5670", "OmegaBrot", "Omegahuntsman", "Omenes", "OmenThunderGodFist", "OminousDesigner", "omnomery"] }
+          - { start: "On", names: ["onarhwal", "onepunchndown", "onesavagecabbage", "OnlyGrass", "onlyrev", "OnlyTrees", "ONSLAUGHT101"] }
+          - { start: "Oo", names: ["oOBROo", "OokamiKabu"] }
+          - { start: "Op", names: ["openside99", "OperationSid", "Operator42", "OperatorMoo", "Opielium"] }
+          - { start: "Or", names: ["orangeet", "Orangimricitz", "Orbital431", "Ordas", "order-66", "OrderUp86", "OrganicHelix", "Orian369", "OriginalNaym", "OrikKiro", "OrionsMage", "OrthoWinner111"] }
+          - { start: "Os", names: ["OS14096", "oscarns3901", "Oskar751", "Oskz", "OSL28"] }
+          - { start: "Ot", names: ["Otakemaru", "Ottius"] }
+          - { start: "Ou", names: ["OuterParty", "OuterSpaceLuke", "OutlawStarlord", "OutRage328", "Outvote"] }
+          - { start: "Ov", names: ["ovahex", "OverseerMcCoid", "OvErTeC", "Overweight"] }
+          - { start: "Ow", names: ["Owl_Bear", "ownstrength"] }
+          - { start: "Ox", names: ["Oxcart_22", "Oxy85"] }
+          - { start: "Oz", names: ["oZanubis", "OzBloodhound"] }
+      - letter: "P"
+        groups:
+          - { start: "P0", names: ["P0CkY", "p0lgo"] }
+          - { start: "P4", names: ["P4ND4OG", "P4R4DOX"] }
+          - { start: "P_", names: ["P_Skinner1995"] }
+          - { start: "Pa", names: ["Paapi", "PAK_Fish", "PalerB23", "PandaBlyat", "PandaFishette", "PanDuhhh26", "Panicked", "panickedattacks", "Papa_Jefe", "papabearrr", "PapaChoppa", "PapaMunkie", "Papi_Chu10", "PapiChulo371", "papilloncommando", "PappaSmurffz", "Pappatunturi", "PappyKnicks", "ParadoxPoke", "parapedarus", "PARAZITAS", "Pardolin", "ParkyPark", "ParkyPlank", "Parsecular", "parzival28", "PastorChief", "PatchyDaHobo", "PatNjos", "Patrick_Wolfgangson", "Patrovki", "PattyTheCake", "paulaner213", "paulfoor", "PaunchaPuppie", "PaVeL477", "pawelmentel", "pawkyeclipse", "pawlolord12", "PayWithSnakes", "PazuzuDaemon", "Pazzx"] }
+          - { start: "Pc", names: ["PCPrincipal123"] }
+          - { start: "Pd", names: ["Pdr_Doc"] }
+          - { start: "Pe", names: ["PeacefulTokyo", "Peachseeker123", "PeachTreeMcGee", "PeanutButtahh", "PeanutzPirate", "Pedrouzo", "Peetr", "PekingWildDuck", "Pellus86", "pelly44", "Penaa", "Pengu8", "Pepega_CIap", "PepeLePou", "PepperPam", "Peppyhare66", "Perditus", "Perp1ex", "Peter35", "Peterock", "Peth2000", "PewPew2k", "Pezcore1123"] }
+          - { start: "Pf", names: ["pflodo"] }
+          - { start: "Ph", names: ["PhallusLongus", "Phanth", "Phantom93", "Phantom_Sage", "pheelixx", "pheenpheen", "Phesmu", "PhexusGER", "phhib", "Philc95", "philwithfon", "Phmirkill", "PHOENIXMASTER70", "PhoenixShazbot", "Phrrog-deleted", "Phtevendo"] }
+          - { start: "Pi", names: ["Piefaceminger", "pigglet", "piiii", "Pilot_07", "Pilot_reFused", "Piloten-Darin", "PimpMoth", "Pindos92", "PINEKING", "PineRidge", "Pingeeer", "Pinguoin_Sauvage", "Pink_Hoodie", "pinkiewonkoo", "pinkyinmystinky", "pinopaank", "Pipboy171", "pippo_franco", "Piranesii", "PiratKing", "Pirofalcon", "piroscere", "Pisheum", "PissedOffSarah", "PitFrag", "Pithgeon", "PixelHoonter", "PixeltheAertist"] }
+          - { start: "Pl", names: ["PL2", "PL4YD4Y", "Pl4yM4ker", "PlantPot123", "plastikmannl", "PlatosFather", "platypusinboots", "PlayOdd", "Playzintraffic", "plisstonki", "Plops", "Plumbersmack", "Plumbus92", "Plus-One"] }
+          - { start: "Pn", names: ["PN2"] }
+          - { start: "Po", names: ["Pogo_The_Whimsical", "PoidachiKaiNii", "Poiner", "Pointshock", "PolakPleb", "Poli82", "PoliVodKa", "PommesPanzerle", "ponzey", "PooHooYT", "PootieMungis", "popcornpuncher", "PoppYHD", "popsee", "postmord", "POTAT0ES", "potatinson", "PowderReality", "powerdentulpen"] }
+          - { start: "Pp", names: ["PPLong"] }
+          - { start: "Pr", names: ["Prajiksson", "pRdOn", "PrefabPit", "prem8408", "PrestigeWorldwide1", "Pretorabo", "PrettyRicky173", "primelocke", "PrinceDakkar22", "PrinceOZx", "prippsie", "Prisim", "prismbravo", "Prizilla", "problemer", "Prof_Overseer", "Profbanane", "ProfessorSlug", "Prole_Food", "ProtektYoNeck", "PRSanta"] }
+          - { start: "Ps", names: ["pseudomonikers", "Psyborghini", "Psyc0n", "PsychoFingers", "PsychoGuyXD", "psychologistx"] }
+          - { start: "Pt", names: ["PTC_Mac"] }
+          - { start: "Pu", names: ["pubcrawl", "PucksDeep", "PuckYou", "Pudinoff", "puffycarrots", "pulsarblade", "Pulse7Prodigy", "Pumahog150", "PunishedSpike", "Purifiy", "Purplelime", "Purushottam"] }
+          - { start: "Pv", names: ["Pvt_Scorpion", "pvtsantler"] }
+          - { start: "Py", names: ["Pype", "Pyrionsen", "PYriReal", "Pyro_Fox", "Pyrochild", "PythonXIV"] }
+      - letter: "Q"
+        groups:
+          - { start: "Qb", names: ["qbergeron"] }
+          - { start: "Qc", names: ["QcDomDalton"] }
+          - { start: "Qe", names: ["Qemuel"] }
+          - { start: "Qh", names: ["QharrisonQ"] }
+          - { start: "Qk", names: ["Qkeyz"] }
+          - { start: "Qu", names: ["Quallog", "Quantom_HD", "Quarantined", "QuarkGluonSoup", "Quaternary_God", "Quazit", "QueenElise", "Quentin-Starbanger", "Quepason", "Quesorito", "Quinnsicle", "Quintin153"] }
+          - { start: "Qw", names: ["QwertyCamel"] }
+          - { start: "Qx", names: ["Qxx"] }
+      - letter: "R"
+        groups:
+          - { start: "R1", names: ["R1Z"] }
+          - { start: "R2", names: ["r2fraser"] }
+          - { start: "R3", names: ["R3V7"] }
+          - { start: "R4", names: ["R4TTL3R"] }
+          - { start: "R5", names: ["r5v"] }
+          - { start: "Ra", names: ["RaBiDfLy", "raccrabies", "RaduCapusan", "raerae", "rafi1242", "Raftermonk", "Rage_Knight_Stefan", "Ragecon", "Ragenoob", "RageOcelot", "Ragesik", "Ragigus", "Ragnagoz", "Ragnarok96", "Rahman161616", "RainDancer19", "RainyClicks", "Rainypig5296", "RaisinBomber", "RaisinBran", "RaleMaximus", "Rama2019", "RamiNoodle", "RamJet13", "RamlovII", "RAMM200", "RAmsaysss", "ramy_mmk", "Rancor357", "RandomIdiot", "Ranger144", "Ranterhu", "Raphi0", "RappoAgonnen", "Raringbipod", "Rarmist", "Rastabru", "RastaPasta710", "Ratatonata", "RaussBlack", "rauz_the_gun", "Raven06", "ravenhuijbrechts", "RavenShelby", "Raxs", "Raxxial", "Ray-Bucca", "raybies69", "Razor-Tm", "RazRemenez"] }
+          - { start: "Rb", names: ["RB076", "rb852"] }
+          - { start: "Rc", names: ["RC-1136-Darman", "RC-437737"] }
+          - { start: "Rd", names: ["RdoggBoii"] }
+          - { start: "Re", names: ["Reacher101", "Reactt11", "ReaFear", "Reaily", "real_easysnipe", "RealLangleyWolf", "Reaper2202", "Rebblestar", "Rebella", "RebelReaper1776", "RecuRecon", "Red_Wolf_7", "Redd_Solo", "ReDeMpTioN565", "RedMenace07", "RedPaint95", "Redrege", "RedRoseSaint", "redrumy", "RedTiger76", "redwolf_freelancer66", "ReeceSS", "Reegzi", "reesewildchild", "ReesHees", "RefinedZeus", "ReGaN_ZeBi", "Regentbog", "ReGinn0610", "Reglerius", "reiveX", "Rekk3r", "Rekt_Mentality", "Rekva", "Relykx", "Relyt_x", "RemDaGreat", "Reminem", "remydemi", "Rennerline", "Reno911", "Reper1", "ReptarSnake", "Rescue6", "ResistPosse", "RetardedRooster", "Rev11", "Revan_Gaming", "reverseEngineer", "REX7", "Rex_ZA", "REYDIUM", "Reyfin", "ReZzY80"] }
+          - { start: "Rf", names: ["Rfspades"] }
+          - { start: "Rh", names: ["RH3TT", "Rhavani", "Rhotgas", "Rhythm7564"] }
+          - { start: "Ri", names: ["Ribitrawr", "Ricabuto", "Ricendar", "Richard_Worley", "richardwilson", "RickJamesGames", "Rickstopher", "RickyRicksta", "Ricowind", "Rietstengel", "Rifto", "RiftWalker0", "RighMonarc", "Rigonc", "Rijack", "Rikenku", "Rikerich", "RimmyMannster", "Rinahalyaneps", "RineHower", "RipperAly", "ripsql", "RISK_Phantanyl", "RiskyMicky", "Ritojo", "RiveraParadise", "RiverCamp", "RivvaF", "Rizdog01"] }
+          - { start: "Rm", names: ["rmackinator"] }
+          - { start: "Rn", names: ["RNZA"] }
+          - { start: "Ro", names: ["ROADKING1967", "RoadToGlory58", "Robbanz192", "Robbbie", "RobbiTH", "RobboTheGreg", "Robby0neKenobi", "robertmiles", "RobertRKraken", "RobFox76", "Rocho1979", "RocketDragon08", "RocketRoy", "Rockhorn455", "RockSherman", "Rocky-Bowelblowa", "Rodders3001", "roddycake16", "rodrigo_astroturd", "Rogue_Capybara", "ROGUEAGENT97", "roguek9", "RokkHunter", "Rokru", "RolandG4", "Roman-Ceazar", "Romeo6", "rommertf", "Ron_Johnson710", "RonaldMacDaddy", "Rondraya", "RoobIV", "RookMantell", "Roomgup", "RoPoem", "Rosoni", "RothIndustries", "rottie6855old", "Rowboogie19", "Roxipel", "RoxTF", "RoyalKingX", "Roybp", "RozenFR", "RozetteR", "Rozko"] }
+          - { start: "Rp", names: ["RPGLord"] }
+          - { start: "Rs", names: ["RSI_Dev", "RSIKirk"] }
+          - { start: "Rt", names: ["rt0338"] }
+          - { start: "Ru", names: ["rubbadubdub", "RubberBandito", "RUBIK1322", "Rubika1", "Rudios", "rudkins", "Rumeno_Tonnato", "RuN7Y", "Rundster", "Rusion", "Rustanki22", "RustEShackleford"] }
+          - { start: "Rw", names: ["RWilliams500"] }
+          - { start: "Ry", names: ["RycheMykola", "ryderx00", "Rye_Dimar_Dragon", "Ryebright", "RyleeRay85", "Ryleyy34", "RyLi-Racing", "RymdLego", "Rymonkey", "Rynojammin", "RynoRyso", "Rythillian", "ryunex", "ryxnSZN"] }
+      - letter: "S"
+        groups:
+          - { start: "S1", names: ["s1rcru2"] }
+          - { start: "S3", names: ["S3thsqu4tch"] }
+          - { start: "S4", names: ["S4mmyS", "S4R"] }
+          - { start: "Sa", names: ["SableZen", "SabreAeon", "SaburoArasaka", "SACRIT", "Safalan", "Sagashana", "SageRider", "Sahdynn1", "Saikiu", "Saint_Leo_I", "Saint_SC", "SaintJamesG", "SainTxx", "Saizev", "Sakur4", "SakutaCH", "SalaciousJames", "Salamander-511", "sallwate", "salsa77", "Salt_Keeper", "SaltyPigeon", "SaltySeaDogFC", "Sam-Bankman-business", "sam_sulek", "samages", "SamHyde", "Samiekillyou", "SammehUwU", "Samoft", "Samorite", "SamuelBRoberts", "SamwiseGanjee", "SanctiAmore", "Sandero", "Sandorj", "Sane1", "SantaFeFanis", "Saphirah", "Sarcolepsy", "sarunama", "Sasa-ke", "sasaveliky386", "Sascha1986", "sascha411", "Sashenka", "saswat", "Satchy", "Sathya", "Satiled", "Saubursch", "Saucedon", "Saucy_Moss", "SavenySix", "SaveTheGhostZ", "sawyerharris", "sayaplayer37", "SazelZa"] }
+          - { start: "Sb", names: ["Sbravo"] }
+          - { start: "Sc", names: ["SC_MANTAS", "SC_Tiki", "Scarbridge", "scatter_volume", "ScavFox", "schaftbefehl", "schaki84", "Schindi11", "schinkenwuerfel", "Schlebb", "Schneebler", "Schneezin_GER", "Schuering", "schusti711", "Schwiftyfella", "ScotishTiger", "Scottacj", "scouseman", "ScoutMart", "Scowlinglobster", "screamingexile", "Screw_Usernames", "Screwediam", "ScRiBbLeS637", "Scrilly", "ScumbagStu", "Scuss", "scyphos"] }
+          - { start: "Se", names: ["Seafoodsalad", "SeansationL", "Seatex", "Sebbser", "Sebek_Sinan", "SebPet85", "SecretSquirrel42", "Secroza", "SectionAte", "Seek-Penance", "Segerino", "Sehlat", "SeismicNG", "Selavi", "SelirHzw", "Semertzides", "semicolin", "SemiraGuides", "Senetix", "Senki", "SeolJW", "Sepherr", "Sephit", "Sepotega", "seppeltastic", "sepulger", "SerBoss", "serdorito66", "Seredu", "Serendipitious", "Sergeant_Barnacle", "SergeantFrost", "sergiodb98", "SerialKillah", "SeronStrix", "SERROTS", "seshnz", "SeskEZ", "sevenleaff", "SeverusStar", "seviged", "Seviperz1"] }
+          - { start: "Sg", names: ["SgtAleguapo", "SgtDrej", "SgtEvesman", "SgtNion", "SgtSnook"] }
+          - { start: "Sh", names: ["Sh1nSuke", "Shabubulu", "Shabz", "Shad0wTitan", "Shadow88ninja", "Shadow_Scythe", "Shadowend", "ShadowThouth", "ShadyGlasses", "Shaheen3434", "Shaheena_Evelga", "Shakixan", "ShamefulDisspray", "ShammyWhammy", "Shaner9er", "SharkyClarky", "Shashuan", "sHaZaM666911", "SheerLuck", "Sheev-Man", "Shellydonboncron", "Shibzy", "ShiddurHQ", "ShiedaKayn", "ShieldsUpRedAlert", "shifermartin7", "shiguue", "SHLIZZARD", "Shnooginizer", "Shoaibsaqibb", "Shofyr", "ShohinRonin", "Shokkoth", "Shoteur_S", "ShotGunRanger", "ShoutingGoat", "Shpindel", "ShrapnelEco", "Shrub_Rocketeer", "SHRUG2", "ShyruTheSmiler"] }
+          - { start: "Si", names: ["sibbers", "SICARN", "Sicat", "sicklex12", "sicko110", "SidSoy", "Siegfried-01", "Sigfo", "SIGMItch", "significantpvalue", "SilentBlade1", "SilentMax24", "Silver-Steel", "SilverBadger", "Silverdancing", "Silverleysh", "SilverSouls", "Silviousbrabo", "Silvo1266", "Simidoge", "Simjon", "Simonxtrom", "SimpyFied", "Simutech", "Singooh", "SinisterSet", "SinnersPreachers", "Sinnex", "Sipixis", "sir_butternubbs", "Sir_Shy", "Sir_Stong_Arm", "Sir_Tefan", "Sir_Th0rnberry", "Siray2", "SirBuddha", "SirChuggles", "SirCloud", "SirGring", "SirHydrox", "SirMikk", "SirMitchalot2003", "SirMortimer", "SirNeno", "SirRegular", "SirRela", "SirRobertLuxly", "SirStarLard", "SirTootsalot", "SirWestington", "SirYorek", "six_4", "SixPathSennin", "SixtSix"] }
+          - { start: "Sj", names: ["sjamesbrown"] }
+          - { start: "Sk", names: ["Skedz", "SKELEBOND", "Skellis26", "SkelloTex", "Skiban", "SkiGGz", "SkinkNZ", "SkipMcGuy", "SKIPPY7", "skippy77", "SkipRopeWithYourGuts", "SkipTutorial", "skooN", "skoriban", "skorker", "Skullrider", "Skunk_King", "Skybensandwich", "Skybrigade", "Skydrone78", "SkyEater14", "skyfart", "Skylord_Cheetham", "SkySebi", "SkyShepherd", "Skywyrd"] }
+          - { start: "Sl", names: ["SL0TH", "Slaiceyy", "slashroar", "slavicman99", "Slavio-YT", "SlayerKY", "SledDriver", "SleepingFores7s", "Sleepy_ash", "Sleepy_Pilot86", "Sleepytio", "SleepyZeke", "sleven22", "Slijqer", "Slimbinder", "SlimeFromTheYard", "slimeP", "SlimJ-93", "Slimjim03", "SlimyTaco", "SlingingSoggy", "Slinkiii", "Slipknot725", "Slippy_Mcgee", "Sliva85", "SlobOnTheRob", "sloburnie", "sloggy", "SloopyDoopy", "Slowner", "SlowOrion", "Slungoid", "sly-ender", "Slydub"] }
+          - { start: "Sm", names: ["smak09", "smalltwiky", "smashdcrab", "Smeg1", "SmellyFingr", "SmexiestChicken", "smilezs", "SmithOG", "SMITHY01", "Smock96", "smog1210", "Smokahontas", "Smokeleaffarmer", "smokingraventtv", "SmolFox", "smott"] }
+          - { start: "Sn", names: ["Sn4k3b1t3", "Snakehawk", "Snakeschit", "SnakierDrip6", "SNAPPER337", "SnappiestAirman", "snatchfold", "SnazzyFish", "SneakyBob", "SneakySockThief", "SneakyW0lf", "Snibbles", "sniperARCHER13", "Snky_PsXch0", "SnorreTRM", "Snowy01", "SnoxyHH", "Snuggles_bot"] }
+          - { start: "So", names: ["sob0nkers", "Socaltsunami", "sodamix", "Sofoth", "SoggyMitt", "Sojel", "Solar0mega", "SolarFry86", "SoloBrodie", "somah", "Somatyk", "someonetookmynamealready", "somerandomuser", "SongbirdNightingale", "Soniic808", "Sonofabitch_Columbo", "SONRAKU", "Soren187", "Sormin", "Sosa02", "SOSAXIV", "SoSloth", "SossenMeyer", "Soularsan", "SoulPreservationer", "Soulreaper31152", "SourPatch76", "Sovereign9", "sovv", "Sownja", "soxocx", "SoyuzGRU"] }
+          - { start: "Sp", names: ["Sp03ka", "Space_Asian12", "Space_Dandy69", "SPACE_M0NKEY", "Space_Mass", "Space_PirateDKK", "SpaceDuck85", "SpaceFairy", "SpaceFreddan", "SpaceHuffy", "SpaceJokeyJohnPaul", "Spaceo0", "SpaceRangerChris", "SpaceSolenya", "spacingaura", "Spacy01", "Spacy256", "Spankle", "sparky518", "SpartanJJ", "SpartanWarDonkey", "SpatiumViatorem", "Spawnf3rkel", "Spawrks", "Spece_fish", "Spectreh", "SPECTRESE7EN", "Spectryl", "SpeedyEuro", "Spensz", "Spewfire", "SpicyMeerkat", "SpicySpaghet", "Spidy2004", "Spike999er", "Spikealot", "spikespiegel00", "SpirantHen", "Spirith", "Spitnaz", "Splooge", "spookytoots", "SpookyVersace", "Spratt69", "Spraysalot", "SPRITE7300", "Spudassassin", "Spuffyffin", "Sputick-Calis", "SpyroJerry"] }
+          - { start: "Sq", names: ["Squattou", "Squidapotamus", "Squigal", "SquirrelGames242", "Squizle"] }
+          - { start: "Sr", names: ["SRARKING", "SrEko", "Srive", "SrSalamander", "SRTPyro"] }
+          - { start: "Ss", names: ["SS-StinkMeat", "SSGLigma", "SSLTheFreeman"] }
+          - { start: "St", names: ["ST16X", "st3nman", "Stadipeti", "StainorDU", "Stak_Lodestarr", "Stalinghimself", "Stan_Miller", "Stank_WiLLY", "Star-Crash", "star-rat", "Star_Climber", "Starach", "STARB0I", "Starbucks0073", "Starcommander3423", "stAre-e-0", "StarHero213", "STARHOPPER2222", "Stark2GG", "Starlord-Xx", "StarLord699", "StarLord_000", "StarSpector", "StarSvenyd", "staticflare", "Station55", "Stealy_Dan", "Steber123", "steelerchris", "steezywil", "Steficek", "Stella_Vultus_Vagus", "Stephbysteph16", "Stepwars", "Steve_from_Omega", "steve_pr1m3", "Stevo0", "StewBurgah", "StilesTheGreat", "Stinkbomben", "Stofados", "Stokill", "Stol3n", "stonbreakr", "Stoned_nw", "Stonky", "Storm_Breaker_6", "Stormfyre", "stormhold29", "stormstressed", "StrandoxSC", "Stranger_0815", "Stretto", "StrixFalcon", "StrokeSid", "stROXXl", "Strub", "Stubbo69", "StyxUK"] }
+          - { start: "Su", names: ["SubjectOxy", "Subslizer", "SubtleKnave", "Succidal", "suckmyphaser1", "SugarFreeOrigami", "SUIG", "Suitengue", "Summum40", "sunqu", "Sunsao", "sunset44", "SunWooFiji", "Supar_Puffle", "Superpete505", "Supersaltyy", "Supra-One", "SuSp3c7"] }
+          - { start: "Sv", names: ["SV90", "svenssko", "SVEXxS", "SVLOMVN"] }
+          - { start: "Sw", names: ["Swaay", "Swamp0013", "Swampppy", "Swampthing-19", "Swanka", "SwankyVinyl", "Swarkiki", "Swoopfast", "swooshx", "Swooshy_swoosh"] }
+          - { start: "Sy", names: ["Sydest", "Sydnew", "Sylexo", "symbioto", "Sympo", "SyrpaXTD", "Syxxonis", "Syyanide"] }
+          - { start: "Sz", names: ["szajch", "Szarpest", "Szuwarek666", "Szym0r"] }
+      - letter: "T"
+        groups:
+          - { start: "T0", names: ["T0aster", "T0b19am1ng"] }
+          - { start: "Ta", names: ["TacoSombreroFFS", "Tacqila", "TacticalBacon99", "tahlako", "TAINT_MCGUFFIN", "Tait2301", "Takbeerus", "TalanUS", "TalkingFish", "Talos-Valcoran", "Tamantarc", "TanKetor", "tann3r45", "tareq9", "Taschan", "TaSK133", "Tatchme", "TatorThot"] }
+          - { start: "Tb", names: ["tb_vr", "Tbag1", "TBC-Happy_Noises", "Tbruck"] }
+          - { start: "Td", names: ["TDM199"] }
+          - { start: "Te", names: ["TeaBag-Bandit", "teamcrd", "Tech2XS", "techAU", "Technobuster", "technoluigi13", "teddyhawk", "Teddyminator", "TedZed45", "TEEBSTERIFICA", "Teez_lol", "Temjuh", "TemplarAnton", "TemplarExtreme", "TempusQO", "Tenkachie", "TentraX", "Teringventje28", "Terminal_ADHD", "Terranen", "TerraRazor", "TerribleTurtles", "TESTisBEST", "Tex_Hasselhoff", "Texas1", "Tezzward"] }
+          - { start: "Th", names: ["Th3Fighter", "Th3SilentWolf", "ThaMottus", "Thanos30", "Thasil", "ThatFatGuy", "Thatguymando", "ThatMeaninglessKid", "The-Baron", "The-Collecter", "The-D36", "The-Danish-Nippel", "The_Bean1017", "The_Flawl3ss_Gun", "The_Foxes", "The_Harmacist", "the_Investigator", "THE_JOLLEY_ROGER", "The_Joshy", "the_lolly", "The_Magi", "The_Raccoon", "The_Sand_Man_Jr", "The_Star_Citizen", "TheAntidote", "TheArchitect005", "TheBaconMan0", "Thebadwolf326", "TheBigDaveTheory", "TheBlackBashtard", "Theboriz", "TheBubbaFett", "Thebutler480", "TheCollector87", "TheCrimsonCrow", "TheCroatoa", "TheCrystalFox", "Thedeadgod910", "TheDutchBoyOtto", "TheDyingWizard", "TheFoxspartin", "TheGamerGoose", "TheGamingBathtub", "TheGamingInc", "TheGeet", "Thegerold65", "TheGhx", "TheGormR", "Thegossipgods", "TheGrible", "TheGriffen", "TheHumanPie", "Thehylke99", "TheIrishGuy", "TheJadeFlame", "thejerryfox", "TheJetfire", "TheMallard9831", "TheMancTrash", "TheMechanic180", "TheMightyKSP", "TheMrPancake888", "thenameiszai", "TheOcelotNinja", "Theocide666", "TheOldDickTwist", "TheOneAres", "TheOnlyZOMBEAVER", "TheoryuK", "TheOzzyLad", "TheParasites", "ThePickleMan95", "ThePlacidHatter", "therealkrownclown", "TheRealMarshal", "therealmikeson", "TheRealNeps", "TheRealNoahRosetree", "TheRealPlanty", "TheRealWabbit", "Therja", "Therocck", "TheRoyalPanda", "TheSeaThing", "TheShadowWolfe", "theslimeking", "thesmurf12", "thesnappydragon", "TheSpaceSlav", "TheSpino", "theSTACK420", "TheStairPusher", "TheSwagDog69", "thetoastybird", "Thetominolul", "TheTrueBlocker", "TheTugIsTheDrug", "TheUntamedProject", "TheYankie", "thezeronine", "ThimasTamas", "Thingamab0b", "Thisismore", "Thomas_H_Wesker", "ThomasDeTank", "Thorodon", "ThorTheElectrician", "Thorzeus", "ThreeFiveSix", "Threeyedcr0ws", "Thrilly", "Throckton", "Thunderhoofs", "thymowal"] }
+          - { start: "Ti", names: ["Tibacon", "TiddyCriisp", "TigerGod_o7", "TightEyez", "tim79b", "Timalshiwa", "TimeCrypt", "TimesNewRoman24px", "timexw", "timmay7111", "TimthEnchanter", "Tincan101", "TinToy", "Tirandus", "TiRi_05", "Titanssin", "Tiu_Fiu"] }
+          - { start: "Tm", names: ["Tmantrex", "TMeini"] }
+          - { start: "To", names: ["toastedcarrot89", "Toaster3011", "ToasterPlacement", "Toasty420", "tobelmeiers", "Tober187", "Tobga", "Tobinnator", "Toby_The_Tempest", "tobyhammer", "Toddpop", "TodokuDragon", "ToenTheKid", "Toeshank", "Toetetro", "Tojistow", "TokedLife", "toletrain119", "Tomadao19", "Tomias", "tomkou", "TommyJingles", "tommytechie", "TommyTurtle87", "Tomorrow0", "TomSeether", "tomtom69", "TonejoCR", "TonioM", "tonyboy88", "TonyPullThru", "Topcooper", "Torawin", "TorBjorn91", "Torengo", "TorpedoCatson", "Torrmund", "Torte-one", "TortillaSaurus_Rex", "Total_Acer", "TotallyKyle", "Tother", "TotoDrum26761", "toughbadger", "Toweliban", "Toxic_Player", "ToxicCummies", "ToxicxSnipes"] }
+          - { start: "Tp", names: ["TP60", "tpeek6450", "TPETO"] }
+          - { start: "Tr", names: ["Tr33beard", "Trace9723", "Trachs80", "Trad3MarK", "Traeil", "traffnix", "Tragiik", "TrajaanValoris", "Tratoxic", "TraurigerTapir", "Trenera102", "TRICKYTOMSTER", "Trident1856", "TriFoxie", "TrippFoot", "Trippy_yK", "TrissTristy", "Triux", "TRNST", "troddenbasher5", "Trollaka0wn3d", "TRON101", "TruckOff", "TrueVexus", "TruLastBastion", "TrykZ", "Tryone-1"] }
+          - { start: "Ts", names: ["tsarbiker", "Tsipos"] }
+          - { start: "Tu", names: ["Tuadhan", "TubePilot", "TuckerDC", "Tudorian", "Tuersteher", "TuftufTrain", "Tui_Se7en", "Tuna_Helper", "tuphion", "Turband0", "Turkiyem19", "Turntail", "turnzup", "Tuzion"] }
+          - { start: "Tw", names: ["Twardost", "TweedeKamer", "twelfthGear", "TwiggyLikesIt"] }
+          - { start: "Tx", names: ["TxTDiamond"] }
+          - { start: "Ty", names: ["Ty3Pi3", "tygar96", "Tykado", "Tylarious77", "Tyler1shot", "TYLERxTACOS", "Tylos", "Tyrael-Vash", "Tyrosen", "tythesheep", "TytostheRed", "TYWJ"] }
+      - letter: "U"
+        groups:
+          - { start: "Ub", names: ["Uberprokilla"] }
+          - { start: "Ue", names: ["UEEMarine"] }
+          - { start: "Ug", names: ["ugandanpickle", "Ugromokus007"] }
+          - { start: "Uh", names: ["Uhappy", "Uhmatti"] }
+          - { start: "Uk", names: ["UKScope"] }
+          - { start: "Ul", names: ["UltimateAcer", "UltimaVulpes", "Ultriix", "Ulysses_One"] }
+          - { start: "Um", names: ["Umbrasong", "Umpalump4"] }
+          - { start: "Un", names: ["Unclephill", "UncleRico1982", "UncleShivs", "undeadgeneral21", "Undeadplaya", "Undertaker8SIX", "Unforgiven-Phoenix", "UnfoundSanity", "UnknownDoda", "Unlucky13s"] }
+          - { start: "Ur", names: ["Urbanosaurus_Rex", "Urqhart"] }
+          - { start: "Uw", names: ["uwujin"] }
+          - { start: "Uz", names: ["uzabi", "Uzay01", "UzumakiCelis21"] }
+      - letter: "V"
+        groups:
+          - { start: "Va", names: ["Vadede", "VaderDave", "Vaia", "Vainspark", "Vakon", "Vakonum", "VAL3RIAN", "valkhor123", "Valkiiar", "ValkorinEternal", "VandalQc", "Vangrel", "Vanguard_Storm", "VANGUARDER", "VanHigher", "Vania1357", "vanrhur", "VanTroH", "Vaserilo", "Vasorax"] }
+          - { start: "Vc", names: ["VCFarre"] }
+          - { start: "Vd", names: ["vDannyv"] }
+          - { start: "Ve", names: ["VegasJake2020", "VeHorobin", "Vehr1n", "Velascojnqwer", "Velithel", "Velkkor", "Velond99", "velumyx", "Venaem", "Vengence99", "Venks", "Venta7", "Ventroff", "VeriteOre", "Versal1ty", "VersesX", "VersusJr", "Verterent", "Verum_0", "Verus12b", "Verwarnungsgeld", "Vesper_Blade", "VestarSX", "Vethalor"] }
+          - { start: "Vg", names: ["VGDocs", "VGer6"] }
+          - { start: "Vi", names: ["VI1111", "Vibecheck", "Vickuzzen", "VicRyde", "ViDDA_3112", "VIGOA", "ViIIain", "VilzeTSF", "vincidence", "VineusArcanisia", "Vinset", "Viousvajjan", "Viper-Northstar", "Viper5512", "ViperPenix", "ViperXActual", "Virality", "VirgoQT", "Virtual-Dingus", "VirtualWhisperer", "VisciousSid", "VishnuPM", "Vital_Coke", "Vitotcher", "Vividmoto", "viz17", "Vizerfeed", "Vizslv"] }
+          - { start: "Vl", names: ["Vlad2768", "Vladul8989"] }
+          - { start: "Vm", names: ["vmmx"] }
+          - { start: "Vo", names: ["Void_Pigeon", "VoidedThoughts", "vol3n_40", "Volkward", "Volpe97", "Vono9088", "VonShnoodle", "Voodoo_Six_x", "Voodoocurse", "vorpheux87", "Vortex20830", "VortexNine", "Voske-069"] }
+          - { start: "Vr", names: ["Vrsek005CZ"] }
+          - { start: "Vt", names: ["vt125", "vTaask", "VTYUI"] }
+          - { start: "Vu", names: ["Vudiladanila", "Vulgi", "vUwUlpezz"] }
+      - letter: "W"
+        groups:
+          - { start: "W0", names: ["W007FI", "W0nkywonka"] }
+          - { start: "W1", names: ["W1erdd", "W1spys", "W1thiii"] }
+          - { start: "W3", names: ["W3SSY"] }
+          - { start: "W4", names: ["W4L-M4RT"] }
+          - { start: "Wa", names: ["waane", "WacklDackl", "Waddle132", "Waggery092", "Wahtur", "Wakehammer", "Waldo850", "Waldxn", "waldyss", "Wallace44", "WaltWhitman", "WalutOne", "Wandering-Fox", "WanderingBear", "Warbain", "Warders", "WarhoundUK", "WarmesBlau", "WarmongeringAce9019", "WarriorBlaze", "Wartyhogg", "Wasdspacemouse", "Washburn71", "Washer-Dryer06", "WatchersProject", "Watercraft_", "WaterShard", "watLr", "Wavy287", "wayayce", "Waynefiend", "wayNiii"] }
+          - { start: "We", names: ["Webwish", "WeekendChub", "Weezy1996", "wellfedd", "WereLee", "Wesly003", "Westpac", "westy2407", "WetNappkins"] }
+          - { start: "Wh", names: ["whenablindmancries", "Whiriox", "WhiskeyHero", "White_Guy_On_Alert", "WhiteOliphant", "Whitesnake_420", "WhiteTigerBeetle", "WhiteWolf3303", "WhiteyDewDat"] }
+          - { start: "Wi", names: ["Wibzly", "Wiccan-Dream", "WickedAimee", "Wickerwacker", "WiggleBus", "WiL_B420", "Wild_Wolfman", "WILDjakeIV", "Wildthresh", "wildwil", "WilliamBadu", "WillisBoBillis", "WillisPower12", "WillRiddleYou", "willsavage", "Willus90", "winchester2570", "WinCoFoods", "Wind_Born", "Windelpups", "WindowCleaner", "winkleberry22", "Wintersiscoming", "Wirtrius", "withoutink", "Wizard007", "Wizard_Mike", "WizardDraziw", "WizardlyBloom22", "Wizdra"] }
+          - { start: "Wo", names: ["Wo0dywood", "Wolfenstein1", "Wolferson2k", "Wolfish8", "WolfOfHeart", "Wolkje", "WOLVEZTLM", "WonkeyDonkey", "Woodsy11", "worldclass", "Worza"] }
+          - { start: "Ws", names: ["ws804sw", "wstar20"] }
+          - { start: "Wu", names: ["Wudoka", "Wulf5066", "Wulfe_ZA"] }
+          - { start: "Ww", names: ["wwaavvyy"] }
+          - { start: "Wy", names: ["wyked", "Wyldhawk", "Wynard"] }
+      - letter: "X"
+        groups:
+          - { start: "X7", names: ["X72"] }
+          - { start: "X_", names: ["x_shini_gami_x"] }
+          - { start: "Xa", names: ["Xabot", "Xact_Taro", "XaleOne", "Xammed", "Xanone1", "XardasVEVO", "Xarien", "Xarthan", "Xatusy", "XavierAurelian", "XaxCodez"] }
+          - { start: "Xc", names: ["xChRoNiCx"] }
+          - { start: "Xd", names: ["xDekux"] }
+          - { start: "Xe", names: ["XeaCallisto", "Xenoblivion", "Xenophor", "xEpicLinkz", "Xerofury", "Xezxo"] }
+          - { start: "Xf", names: ["xFADEx21", "XFASKX"] }
+          - { start: "Xh", names: ["xHamerHeadx", "xhollow2"] }
+          - { start: "Xi", names: ["XilenceX", "xilub_eaterofworlds", "Xisulonyan", "XIVXVIII"] }
+          - { start: "Xj", names: ["xJACKSONx"] }
+          - { start: "Xk", names: ["xKyokox"] }
+          - { start: "Xl", names: ["Xlants", "XLaPenumbraX", "xLeizx", "xlLudrax", "Xln"] }
+          - { start: "Xm", names: ["xMobby", "xMozz"] }
+          - { start: "Xn", names: ["xntrz"] }
+          - { start: "Xo", names: ["xOblivion_YCTx", "Xoni7846", "Xontra", "Xorkz"] }
+          - { start: "Xq", names: ["Xqwirky"] }
+          - { start: "Xs", names: ["Xsarnatos", "xsellx", "xSkar", "xSpartan051x", "xSunny"] }
+          - { start: "Xt", names: ["xTh3Nuke", "XtremeUser2000", "Xtsy7"] }
+          - { start: "Xu", names: ["Xubram", "XuKrut"] }
+          - { start: "Xv", names: ["xvolvicx", "xVSxGarnatacus", "xvx-SPIDER-xvx"] }
+          - { start: "Xx", names: ["xx_com", "xX_RAPT3R_Xx", "xxBIG_BOI_HARAMBExx", "XxFrancoxX", "XxGoldenNutz444", "xXHalbRehXx", "xxHooliganxx", "xxlumi", "xXN1coXx", "XxoutoforderxX", "xXSavageMuffinXx", "XxWeaKDawGxX"] }
+          - { start: "Xy", names: ["Xylonist"] }
+      - letter: "Y"
+        groups:
+          - { start: "Y0", names: ["Y0r4x"] }
+          - { start: "Y_", names: ["Y_s_h"] }
+          - { start: "Ya", names: ["YaBoiArdee", "YaBoiEgo", "YABOISEBBY", "YABoyScott", "Yacussi_Duddler", "Yadi", "YaNanSmells", "Yarzo", "yas_raiden", "Yatoiki", "Yaymixzey"] }
+          - { start: "Ye", names: ["Yegs04", "Yek_Tono_Porkins", "YellowDuckie", "Yenlo666", "YerliPanzer", "Yeti2137", "yetiuk", "yeyemilk"] }
+          - { start: "Yi", names: ["yinTora"] }
+          - { start: "Yn", names: ["yngkuba"] }
+          - { start: "Yo", names: ["yodakiller", "YODALPOP", "Yoellow", "YogePike", "Yogi-X", "Yoliu", "Yoloboyz107", "YoloMarcoPolo", "Youmac1", "Youngatheart", "YoureRight", "YoureWelcomeBro", "YouWereBonkers"] }
+          - { start: "Yu", names: ["Yumileashen", "YungJesus", "YurifX", "Yurisaki_Raijin", "Yuyu2you"] }
+          - { start: "Yv", names: ["Yvesbrender"] }
+      - letter: "Z"
+        groups:
+          - { start: "Z0", names: ["Z00MBA"] }
+          - { start: "Z3", names: ["z3nox4you"] }
+          - { start: "Z_", names: ["Z_iltch"] }
+          - { start: "Za", names: ["Zabilobo", "zachpen", "zacsmurfy", "zaidomanas", "Zaim1939", "zakarums", "Zakharias", "Zallea", "zan404", "ZaneSparkz", "ZarathustraSpoke", "ZargonDE", "Zarko", "Zathee", "Zauberle", "Zavannt", "zawtx"] }
+          - { start: "Ze", names: ["Zeabot", "ZebraDog", "ZebraDude", "ZEcapiTAN", "Zed-Darkstar", "ZEF24", "Zeklander", "Zelazny", "zeliumm", "Zell_Starhorn", "Zelux11", "Zen_Rage", "ZenDarqo", "ZenExtendo", "Zenolend421983", "Zenolinck", "Zenuri", "Zephitos", "ZeRo870", "Zerphoid", "Zerthul", "zerygress", "ZetRDS"] }
+          - { start: "Zh", names: ["Zhoom"] }
+          - { start: "Zi", names: ["Zim667", "Zinglemeister9000", "ziptiewizard"] }
+          - { start: "Zo", names: ["ZoahcTheBarbarian", "Zocker_Otaku", "Zohan777", "Zonb", "Zore2", "Zorgonaute84", "Zorphius", "Zortlatan", "Zoue"] }
+          - { start: "Zu", names: ["Zuckerbredle", "Zulstrider", "Zumwali"] }
+          - { start: "Zv", names: ["ZVR_Hyperion"] }
+          - { start: "Zx", names: ["zXDarklightXz"] }
+          - { start: "Zy", names: ["zygotic", "Zynric"] }
+          - { start: "Zz", names: ["ZZenith"] }

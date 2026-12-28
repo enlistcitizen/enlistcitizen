@@ -1,0 +1,10 @@
+reviews:
+  auto_review:
+    base_branches:
+      - "^rebuild$"
+  path_filters:
+    - "!images/**"
+    - "!fonts/**"
+    - "!**/*.avif"
+    - "!_data/referrals.yml"
+    - "!css/german.css"
