@@ -244,7 +244,8 @@ const setUpReviews = (box) => {
   track.append(copy);
   box.classList.add("turning");
   let at = 0;
-  let held = false;
+  let pointed = false;
+  let focused = false;
   let paused = false;
   let from = 0;
   const show = (index, slide = true) => {
@@ -269,31 +270,32 @@ const setUpReviews = (box) => {
     if (target === track && at === total) jump(0);
   });
   box.addEventListener("scroll", () => { box.scrollLeft = 0; });
-  box.addEventListener("pointerenter", () => { held = true; });
+  box.addEventListener("pointerenter", () => { pointed = true; });
   box.addEventListener("focusin", ({ target }) => {
-    held = target.matches(":focus-visible");
+    focused = target.matches(":focus-visible");
     const index = [...track.children].findIndex((review) => review.contains(target));
     if (index >= 0 && index !== at) show(index, false);
     box.scrollLeft = 0;
   });
-  for (const name of ["pointerleave", "focusout"]) box.addEventListener(name, () => { held = false; });
+  box.addEventListener("pointerleave", () => { pointed = false; });
+  box.addEventListener("focusout", () => { focused = false; });
   box.addEventListener("click", ({ target }) => {
     if (!target.closest("a")) paused = !paused;
   });
   box.addEventListener("touchstart", (event) => {
     from = event.touches[0].clientX;
-    held = true;
+    pointed = true;
   }, { passive: true });
   box.addEventListener("touchend", (event) => {
     const way = event.changedTouches[0].clientX - from;
-    held = false;
+    pointed = false;
     if (!narrow.matches || Math.abs(way) <= 40) return;
     paused = true;
     (way < 0 ? forward : back)();
   });
   narrow.addEventListener("change", () => show(0, false));
   show(0, false);
-  setInterval(() => { if (narrow.matches && !held && !paused && !document.hidden) forward(); }, 3000);
+  setInterval(() => { if (narrow.matches && !pointed && !focused && !paused && !document.hidden) forward(); }, 3000);
 };
 
 const setUpPosts = (list) => {

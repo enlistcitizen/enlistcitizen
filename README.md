@@ -45,7 +45,7 @@ All text, numbers and links are in the pages themselves. A script may only hide 
 
 Browsers run only scripts from this site and from the addresses named in the line `Content-Security-Policy` in `_includes/head.html`: Google Tag Manager, Facebook, the YouTube subscribe button and the YouTube player that Google Analytics uses to count film views. A new tag in Google Tag Manager, or a service switched on at Cloudflare, that brings a script from another address does nothing until that address is added there.
 
-The tracking for visitors without scripts is written only into the build that GitHub makes, not into a build on another computer.
+The tracking for visitors without scripts is written only into a production build, where `jekyll.environment` is `production`. The build that GitHub makes is one.
 
 ## The next page
 

@@ -10,7 +10,7 @@
 <meta http-equiv="Content-Security-Policy" content="script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://connect.facebook.net https://apis.google.com https://www.youtube.com">
 <meta name="color-scheme" content="{% if page.lang == "de" %}light{% else %}light dark{% endif %}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ full_title | escape }}{% unless page.whole_title %} - {{ site.title }}{% endunless %}</title>
+<title>{{ full_title | escape }}{% unless page.whole_title %} - {{ site.title | escape }}{% endunless %}</title>
 <meta name="description" content="{{ description | escape }}">
 {% if page.url == "/404.html" %}
 <meta name="robots" content="noindex">
@@ -28,7 +28,7 @@
 {% if page.head %}
 {% include {{ page.head }} %}
 {% endif %}
-<link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ site.url }}/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="{{ site.title | escape }}" href="{{ site.url }}/feed.xml">
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">

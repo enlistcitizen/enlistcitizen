@@ -1304,9 +1304,15 @@ main .band .lost-panel h1 { margin: 0; font: 700 clamp(1.8rem, 1.2rem + 2.2vw, 2
     #menu a, #menu ul ul a { padding: 0.35rem 0.7rem; font-size: 1rem; }
     #menu .enlist { margin: 0; padding-inline: 0.8rem; }
     #menu [aria-current]:not(.btn) { box-shadow: inset 0 -2px var(--strong); }
-    main > :is(.fleet-news, .lost) { padding-top: var(--bar); }
+    main > :is(.fleet-news, .lost), #home .in { padding-top: var(--bar); }
+    @media not all and (min-width: 360px) {
+      :root { --bar: 14.5rem; }
+    }
     @media (min-width: 600px) {
       :root { --bar: 9rem; }
+    }
+    @media (min-width: 768px) {
+      #welcome { height: auto; min-height: clamp(11.5rem, 38 * var(--svh), 21rem); padding-top: var(--bar); }
     }
   }
 }

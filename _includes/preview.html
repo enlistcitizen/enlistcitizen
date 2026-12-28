@@ -9,7 +9,7 @@
 <meta property="article:tag" content="{{ word | escape }}">
 {% endfor %}
 {% endif %}
-<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:site_name" content="{{ site.title | escape }}">
 <meta property="og:locale" content="{% if page.lang == "de" %}de_DE{% else %}en_US{% endif %}">
 <meta property="og:title" content="{{ full_title | escape }}">
 <meta property="og:description" content="{{ preview_text | escape }}">
