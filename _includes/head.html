@@ -7,7 +7,7 @@
 {%- assign description = page.description -%}
 {%- if page.news_page and description == nil -%}{%- capture description -%}{% include news-names.html %}{%- endcapture -%}{%- assign description = description | strip -%}{%- endif -%}
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://connect.facebook.net https://apis.google.com https://www.youtube.com">
+<meta http-equiv="Content-Security-Policy" content="script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://connect.facebook.net https://apis.google.com https://www.youtube.com https://static.cloudflareinsights.com">
 <meta name="color-scheme" content="{% if page.lang == "de" %}light{% else %}light dark{% endif %}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ full_title | escape }}{% unless page.whole_title %} - {{ site.title | escape }}{% endunless %}</title>
