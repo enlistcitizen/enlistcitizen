@@ -1,0 +1,71 @@
+main > .roll { padding: 0; }
+.roll .story { --shade: linear-gradient(rgb(9 11 14 / 0.72), rgb(9 11 14 / 0.34) 15rem, transparent 24rem, transparent calc(100% - 7rem), var(--ground)); }
+.roll .story + .story { --shade: linear-gradient(var(--ground), transparent 7rem, transparent calc(100% - 7rem), var(--ground)); }
+.roll .story + .story .back img { object-position: 60% 12%; }
+.roll h1 { position: relative; z-index: 1; margin: 0 0 2.5rem; font-size: clamp(2.6rem, 7.6vw, 9rem); line-height: 0.95; text-wrap: balance; }
+.roll h2 { position: relative; margin: 0 0 0.8rem; font: 700 clamp(1.5rem, 1.1rem + 1.2vw, 2.3rem)/1.1 var(--face); font-stretch: 80%; }
+.roll p + h2 { margin-top: 2.6rem; }
+.roll .chapter { padding-block: calc(var(--bar) + 2.2rem) 4rem; }
+.roll .story + .story .chapter { padding-block: 5rem 4.5rem; }
+.roll .story .text p { max-width: 31rem; }
+.roll .story .text .rule-one { color: var(--accent); font: 700 clamp(2rem, 1.3rem + 2vw, 3.4rem)/1 var(--face); font-stretch: 80%; }
+.roll .story .text .rule-one + p, .roll .story .text p + .rule-one { margin-top: 1rem; }
+.roll .btn { border-color: #fff; text-decoration: none; }
+.lists { --shade: linear-gradient(var(--ground), rgb(9 11 14 / 0.5) 9rem, rgb(9 11 14 / 0.78) 24rem, rgb(9 11 14 / 0.78) calc(100% - 9rem), var(--ground)); }
+main > .lists { min-height: calc(100 * var(--svh)); padding: 2.5rem 0 5rem; scroll-margin-top: -1.5rem; }
+.sides { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); }
+.sides button { display: grid; gap: 0.4rem; padding: 1.4rem 1.6rem; border: 0; border-top: 4px solid var(--rule); background: rgb(9 11 14 / 0.55); color: var(--quiet); text-align: left; cursor: pointer; }
+.sides [aria-selected="true"] { border-color: var(--accent); background: rgb(9 11 14 / 0.9); color: #fff; }
+.sides button:hover { color: #fff; }
+.sides .value { font-size: clamp(2.8rem, 8vw, 8rem); line-height: 0.85; font-variant-numeric: tabular-nums; }
+main .lists .sides .t2 { margin: 0; font-size: clamp(1.3rem, 2.4vw, 2.4rem); line-height: 1.1; }
+.sides [aria-selected="true"] .t2 { color: var(--accent); }
+.lists > .in > :not(.sides) { padding-inline: 1.6rem; background: rgb(9 11 14 / 0.9); }
+.lists > .in > :last-child { padding-bottom: 1.6rem; }
+.finder { display: grid; grid-template-columns: minmax(0, 24rem) minmax(0, 1fr); align-items: center; gap: 0.5rem 1.5rem; padding-top: 1.6rem; }
+.finder label { grid-column: 1 / -1; font-weight: 600; }
+.finder input { width: 100%; min-height: 3rem; padding: 0.5rem 0.9rem; border: 1px solid #8a929c; border-radius: 0; background: var(--panel); color: #fff; font: inherit; }
+.finder output { color: var(--quiet); }
+.letters { display: grid; grid-column: 1 / -1; grid-template-columns: repeat(27, minmax(0, 1fr)); gap: 3px; min-height: 2.75rem; margin-top: 0.9rem; }
+.letters button { min-height: 2.75rem; padding: 0; border: 0; background: var(--panel); color: #fff; font: 700 1.1rem var(--face); cursor: pointer; }
+.letters button:hover { background: #2a3038; }
+.letters button[aria-pressed="true"] { background: var(--accent); color: var(--ink); }
+main .lists h3 { margin: 0; padding: 1.6rem 0 0.8rem; color: var(--accent); font: 700 3rem/1 var(--face); }
+.ready .whose { display: none; }
+.lists:not(.ready) .letter { content-visibility: auto; contain-intrinsic-height: auto 40rem; }
+.names { display: grid; grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr)); gap: 0 1.2rem; margin: 0; padding: 0; list-style: none; }
+.names li { position: relative; margin: 0; padding: 0.42rem 0 0.42rem 2rem; border-top: 1px solid var(--rule); line-height: 1.3; overflow-wrap: anywhere; }
+main .names a { display: block; margin: -0.42rem 0; padding: 0.42rem 0; text-decoration: none; }
+main .names a:is(:hover, :focus-visible) { color: var(--accent); text-decoration: underline; text-underline-offset: 0.22em; }
+.names li::before { content: attr(data-start); position: absolute; left: 0; color: var(--accent); font-family: var(--face); font-weight: 700; }
+@media (scripting: none) {
+  .finder, .sides { display: none; }
+}
+@media (min-width: 600px) {
+  @media not all and (min-width: 900px) {
+    .roll .chapter { padding-top: calc(80px + 1.8rem); }
+  }
+}
+@media not all and (min-width: 1025px) {
+  .letters { grid-template-columns: repeat(14, minmax(0, 1fr)); }
+}
+@media not all and (min-width: 600px) {
+  .roll h1 { font-size: 15.4vw; }
+  .sides button { padding: 1rem; }
+  .sides .value { font-size: 14vw; }
+  .lists > .in > :not(.sides) { margin-inline: calc(-1 * var(--gut)); padding-inline: 1rem; }
+  .sides { margin-inline: calc(-1 * var(--gut)); }
+  .finder { grid-template-columns: minmax(0, 1fr); }
+  .letters { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+  .names { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 0.8rem; }
+  .names li { padding-left: 1.45rem; font-size: 0.86rem; }
+}
+@media (forced-colors: active) {
+  .sides button[aria-selected="true"], .letters button[aria-pressed="true"] { forced-color-adjust: none; border-color: Highlight; background: Highlight; color: HighlightText; }
+  .sides [aria-selected="true"] :is(.value, .t2) { color: HighlightText; }
+}
+@media print {
+  .finder { display: none; }
+  .sides button, .sides [aria-selected="true"], .lists > .in > :not(.sides) { background: none; color: #000; }
+  .roll .story .text .rule-one, main .lists h3, .names li::before, .sides .t2 { color: #000 !important; }
+}

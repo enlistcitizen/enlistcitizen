@@ -1,0 +1,95 @@
+{%- assign club = site.url | append: "/#organization" -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {% if page.url == "/" %}
+    {
+      "@type": "WebSite",
+      "@id": "{{ site.url }}/#website",
+      "url": "{{ site.url }}/",
+      "name": "{{ site.title }}",
+      "publisher": { "@id": "{{ club }}" }
+    },
+    {% endif %}
+    {
+      "@type": "Organization",
+      "@id": "{{ club }}",
+      "name": "{{ site.title }}",
+      "url": "{{ site.url }}/",
+      "description": "{{ site.description }}",
+      "logo": "{{ site.url }}/images/enlist-citizen-512.png",
+      "foundingDate": "2019-05-09",
+      "founder": { "@type": "Person", "name": "DirectorGunner", "url": "https://robertsspaceindustries.com/en/citizens/DirectorGunner" },
+      "sameAs": ["{{ site.club_org }}", "https://twitter.com/EnlistCitizen", "https://www.instagram.com/enlistcitizen/"]
+    }
+    {% if page.first_published and page.schema == nil %}
+    ,{
+      "@type": "Article",
+      "headline": {{ page.title | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "image": "{{ site.url }}/images/share/{{ page.share_card }}.jpg",
+      "datePublished": "{{ page.first_published }}",
+      "dateModified": "{{ page.last_changed }}",
+      {% if page.keywords %}
+      "keywords": "{{ page.keywords | join: ", " }}",
+      {% endif %}
+      "mainEntityOfPage": "{{ address }}",
+      "author": { "@id": "{{ club }}" },
+      "publisher": { "@id": "{{ club }}" },
+      "about": { "@type": "VideoGame", "name": "Star Citizen" }
+    }
+    {% elsif page.schema == "WebPage" %}
+    ,{
+      "@type": "WebPage",
+      "@id": "{{ address }}#webpage",
+      "url": "{{ address }}",
+      "name": {{ page.title | jsonify }},
+      "inLanguage": "{{ page.lang | default: "en" }}",
+      {% if page.first_published %}
+      "datePublished": "{{ page.first_published }}",
+      "keywords": "{{ page.keywords | join: ", " }}",
+      {% endif %}
+      "dateModified": "{{ page.last_changed }}",
+      {% if page.url == "/" %}
+      "isPartOf": { "@id": "{{ site.url }}/#website" },
+      {% endif %}
+      "about": { "@type": "VideoGame", "name": "Star Citizen" }
+    }
+    {% elsif page.schema == "CollectionPage" %}
+    ,{
+      "@type": "CollectionPage",
+      "name": {{ page.title | jsonify }},
+      "url": "{{ address }}"
+    }
+    {% endif %}
+    {% assign parts = content | split: '" class="play ' %}
+    {% for part in parts %}
+    {% assign id = part | split: '<a href="' | last | split: "/" | last | replace: "watch?v=", "" %}
+    {% assign film = site.data.films[id] %}
+    {% if film and forloop.last == false %}
+    {% assign watch = "https://www.youtube.com/watch?v=" | append: id %}
+    {% assign embed = "https://www.youtube.com/embed/" | append: id %}
+    {% assign still = "https://i.ytimg.com/vi/" | append: id | append: "/hqdefault.jpg" %}
+    {% if film.vimeo %}
+    {% assign watch = "https://vimeo.com/" | append: id %}
+    {% assign embed = "https://player.vimeo.com/video/" | append: id %}
+    {% assign still = film.still %}
+    {% endif %}
+    ,{
+      "@type": "VideoObject",
+      "name": {{ film.name | jsonify }},
+      "description": {{ film.name | jsonify }},
+      "thumbnailUrl": "{{ still }}",
+      "uploadDate": "{{ film.uploaded }}",
+      "duration": "{{ film.duration }}",
+      {% unless film.embed == false %}
+      "embedUrl": "{{ embed }}",
+      {% endunless %}
+      "url": "{{ watch }}"
+    }
+    {% endif %}
+    {% endfor %}
+  ]
+}
+</script>

@@ -1,0 +1,28 @@
+{%- assign known = site.data.films[include.id] -%}
+{%- assign title = include.name | default: known.name -%}
+{%- if known.vimeo -%}
+  {%- assign watch = include.id | prepend: "https://vimeo.com/" -%}
+  {%- assign embed = include.id | prepend: "https://player.vimeo.com/video/" | append: "?autoplay=1" -%}
+{%- elsif include.id -%}
+  {%- assign watch = "https://www.youtube.com/watch?v=" | append: include.id -%}
+  {%- assign embed = "https://www.youtube.com/embed/" | append: include.id | append: "?autoplay=1&amp;rel=0" -%}
+  {%- if known.embed == false -%}{%- assign embed = nil -%}{%- endif -%}
+{%- else -%}
+  {%- assign watch = include.watch -%}
+  {%- assign embed = include.embed -%}
+{%- endif -%}
+{%- assign still = include.id | default: include.still_of -%}
+{%- if known.vimeo -%}{%- assign still = nil -%}{%- endif -%}
+<a href="{{ watch }}" class="play {{ include.kind | default: "bare" }}"{% if embed %} data-embed="{{ embed }}"{% endif %} aria-label="Play {{ title | escape }}">
+  {% if still %}
+  <img src="https://i.ytimg.com/vi/{{ still }}/{% if include.small %}sd{% else %}maxres{% endif %}default.jpg" srcset="https://i.ytimg.com/vi/{{ still }}/mqdefault.jpg 320w, https://i.ytimg.com/vi/{{ still }}/sddefault.jpg 640w{% unless include.small %}, https://i.ytimg.com/vi/{{ still }}/maxresdefault.jpg 1280w{% endunless %}" sizes="{{ include.sizes | default: "(max-width: 959.98px) 100vw, 58vw" }}" width="640" height="360" alt="" loading="lazy" decoding="async">
+  {% else %}
+  <img src="{{ known.still }}" width="640" height="360" alt="" loading="lazy" decoding="async">
+  {% endif %}
+  {% if include.kind == "blue" %}
+  <svg class="play-mark" viewBox="0 0 95 66.25" width="68.8" height="48" aria-hidden="true"><rect width="95" height="66.25" rx="12.5"/><path class="play-arrow" fill="#fff" d="M40 50V16.300l22 16.800z"/></svg>
+  {% else %}
+  <span class="film-name">{{ title | escape }}</span>
+  <svg class="play-mark" viewBox="0 0 68 48" width="68" height="48" aria-hidden="true"><path d="M66.5 7.7a8.6 8.6 0 0 0-6-6C55.1 0 34 0 34 0S12.900 0 7.500 1.600a8.600 8.600 0 0 0-6 6.100C0 13 0 24 0 24s0 11 1.500 16.300a8.600 8.600 0 0 0 6 6C12.900 48 34 48 34 48s21.100 0 26.500-1.600a8.600 8.600 0 0 0 6-6.100C68 35 68 24 68 24s0-11-1.500-16.300z"/><path class="play-arrow" fill="#fff" d="M45 24 27 14v20z"/></svg>
+  {% endif %}
+</a>

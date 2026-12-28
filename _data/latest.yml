@@ -1,0 +1,21 @@
+# The five cards under LATEST POSTS on every page. The first is the large one, the second the wide one
+- title: Star Citizen Referral Code STAR-GN2F-6JLW
+  url: /star-citizen-referral-code/
+  picture: squadron-42-the-call
+  sizes: "(max-width: 639.98px) 112vw, (max-width: 47.99rem) 28vw, 19vw"
+- title: Star Citizen Referral Org
+  url: /star-citizen-referral-org/
+  picture: star-citizen-guides
+  sizes: "(max-width: 639.98px) 186vw, (max-width: 47.99rem) 47vw, 32vw"
+- title: Star Citizen Ship Sales Timeline
+  url: /star-citizen-ship-sales-timeline/
+  picture: origin-890-jump
+  sizes: "(max-width: 639.98px) 178vw, (max-width: 47.99rem) 44vw, 30vw"
+- title: Star Citizen Music Videos
+  url: /star-citizen-music-videos/
+  picture: star-citizen-music-videos
+  sizes: "(max-width: 639.98px) 178vw, (max-width: 47.99rem) 44vw, 30vw"
+- title: Star Citizen Machinima
+  url: /star-citizen-machinima/
+  picture: star-citizen-machinima
+  sizes: "(max-width: 639.98px) 178vw, (max-width: 47.99rem) 44vw, 30vw"

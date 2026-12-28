@@ -1,0 +1,38 @@
+{%- assign address = site.url | append: page.url -%}
+{%- assign build = site.time | date: "%Y%m%d%H%M%S" -%}
+{%- assign full_title = page.title -%}
+{%- if page.layout == "ship" -%}
+  {%- if page.keywords contains "Ground Vehicles" -%}{%- assign full_title = full_title | append: " - Star Citizen Vehicle" -%}{%- else -%}{%- assign full_title = full_title | append: " - Star Citizen Ship" -%}{%- endif -%}
+{%- endif -%}
+{%- assign description = page.description -%}
+{%- if page.news_page and description == nil -%}{%- capture description -%}{% include news-names.html %}{%- endcapture -%}{%- assign description = description | strip -%}{%- endif -%}
+<meta charset="utf-8">
+<meta name="color-scheme" content="{% if page.lang == "de" %}light{% else %}light dark{% endif %}">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ full_title | escape }}{% unless page.whole_title %} - {{ site.title }}{% endunless %}</title>
+<meta name="description" content="{{ description | escape }}">
+{% if page.url == "/404.html" %}
+<meta name="robots" content="noindex">
+{% else %}
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="{{ address }}">
+{% endif %}
+{% if page.url == "/" or page.lang == "de" %}
+<link rel="alternate" hreflang="en" href="{{ site.url }}/">
+<link rel="alternate" hreflang="de" href="{{ site.url }}/was-ist-star-citizen/">
+<link rel="alternate" hreflang="x-default" href="{{ site.url }}/">
+{% endif %}
+<link rel="stylesheet" href="/css/{{ page.style | default: "site.css" }}?v={{ build }}">
+<script src="/js/site.js?v={{ build }}" defer></script>
+{% if page.head %}
+{% include {{ page.head }} %}
+{% endif %}
+<link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ site.url }}/feed.xml">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#ffbb00">
+{% unless page.url == "/404.html" %}
+{% include preview.html %}
+{% include structured-data.html %}
+{% endunless %}

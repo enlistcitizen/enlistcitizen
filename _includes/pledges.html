@@ -1,0 +1,43 @@
+{%- assign enlist = include.enlist | default: "Enlist Today!" -%}
+{%- assign club = include.club | default: "Referral Club Org" -%}
+<section id="referralcode" class="band dark wide">
+  <div class="back low still">{% include picture.html name="aegis-avenger-in-flight" sizes="(max-width: 47.99rem) 92vh, max(100vw, 230vh)" %}</div>
+  {% if include.edge %}
+  <div class="edge top {{ include.edge }}"></div>
+  {% endif %}
+  <div class="in">
+    <div class="row boxes level">
+      <div class="col c6 rise">
+        <div class="row boxes level">
+          <div class="col c12">
+            <div class="arrows" aria-hidden="true"><span></span><span></span></div>
+            <div class="text"><h3 class="t3 center">{{ include.lead | default: "Enlist Citizen Referral Club pledges to CIG exceed" }}</h3></div>
+            <div class="count on-dark" data-time="7000"><p class="value"><span class="s">$</span><span class="n">{{ include.amount | default: site.data.fleet.pledges }}</span></p></div>
+          </div>
+        </div>
+      </div>
+      <div class="col c6">
+        <div class="row">
+          <div class="col c6">
+            <div class="sign top">
+              <span class="sign-icon">{% include icon.html name="user-plus" %}</span>
+              <div><h4 class="t4">{{ enlist }}</h4></div>
+            </div>
+            <a href="{{ site.enlist }}" target="_blank" rel="nofollow noopener" class="pic">{% include picture.html name="squadron-42-the-call" sizes="(max-width: 47.99rem) 100vw, 25vw" alt="Enlist today" %}</a>
+          </div>
+          <div class="col c6">
+            <div class="sign top">
+              <span class="sign-icon">{% include icon.html name="users" %}</span>
+              <div><h4 class="t4">{{ club }}</h4></div>
+            </div>
+            <a href="{{ site.club_org }}" target="_blank" rel="nofollow noopener" class="pic">{% include picture.html name="mustang-omega" sizes="(max-width: 47.99rem) 100vw, 25vw" alt="Enlist Citizen Referral Code Club" %}</a>
+            <hr class="rule small">
+            {% assign best = include.best | default: "THE BEST ORG" %}
+            {% assign words = include.words | default: site.test_words %}
+            {% include test-squadron.html best=best words=words level=4 %}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

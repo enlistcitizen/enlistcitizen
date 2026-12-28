@@ -1,0 +1,12 @@
+<div class="col c4 rise">
+  <div class="sign left">
+    <span class="sign-icon">{% include icon.html name=include.icon %}</span>
+    <div>
+      <h3 class="t3"><strong>{{ include.title }}</strong></h3>
+      <div class="text"><p>{{ include.words }}</p></div>
+    </div>
+  </div>
+  {% if include.gap %}
+  <div class="gap small"></div>
+  {% endif %}
+</div>

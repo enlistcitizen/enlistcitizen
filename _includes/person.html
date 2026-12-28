@@ -1,0 +1,10 @@
+<div class="col c4 rise">
+  <div class="person">
+    <a href="{{ include.profile }}" target="_blank" rel="nofollow noopener" class="face" tabindex="-1" aria-hidden="true">{% include picture.html name=include.picture sizes="346px" alt=include.name %}<span class="other">{% include picture.html name=include.other sizes="346px" %}</span></a>
+    <div class="person-text">
+      <h{{ include.level }} class="t4"><a href="{{ include.profile }}" target="_blank" rel="nofollow noopener">{{ include.name }}</a></h{{ include.level }}>
+      <p class="role">{{ include.role }}</p>
+      <div class="text"><p>{{ include.words }}</p></div>
+    </div>
+  </div>
+</div>

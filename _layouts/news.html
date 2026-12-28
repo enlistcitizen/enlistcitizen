@@ -1,0 +1,67 @@
+---
+layout: page
+---
+{%- assign entries = site.pages | sort: "first_published" | reverse -%}
+{%- assign last = page.news_page | times: 10 -%}
+{%- assign before = last | minus: 10 -%}
+<section class="fleet-news band wide">
+  <div class="in">
+    <h1 class="hidden">{{ page.title }}</h1>
+    <form class="news-tools" role="search" action="/star-citizen-news/" hidden>
+      <label>Search <input type="search" name="search" autocomplete="off"></label>
+      <label>Keyword
+        <select name="keyword">
+          <option value="">All posts</option>
+          {% for group in site.data.keywords %}
+          {% if group.name %}
+          <optgroup label="{{ group.name }}">
+          {% endif %}
+          {% for word in group.words %}
+          <option>{{ word }}</option>
+          {% endfor %}
+          {% if group.name %}
+          </optgroup>
+          {% endif %}
+          {% endfor %}
+        </select>
+      </label>
+      <label>Sort
+        <select name="sort">
+          <option value="">Newest first</option>
+          <option value="oldest">Oldest first</option>
+        </select>
+      </label>
+      <output></output>
+    </form>
+    <ul class="news{% if page.news_page == 1 %} front{% endif %}" tabindex="-1">
+      {% for entry in entries %}
+      {% if entry.first_published and forloop.index > before %}
+      {% unless forloop.index > last %}
+      {% assign picture = entry.second_picture | default: entry.picture %}
+      {% assign shape = site.data.pictures[picture] %}
+      {% comment %} A picture fills its frame, so a flat one is drawn wider than the frame {% endcomment %}
+      {% assign ratio = shape.width | times: 1.0 | divided_by: shape.height %}
+      {% assign high = 32 %}
+      {% assign frame = 50 %}
+      {% assign narrow = 44 %}
+      {% if entry.news_size == "large" %}{% assign frame = 85 %}{% assign narrow = 56 %}{% endif %}
+      {% if page.news_page == 1 and forloop.first %}{% assign frame = 100 %}{% assign high = 50 %}{% endif %}
+      {% assign wide = ratio | times: high | at_least: frame | round %}
+      {% assign narrow = narrow | times: ratio | at_least: 85 | round %}
+      {% capture sizes %}(max-width: 767.98px) {{ narrow }}vw, {{ wide }}vw{% endcapture %}
+      {% assign place = forloop.index | minus: before %}
+      {% if place == 1 %}{% assign load = "first" %}{% elsif place < 4 %}{% assign load = "now" %}{% else %}{% assign load = "late" %}{% endif %}
+      <li{% if entry.news_size %} class="{{ entry.news_size }}"{% endif %} data-published="{{ entry.first_published }}" data-keywords="{{ entry.keywords | join: "|" }}" data-about="{{ entry.description | escape }}">
+        <a href="{{ entry.url }}" tabindex="-1" aria-hidden="true">{% include picture.html name=picture sizes=sizes load=load %}</a>
+        <div class="named">
+          <h2 class="t2"><a href="{{ entry.url }}">{{ entry.short_title | default: entry.title }}</a></h2>
+          <time datetime="{{ entry.first_published | date: "%Y-%m-%d" }}">{% include day.html of=entry.first_published short=true %}</time>
+        </div>
+      </li>
+      {% endunless %}
+      {% endif %}
+      {% endfor %}
+    </ul>
+    {% include news-pages.html %}
+  </div>
+</section>

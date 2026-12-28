@@ -1,0 +1,20 @@
+<section id="about" class="band wide pad-x">
+  <div class="back drift">{% include picture.html name=include.picture sizes=include.sizes %}</div>
+  <div class="tint sand"></div>
+  <div class="edge bottom vee"></div>
+  <div class="in">
+    <div class="row">
+      <div class="col c12 center rise">
+        <div class="gap small"></div>
+        <div class="text">
+          {% if include.words %}
+          {{ include.words }}
+          {% else %}
+          <h2 class="t2 center"><strong>WHAT IS <span class="hi">ENLIST CITIZEN</span>?</strong></h2>
+          <h3 class="t3 center"><strong>Enlist Citizen is a dedicated StarCitizen referral code group<br> to encourage gamers new to Star Citizen to try the<br> “ <em>best damn space sim ever!</em> ”</strong></h3>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,34 @@
+{%- assign ships = site.pages | where: "layout", "ship" | sort: "first_published" -%}
+{%- assign shown = "" -%}
+{% for ship in ships %}
+{% assign year = ship.first_published | date: "%Y" %}
+{% assign picture = ship.second_picture | default: ship.picture %}
+{% if year != shown %}
+{% if shown != "" %}
+  </ol>
+</section>
+{% endif %}
+{% assign shown = year %}
+{% assign place = 0 %}
+<section class="era" id="y{{ year }}">
+  <h2 class="year">{{ year }}</h2>
+  <ol>
+{% endif %}
+{% assign place = place | plus: 1 %}
+    <li class="{% cycle "even", "odd" %}" style="--n: {{ place }}">
+      <time datetime="{{ ship.first_published | date: "%Y-%m-%d" }}">{% include day.html of=ship.first_published %}</time>
+      <span class="node">{% include clock.html %}</span>
+      <article>
+        <h3><a href="{{ ship.url }}">{{ ship.title }}</a></h3>
+        <a href="{{ ship.url }}" tabindex="-1" aria-hidden="true">{% include picture.html name=picture sizes="(max-width: 860px) 90vw, 48vw" %}</a>
+        <p>{{ ship.description | escape }}</p>
+      </article>
+    </li>
+{% endfor %}
+    {% assign place = place | plus: 1 %}
+    <li class="more {% cycle "even", "odd" %}" style="--n: {{ place }}">
+      <span class="node">{% include clock.html %}</span>
+      <p>{{ include.more }}</p>
+    </li>
+  </ol>
+</section>

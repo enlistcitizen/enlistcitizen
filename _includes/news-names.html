@@ -1,0 +1,14 @@
+{%- assign entries = site.pages | sort: "first_published" | reverse -%}
+{%- assign last = page.news_page | times: 10 -%}
+{%- assign before = last | minus: 10 -%}
+{%- for entry in entries -%}
+{%- if entry.first_published and forloop.index > before -%}
+{%- unless forloop.index > last -%}
+{%- assign place = forloop.index | minus: before -%}
+{%- assign names = entry.short_title | default: entry.title | split: "," -%}
+{%- if place > 1 -%}, {% endif -%}
+{{- names | first -}}
+{%- endunless -%}
+{%- endif -%}
+{%- endfor -%}
+. Star Citizen News from EnlistCitizen.com

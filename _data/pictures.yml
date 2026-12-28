@@ -1,0 +1,93 @@
+# Every picture of the site: the widths it exists in, the width of its file for old browsers, and its shape
+aegis-avenger: { widths: [480, 960, 1440, 1920], webp: 960, width: 2048, height: 1152 }
+aegis-avenger-in-flight: { widths: [480, 960, 1440, 1843], webp: 960, width: 1843, height: 800 }
+aegis-eclipse: { widths: [480, 960, 1440, 1830], webp: 960, width: 1830, height: 1029 }
+aegis-gladius: { widths: [480, 960, 1440, 1560], webp: 960, width: 1560, height: 877 }
+aegis-idris: { widths: [480, 960, 1440, 1920], webp: 960, width: 2560, height: 1440 }
+aegis-idris-k: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 2160 }
+aegis-javelin: { widths: [480, 960, 1140], webp: 960, width: 1140, height: 390 }
+aegis-reclaimer: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 1860 }
+aegis-redeemer: { widths: [480, 960, 1119], webp: 960, width: 1119, height: 600 }
+aegis-retaliator: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 2160 }
+aegis-sabre: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 2160 }
+aegis-sabre-raven: { widths: [480, 960, 1509], webp: 960, width: 1509, height: 849 }
+aegis-vanguard: { widths: [480, 960, 1440, 1919], webp: 960, width: 1919, height: 1080 }
+aegis-vanguard-variants: { widths: [480, 960, 1440, 1920], webp: 960, width: 1920, height: 1080 }
+anvil-carrack: { widths: [480, 960, 1440, 1920], webp: 960, width: 3743, height: 2106 }
+anvil-crucible: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 2337 }
+anvil-gladiator: { widths: [480, 960, 1440, 1920], webp: 960, width: 3340, height: 1994 }
+anvil-hawk: { widths: [480, 960, 1440, 1920], webp: 960, width: 2560, height: 1440 }
+anvil-hawk-2: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 2160 }
+anvil-hornet: { widths: [480, 960, 1214], webp: 960, width: 1214, height: 683 }
+anvil-hurricane: { widths: [480, 960, 1440, 1920], webp: 960, width: 3085, height: 1735 }
+anvil-terrapin: { widths: [480, 960, 1235], webp: 960, width: 1235, height: 695 }
+aopoa-khartu-al: { widths: [480, 960, 1440, 1920], webp: 960, width: 3655, height: 2056 }
+aopoa-nox: { widths: [480, 960, 1440, 1920], webp: 960, width: 2560, height: 1440 }
+aopoa-nox-2: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 2160 }
+argo-mpuv: { widths: [480, 960, 1440, 1920], webp: 960, width: 3300, height: 1856 }
+banu-defender: { widths: [480, 960, 1440, 1920], webp: 960, width: 2560, height: 1438 }
+banu-defender-2: { widths: [480, 960, 1440, 1920], webp: 960, width: 3189, height: 1794 }
+banu-merchantman: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 1936 }
+captain-big-guns: { widths: [500], webp: 500, width: 500, height: 500 }
+captain-big-guns-shadow: { widths: [92], webp: 92, width: 92, height: 92 }
+cnou-mustang: { widths: [480, 960, 1440, 1920], webp: 960, width: 1920, height: 1239 }
+cnou-pioneer: { widths: [480, 960, 1440, 1920], webp: 960, width: 2559, height: 1440 }
+crusader-genesis-starliner: { widths: [480, 960, 1440, 1741], webp: 960, width: 1741, height: 979 }
+directorgunner-cosplay: { widths: [480, 908], webp: 908, width: 908, height: 908 }
+directorgunner-greeting: { widths: [480, 734], webp: 734, width: 734, height: 734 }
+drake-buccaneer: { widths: [480, 960, 1440, 1920], webp: 960, width: 2560, height: 1440 }
+drake-buccaneer-2: { widths: [480, 960, 1440, 1920], webp: 960, width: 2183, height: 1228 }
+drake-caterpillar: { widths: [480, 960, 1440, 1920], webp: 960, width: 4096, height: 1896 }
+drake-cutlass: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 2160 }
+drake-dragonfly: { widths: [480, 960, 1440, 1920], webp: 960, width: 2036, height: 1145 }
+drake-herald: { widths: [480, 960, 1486], webp: 960, width: 1486, height: 836 }
+enlist-citizen-icon: { widths: [480, 512], webp: 512, width: 512, height: 512 }
+enlist-citizens-celebrate: { widths: [480, 960, 1440, 1920], webp: 960, width: 3838, height: 1208 }
+esperia-blade: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 2160 }
+esperia-glaive: { widths: [480, 960, 1440, 1920], webp: 960, width: 3186, height: 1792 }
+esperia-prowler: { widths: [480, 960, 1440, 1920], webp: 960, width: 2560, height: 1440 }
+esperia-prowler-2: { widths: [480, 960, 1440, 1920], webp: 960, width: 3093, height: 1740 }
+join-star-citizen: { widths: [480, 648], webp: 648, width: 648, height: 372 }
+khartu-al: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 1973 }
+kraken-shipyard: { widths: [480, 960, 1440, 1920], webp: 960, width: 1920, height: 1007 }
+kruger-merlin: { widths: [480, 960, 1354], webp: 960, width: 1354, height: 762 }
+misc-endeavor: { widths: [480, 960, 1440, 1920], webp: 960, width: 2560, height: 1440 }
+misc-endeavor-2: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 2021 }
+misc-freelancer: { widths: [480, 960, 1440, 1920], webp: 960, width: 2315, height: 1302 }
+misc-hull-series: { widths: [480, 960, 1440, 1707], webp: 960, width: 1707, height: 960 }
+misc-prospector: { widths: [480, 960, 1440, 1920], webp: 960, width: 3295, height: 1853 }
+misc-razor: { widths: [480, 960, 1440, 1920], webp: 960, width: 3285, height: 1848 }
+misc-reliant-kore: { widths: [480, 960, 1440, 1920], webp: 960, width: 2300, height: 1294 }
+misc-starfarer: { widths: [480, 960, 1440, 1854], webp: 960, width: 1854, height: 1043 }
+mole-crew: { widths: [480, 960, 1440, 1920], webp: 960, width: 1920, height: 823 }
+mustang-omega: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 2160 }
+origin-100-series: { widths: [480, 960, 1440, 1920], webp: 960, width: 1920, height: 980 }
+origin-300-series: { widths: [480, 960, 1280], webp: 960, width: 1280, height: 720 }
+origin-600i: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 1852 }
+origin-85x: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 2404 }
+origin-890-jump: { widths: [480, 960, 1440, 1920], webp: 960, width: 2560, height: 1440 }
+origin-m50: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 1974 }
+origin-x1: { widths: [480, 960, 1440, 1920], webp: 960, width: 2407, height: 1354 }
+referral-org: { widths: [480, 960, 1440, 1920], webp: 960, width: 2280, height: 1028 }
+referral-page-cover: { widths: [570, 1140], webp: 1140, width: 1140, height: 1018 }
+rsi-aurora: { widths: [480, 960, 1440, 1920], webp: 960, width: 2671, height: 1502 }
+rsi-constellation: { widths: [480, 960, 1440, 1663], webp: 960, width: 1663, height: 935 }
+rsi-orion: { widths: [480, 960, 1440, 1920], webp: 960, width: 2408, height: 1440 }
+rsi-polaris: { widths: [480, 960, 1440, 1920], webp: 960, width: 2560, height: 1277 }
+rsi-polaris-2: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 2023 }
+rsi-spectrum: { widths: [480, 960, 1200], webp: 960, width: 1140, height: 599 }
+solarmute-citizencon-2949: { widths: [480, 960, 1156], webp: 960, width: 1156, height: 1920 }
+sourpatch: { widths: [480, 512], webp: 512, width: 512, height: 512 }
+sourpatch-blurred: { widths: [480, 512], webp: 512, width: 512, height: 512 }
+squadron-42-the-call: { widths: [480, 960, 1398], webp: 960, width: 1398, height: 1248 }
+star-citizen-battle: { widths: [480, 960, 1440, 1920], webp: 960, width: 2685, height: 1440 }
+star-citizen-guides: { widths: [480, 960, 1440, 1920], webp: 960, width: 2110, height: 1135 }
+star-citizen-machinima: { widths: [480, 960, 1280], webp: 960, width: 1280, height: 720 }
+star-citizen-music-videos: { widths: [480, 960, 1280], webp: 960, width: 1280, height: 720 }
+star-citizen-planets: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 1995 }
+star-citizen-welcome-hub: { widths: [480, 960, 1440, 1617], webp: 960, width: 1617, height: 870 }
+test-squadron-logo: { widths: [141], webp: 141, width: 141, height: 90 }
+the-nova: { widths: [480, 960, 1440, 1920], webp: 960, width: 1920, height: 1080 }
+tumbril-cyclone: { widths: [480, 960, 1440, 1846], webp: 960, width: 1846, height: 1038 }
+tumbril-cyclone-2: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 2160 }
+ursa-rover-fortuna: { widths: [480, 960, 1440, 1920], webp: 960, width: 1920, height: 1080 }

@@ -1,0 +1,33 @@
+title: Enlist Citizen
+description: a Star Citizen referral code member club
+url: https://enlistcitizen.com
+theme: null
+timezone: America/Los_Angeles
+
+# Named on many pages, changed here
+code: STAR-GN2F-6JLW
+enlist: https://robertsspaceindustries.com/enlist?referral=STAR-GN2F-6JLW
+club_org: https://robertsspaceindustries.com/orgs/CODECLUB
+test_org: https://robertsspaceindustries.com/orgs/TEST
+store: https://robertsspaceindustries.com/pledge/ships?sort=store&search=
+contact: https://robertsspaceindustries.com/spectrum/messages/member/DirectorGunner
+background_film: BJGZdEc9LmA
+test_words: TEST Squadron is the largest Star Citizen player ran organization! The best there is for new players. Join this discord to participate with active players with an anything-goes fun-loving attitude.
+
+# What all pages of a folder have in common
+defaults:
+  - scope:
+      path: star-citizen-ships
+    values:
+      layout: ship
+      code_in_preview: true
+  - scope:
+      path: star-citizen-news
+    values:
+      layout: news
+      schema: CollectionPage
+      share_card: star-citizen-news
+      head: news-head.html
+
+exclude:
+  - README.md

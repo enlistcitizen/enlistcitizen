@@ -1,0 +1,29 @@
+---
+layout: null
+---
+{%- assign entries = site.pages | sort: "first_published" | reverse -%}
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+<channel>
+<title>{{ site.title }}</title>
+<link>{{ site.url }}/</link>
+<description>{{ site.description }}</description>
+<language>en</language>
+<atom:link href="{{ site.url }}/feed.xml" rel="self" type="application/rss+xml"/>
+{% for entry in entries %}
+{% if entry.first_published and entry.lang != "de" %}
+<item>
+<title>{{ entry.title | xml_escape }}</title>
+<link>{{ site.url }}{{ entry.url }}</link>
+<guid>{{ site.url }}{{ entry.url }}</guid>
+<pubDate>{{ entry.first_published | date_to_rfc822 }}</pubDate>
+<description>{{ entry.description | xml_escape }}</description>
+{% for word in entry.keywords %}
+<category>{{ word | xml_escape }}</category>
+{% endfor %}
+<media:content url="{{ site.url }}/images/share/{{ entry.share_card }}.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+</item>
+{% endif %}
+{% endfor %}
+</channel>
+</rss>

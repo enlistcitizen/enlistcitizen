@@ -1,0 +1,6 @@
+{%- assign number = include.of | date: "%-d" -%}
+{%- assign ending = "th" -%}
+{%- if number == "1" or number == "21" or number == "31" -%}{%- assign ending = "st" -%}{%- endif -%}
+{%- if number == "2" or number == "22" -%}{%- assign ending = "nd" -%}{%- endif -%}
+{%- if number == "3" or number == "23" -%}{%- assign ending = "rd" -%}{%- endif -%}
+{% unless include.short %}{{ include.of | date: "%A" }} {% endunless %}{{ include.of | date: "%B" }} {{ number }}{{ ending }}, {{ include.of | date: "%Y" -}}

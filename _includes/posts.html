@@ -1,0 +1,5 @@
+<ul class="posts">
+  {% for post in site.data.latest %}
+  <li><a href="{{ post.url }}" target="_blank" rel="noopener">{% include picture.html name=post.picture sizes=post.sizes %}<span>{{ post.title }}</span></a></li>
+  {% endfor %}
+</ul>

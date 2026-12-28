@@ -1,0 +1,10 @@
+{%- assign counts = include.counts | default: site.data.fleet.counts -%}
+{% for count in counts %}
+<div class="col {% if include.pictures %}bay{% else %}c2{% endif %}">
+  {% if include.pictures %}
+  {% include picture.html name=count.picture sizes=count.sizes class="ship" %}
+  {% endif %}
+  <div class="count on-light" data-time="{{ count.time | default: 4000 }}"><p class="value"><span class="n">{{ count.number }}</span></p><p class="t6">{{ count.label }}</p></div>
+  <div class="gap small"></div>
+</div>
+{% endfor %}

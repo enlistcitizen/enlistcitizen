@@ -1,0 +1,10 @@
+# The size of each icon in images/icons.svg
+bolt: 0 0 320 512
+chevron-left: 0 0 320 512
+chevron-right: 0 0 320 512
+comments: 0 0 576 512
+heart: 0 0 512 512
+rocket: 0 0 512 512
+star: 0 0 576 512
+user-plus: 0 0 640 512
+users: 0 0 640 512

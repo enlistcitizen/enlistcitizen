@@ -1,0 +1,16 @@
+<section id="{{ include.id | default: "advantages" }}" class="band cool">
+  {% if include.picture %}
+  <div class="back still">{% include picture.html name=include.picture sizes="max(100vw, 178vh)" %}</div>
+  {% endif %}
+  <div class="in">
+    <div class="row">
+      <div class="col c12">
+        <div class="text"><h3 class="t3 center"><strong>{{ include.heading | default: "Here are the three little things that makes EnlistCitizen special" }}</strong></h3></div>
+        <div class="gap medium"></div>
+        <div class="row">
+          {{ include.three }}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

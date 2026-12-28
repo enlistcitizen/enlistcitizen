@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: "en" }}"{% unless page.lang == "de" %} class="{{ page.look | default: "fleet" }}"{% endunless %}>
+<head>
+{% include head.html %}
+</head>
+<body>
+{% include header.html %}
+<main id="content" tabindex="-1">
+{{ content }}
+</main>
+{% include footer.html %}
+{% include tracking.html %}
+</body>
+</html>

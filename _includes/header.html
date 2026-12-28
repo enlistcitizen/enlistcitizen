@@ -1,0 +1,27 @@
+{%- if page.lang == "de" %}{% assign english = ' lang="en"' %}{% else %}{% assign english = "" %}{% endif -%}
+{%- if page.url == "/" %}{% assign top = "#home" %}{% else %}{% assign top = "/" %}{% endif -%}
+<a class="skip" href="#content"{{ english }}>Skip to content</a>
+<header class="head{% if page.layout == "news" %} plain{% endif %}"{{ english }}>
+  <a class="name" href="{{ top }}">ENLIST CITIZEN</a>
+  <a class="bars" href="#menu" aria-label="Menu" hidden><span></span></a>
+  <nav id="menu" aria-label="Main">
+    <ul>
+      <li><a href="{{ top }}">HOME</a></li>
+      <li><a href="/star-citizen-news/"{% if page.url contains "/star-citizen-news/" %} aria-current="page"{% endif %}>NEWS</a></li>
+      <li><a href="/#fleet">FLEET</a></li>
+      <li><a href="/star-citizen-referral-recruits/"{% if page.url == "/star-citizen-referral-recruits/" %} aria-current="page"{% endif %}>RECRUITS</a></li>
+      <li>
+        <a href="/#about">ABOUT</a><button type="button" aria-expanded="false" aria-controls="about-menu" aria-label="More below ABOUT" hidden><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" aria-hidden="true"><path d="m3 5.500 5 5 5-5"/></svg></button>
+        <ul id="about-menu">
+          <li><a href="/#advantages">OUR ADVANTAGES</a></li>
+          <li><a href="/#team">OUR TEAM</a></li>
+          <li><a href="/#reviews">OUR REVIEWS</a></li>
+        </ul>
+      </li>
+      <li><a href="/#contact">CONTACT</a></li>
+      {% unless page.lang == "de" %}
+      <li><a class="btn enlist" href="{{ site.enlist }}" target="_blank" rel="nofollow noopener">ENLIST TODAY!</a></li>
+      {% endunless %}
+    </ul>
+  </nav>
+</header>

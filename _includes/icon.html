@@ -1,0 +1,3 @@
+{%- assign box = site.data.icons[include.name] | split: " " -%}
+<svg class="i" viewBox="{{ site.data.icons[include.name] }}" width="{{ box[2] | divided_by: 32 }}" height="16" fill="currentColor" aria-hidden="true"><use href="/images/icons.svg#{{ include.name }}"/></svg>
+{%- comment -%} nothing after the picture, not even a line break {%- endcomment -%}

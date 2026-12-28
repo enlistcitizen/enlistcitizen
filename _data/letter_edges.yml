@@ -1,0 +1,27 @@
+# The empty space left of each capital in the heading typeface, in parts of the font size. It puts the line below a ship's name right under the first letter
+"A": 0.010
+"B": 0.060
+"C": 0.052
+"D": 0.060
+"E": 0.060
+"F": 0.060
+"G": 0.052
+"H": 0.060
+"I": 0.052
+"J": 0.002
+"K": 0.060
+"L": 0.060
+"M": 0.060
+"N": 0.060
+"O": 0.054
+"P": 0.060
+"Q": 0.054
+"R": 0.060
+"S": 0.034
+"T": -0.012
+"U": 0.052
+"V": 0.002
+"W": 0.002
+"X": -0.002
+"Y": -0.020
+"Z": 0.042

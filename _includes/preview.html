@@ -1,0 +1,23 @@
+{%- assign card_words = page.card_name | default: page.heading | default: page.title | append: ", Star Citizen Referral Code " | append: site.code -%}
+{%- assign preview_text = page.preview_text | default: description -%}
+{%- if page.code_in_preview -%}{%- assign preview_text = preview_text | append: " Use Star Citizen Referral code " | append: site.code -%}{%- endif -%}
+<meta property="og:type" content="{% if page.first_published %}article{% else %}website{% endif %}">
+{% if page.first_published %}
+<meta property="article:published_time" content="{{ page.first_published }}">
+<meta property="article:modified_time" content="{{ page.last_changed }}">
+{% for word in page.keywords %}
+<meta property="article:tag" content="{{ word | escape }}">
+{% endfor %}
+{% endif %}
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:locale" content="{% if page.lang == "de" %}de_DE{% else %}en_US{% endif %}">
+<meta property="og:title" content="{{ full_title | escape }}">
+<meta property="og:description" content="{{ preview_text | escape }}">
+<meta property="og:url" content="{{ address }}">
+<meta property="og:image" content="{{ site.url }}/images/share/{{ page.share_card }}.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ page.card_words | default: card_words | escape }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@EnlistCitizen">
+<meta name="twitter:creator" content="@EnlistCitizen">

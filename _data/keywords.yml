@@ -1,0 +1,6 @@
+# The choices under Keyword on the news pages, in this order. Every post names its own in the line keywords
+- words: [Referral Club, Videos, Events, Contests, TEST, News]
+- name: Vehicle Types
+  words: [Capital Ships, Industry Ships, Exotic Ships, Fighter Ships, Ground Vehicles]
+- name: Manufacturers
+  words: [Aegis Dynamics, Anvil Aerospace, Aopoa, Argo Astronautics, Banu, Consolidated Outland, Crusader Industries, Drake Interplanetary, Esperia, Gatac Manufacture, Greycat Industrial, Grey's Market, Kruger Intergalactic, Mirai, MISC, Origin Jumpworks, Roberts Space Industries, Tumbril, Vanduul]

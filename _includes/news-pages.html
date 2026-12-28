@@ -1,0 +1,20 @@
+{%- assign sheets = site.pages | where: "layout", "news" | sort: "news_page" -%}
+{%- assign earlier = page.news_page | minus: 1 -%}
+{%- assign later = page.news_page | plus: 1 -%}
+<nav class="pages" aria-label="News pages">
+  <ul>
+    {% for sheet in sheets %}
+    {% if sheet.news_page == earlier %}
+    <li><a href="{{ sheet.url }}" rel="prev" aria-label="Previous page">{% include icon.html name="chevron-left" %}</a></li>
+    {% endif %}
+    {% endfor %}
+    {% for sheet in sheets %}
+    <li><a href="{{ sheet.url }}"{% if sheet.url == page.url %} aria-current="page"{% endif %}>{{ sheet.news_page }}</a></li>
+    {% endfor %}
+    {% for sheet in sheets %}
+    {% if sheet.news_page == later %}
+    <li><a href="{{ sheet.url }}" rel="next" aria-label="Next page">{% include icon.html name="chevron-right" %}</a></li>
+    {% endif %}
+    {% endfor %}
+  </ul>
+</nav>

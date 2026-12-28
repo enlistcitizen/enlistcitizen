@@ -1,0 +1,19 @@
+{%- assign verified = include.verified | default: "New users will be verified before given permissions" -%}
+<section id="{{ include.id | default: "contact" }}" class="band dark{% unless include.narrow %} wide{% endunless %} screen">
+  <div class="back drift">{% include picture.html name="enlist-citizens-celebrate" sizes="(max-width: 47.99rem) 127vh, max(100vw, 318vh)" %}</div>
+  <div class="tint night"></div>
+  <div class="in">
+    <div class="row">
+      <div class="col c12 rise">
+        <div class="text"><h2 class="t2 center"><strong>{% if include.heading %}{{ include.heading }}{% else %}CONTACT <span class="hi">US</span>{% endif %}</strong></h2></div>
+        <div class="row mid lead trail">
+          <div class="col {{ include.column | default: "c8" }}">
+            <div class="gap small"></div>
+            <div class="text"><p{% unless include.narrow %} class="center"{% endunless %}>{% if include.words %}{{ include.words }}{% else %}Contact is easy, through RSI spectrum. However, this requires an RSI account. But never fear, registration is free.<br>Use referral code <a href="{{ site.enlist }}">{{ site.code }}</a> when registering to enjoy the benefits of a bonus 50,000 UEC and additional perks courtesy of enlistcitizen.com{% endif %}</p></div>
+          </div>
+        </div>
+        {% include contact-columns.html verified=verified %}
+      </div>
+    </div>
+  </div>
+</section>

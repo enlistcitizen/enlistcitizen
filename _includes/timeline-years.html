@@ -1,0 +1,11 @@
+{%- assign ships = site.pages | where: "layout", "ship" | sort: "first_published" -%}
+{%- assign shown = "" -%}
+<ul>
+  {% for ship in ships %}
+  {% assign year = ship.first_published | date: "%Y" %}
+  {% if year != shown %}
+  <li><a href="#y{{ year }}">{{ year }}</a></li>
+  {% assign shown = year %}
+  {% endif %}
+  {% endfor %}
+</ul>
