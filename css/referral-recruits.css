@@ -14,6 +14,7 @@ main > .roll { padding: 0; }
 .lists { --shade: linear-gradient(var(--ground), rgb(9 11 14 / 0.5) 9rem, rgb(9 11 14 / 0.78) 24rem, rgb(9 11 14 / 0.78) calc(100% - 9rem), var(--ground)); }
 main > .lists { min-height: calc(100 * var(--svh)); padding: 2.5rem 0 5rem; scroll-margin-top: -1.5rem; }
 .sides { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); }
+.sides[hidden], .finder[hidden] { visibility: hidden; }
 .sides button { display: grid; gap: 0.4rem; padding: 1.4rem 1.6rem; border: 0; border-top: 4px solid var(--rule); background: rgb(9 11 14 / 0.55); color: var(--quiet); text-align: left; cursor: pointer; }
 .sides [aria-selected="true"] { border-color: var(--accent); background: rgb(9 11 14 / 0.9); color: #fff; }
 .sides button:hover { color: #fff; }
@@ -43,7 +44,7 @@ main .names a:is(:hover, :focus-visible) { color: var(--accent); text-decoration
 }
 @media (min-width: 600px) {
   @media not all and (min-width: 900px) {
-    .roll .chapter { padding-top: calc(80px + 1.8rem); }
+    .roll .chapter { padding-top: calc(max(80px, var(--bar)) + 1.8rem); }
   }
 }
 @media not all and (min-width: 1025px) {

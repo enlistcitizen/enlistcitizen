@@ -5,6 +5,8 @@ const numbers = document.querySelector(".pages ul");
 const told = form.querySelector("output");
 const front = form.getAttribute("action");
 const fields = ["search", "keyword", "sort"];
+const here = location.pathname;
+const wide = matchMedia("(min-width: 768px)");
 const sheets = [...numbers.querySelectorAll("a:not([rel])")].map((link) => link.getAttribute("href"));
 
 const plain = (text) => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
@@ -12,7 +14,8 @@ const plain = (text) => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase
 const read = () => {
   const given = new URLSearchParams(location.search);
   const state = Object.fromEntries(fields.map((name) => [name, given.get(name) ?? ""]));
-  state.page = Number(given.get("page")) || Math.max(1, sheets.indexOf(location.pathname) + 1);
+  const page = Number(given.get("page"));
+  state.page = Number.isInteger(page) && page > 0 ? page : Math.max(1, sheets.indexOf(location.pathname) + 1);
   return state;
 };
 
@@ -28,7 +31,7 @@ const postsIn = (page) => [...page.querySelectorAll(".news > li")];
 let posts;
 const load = () => {
   posts ??= Promise.all(sheets.map(async (address) => {
-    if (address === location.pathname && !location.search) return postsIn(document);
+    if (address === here) return postsIn(document);
     const answer = await fetch(address);
     if (!answer.ok) throw new Error(answer.status);
     return postsIn(new DOMParser().parseFromString(await answer.text(), "text/html"));
@@ -55,6 +58,13 @@ const link = (state, page, label, sign) => {
   return place;
 };
 
+const fitSize = (tile) => {
+  const image = tile.querySelector("img");
+  const source = tile.querySelector("source");
+  const width = Math.max(image.clientWidth, (image.clientHeight * image.getAttribute("width")) / image.getAttribute("height"));
+  source.sizes = source.sizes.replace(/[\d.]+vw$/, `${Math.ceil((100 * width) / innerWidth)}vw`);
+};
+
 const draw = async (state) => {
   for (const name of fields) if (form.elements[name].value !== state[name]) form.elements[name].value = state[name];
   let all;
@@ -74,6 +84,7 @@ const draw = async (state) => {
   const now = { ...state, page };
   list.replaceChildren(...found.slice((page - 1) * PER_PAGE, page * PER_PAGE).map(({ tile }) => tile));
   list.classList.toggle("front", page === 1);
+  if (wide.matches) [...list.children].forEach(fitSize);
   form.classList.toggle("none", !found.length);
   list.classList.remove("waiting");
   numbers.replaceChildren(

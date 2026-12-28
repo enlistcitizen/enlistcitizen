@@ -25,6 +25,7 @@ Every part that shows on more than one page is written once. Change it there and
 | Warning above the title of the timeline | the line with `tape` in `star-citizen-ship-sales-timeline/index.html`; delete the line when the page is finished |
 | Titles, link previews, search data | `_includes/head.html`, `_includes/preview.html`, `_includes/structured-data.html` |
 | Google and Facebook tracking | `_includes/tracking.html`, `js/site.js` |
+| Addresses whose scripts may run on the site | the line `Content-Security-Policy` in `_includes/head.html` |
 | Colors, type, layout | `css/site.css`; the German page has `css/german.css` |
 | Colors of the light and the dark version | `css/site.css`, near the top: `--night` and `--day` are the grounds, the two long lines below them hold all other colors |
 
@@ -39,6 +40,12 @@ The site follows the setting of the visitor's device. Parts that stand on a pict
 ## Without scripts and styles
 
 All text, numbers and links are in the pages themselves. A script may only hide or change something after it has started, so nothing is missing where it does not run.
+
+## Scripts of others
+
+Browsers run only scripts from this site and from the addresses named in the line `Content-Security-Policy` in `_includes/head.html`: Google Tag Manager, Facebook, the YouTube subscribe button and the YouTube player that Google Analytics uses to count film views. A new tag in Google Tag Manager, or a service switched on at Cloudflare, that brings a script from another address does nothing until that address is added there.
+
+The tracking for visitors without scripts is written only into the build that GitHub makes, not into a build on another computer.
 
 ## The next page
 

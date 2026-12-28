@@ -234,11 +234,13 @@ const setUpCounters = () => {
 };
 
 const setUpReviews = (box) => {
+  if (calm) return;
   const track = box.firstElementChild;
   const narrow = matchMedia("not all and (min-width: 600px)");
   const total = track.children.length;
   const copy = track.firstElementChild.cloneNode(true);
   Object.assign(copy, { inert: true, ariaHidden: "true", hidden: true });
+  for (const link of all("a", copy)) link.tabIndex = -1;
   track.append(copy);
   box.classList.add("turning");
   let at = 0;
@@ -248,7 +250,7 @@ const setUpReviews = (box) => {
   const show = (index, slide = true) => {
     at = index;
     copy.hidden = !narrow.matches;
-    track.style.transition = slide && !calm ? "transform 0.4s" : "none";
+    track.style.transition = slide ? "transform 0.4s" : "none";
     track.style.transform = narrow.matches ? `translateX(${-100 * at}%)` : "";
   };
   const jump = (index) => {
@@ -263,8 +265,17 @@ const setUpReviews = (box) => {
     if (at === 0) jump(total);
     show(at - 1);
   };
+  track.addEventListener("transitionend", ({ target }) => {
+    if (target === track && at === total) jump(0);
+  });
+  box.addEventListener("scroll", () => { box.scrollLeft = 0; });
   box.addEventListener("pointerenter", () => { held = true; });
-  box.addEventListener("focusin", ({ target }) => { held = target.matches(":focus-visible"); });
+  box.addEventListener("focusin", ({ target }) => {
+    held = target.matches(":focus-visible");
+    const index = [...track.children].findIndex((review) => review.contains(target));
+    if (index >= 0 && index !== at) show(index, false);
+    box.scrollLeft = 0;
+  });
   for (const name of ["pointerleave", "focusout"]) box.addEventListener(name, () => { held = false; });
   box.addEventListener("click", ({ target }) => {
     if (!target.closest("a")) paused = !paused;
@@ -282,7 +293,7 @@ const setUpReviews = (box) => {
   });
   narrow.addEventListener("change", () => show(0, false));
   show(0, false);
-  if (!calm) setInterval(() => { if (narrow.matches && !held && !paused && !document.hidden) forward(); }, 3000);
+  setInterval(() => { if (narrow.matches && !held && !paused && !document.hidden) forward(); }, 3000);
 };
 
 const setUpPosts = (list) => {
@@ -410,7 +421,6 @@ const track = () => {
   addScript("https://connect.facebook.net/en_US/fbevents.js");
   fbq("init", "870866713733726");
   fbq("track", "PageView");
-  fbq("track", "FindLocation");
 };
 
 setUpOldBrowsers();

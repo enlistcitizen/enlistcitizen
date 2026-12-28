@@ -8,16 +8,16 @@
       "@type": "WebSite",
       "@id": "{{ site.url }}/#website",
       "url": "{{ site.url }}/",
-      "name": "{{ site.title }}",
+      "name": {{ site.title | jsonify }},
       "publisher": { "@id": "{{ club }}" }
     },
     {% endif %}
     {
       "@type": "Organization",
       "@id": "{{ club }}",
-      "name": "{{ site.title }}",
+      "name": {{ site.title | jsonify }},
       "url": "{{ site.url }}/",
-      "description": "{{ site.description }}",
+      "description": {{ site.description | jsonify }},
       "logo": "{{ site.url }}/images/enlist-citizen-512.png",
       "foundingDate": "2019-05-09",
       "founder": { "@type": "Person", "name": "DirectorGunner", "url": "https://robertsspaceindustries.com/en/citizens/DirectorGunner" },
@@ -32,7 +32,7 @@
       "datePublished": "{{ page.first_published }}",
       "dateModified": "{{ page.last_changed }}",
       {% if page.keywords %}
-      "keywords": "{{ page.keywords | join: ", " }}",
+      "keywords": {{ page.keywords | join: ", " | jsonify }},
       {% endif %}
       "mainEntityOfPage": "{{ address }}",
       "author": { "@id": "{{ club }}" },
@@ -48,7 +48,7 @@
       "inLanguage": "{{ page.lang | default: "en" }}",
       {% if page.first_published %}
       "datePublished": "{{ page.first_published }}",
-      "keywords": "{{ page.keywords | join: ", " }}",
+      "keywords": {{ page.keywords | join: ", " | jsonify }},
       {% endif %}
       "dateModified": "{{ page.last_changed }}",
       {% if page.url == "/" %}

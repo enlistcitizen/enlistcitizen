@@ -1,11 +1,12 @@
 {%- assign address = include.id | prepend: "https://vimeo.com/" -%}
+{%- assign maker = "https://vimeo.com/robertsspaceindustries" -%}
 <div class="credited">
   {% include film.html id=include.id kind="blue" %}
   <div class="credit">
-    <a href="https://vimeo.com/robertsspaceindustries" class="face" aria-label="Roberts Space Industries on Vimeo"><img src="https://i.vimeocdn.com/portrait/4216090_300x300" width="50" height="50" alt="" loading="lazy" decoding="async"></a>
+    <a href="{{ maker }}" class="face" aria-label="Roberts Space Industries on Vimeo"><img src="https://i.vimeocdn.com/portrait/4216090_300x300" width="50" height="50" alt="" loading="lazy" decoding="async"></a>
     <div>
-      <p><a href="{{ address }}">{{ title }}</a></p>
-      <p>from <a href="{{ address }}">Roberts Space Industries</a></p>
+      <p><a href="{{ address }}">{{ site.data.films[include.id].name | escape }}</a></p>
+      <p>from <a href="{{ maker }}">Roberts Space Industries</a></p>
     </div>
   </div>
 </div>
