@@ -392,7 +392,7 @@ const setUpCookieNotice = () => {
     }
   };
   if (seen()) return;
-  document.body.insertAdjacentHTML("afterbegin", `<div class="cookies" role="region" aria-label="Notice" lang="en"><p>${NOTICE}</p><button class="btn" type="button">OK</button></div>`);
+  one(".skip").insertAdjacentHTML("afterend", `<div class="cookies" role="region" aria-label="Notice" lang="en"><p>${NOTICE}</p><button class="btn" type="button">OK</button></div>`);
   const notice = one(".cookies");
   new ResizeObserver(() => document.documentElement.style.setProperty("--notice", `${notice.offsetHeight}px`)).observe(notice);
   one("button", notice).addEventListener("click", () => {

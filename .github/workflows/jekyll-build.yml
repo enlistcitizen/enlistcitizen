@@ -33,6 +33,7 @@ jobs:
           test -f _site/sitemap.xml
           test -f _site/feed.xml
           grep -q 'googletagmanager.com/ns.html' _site/index.html
+          sha256sum --check --quiet .github/minified.sha256 || { echo "A style or script changed without its .min file"; exit 1; }
           echo "pages: $(find _site -name '*.html' | wc -l)"
           echo "files: $(find _site -type f | wc -l)"
           du -sh _site

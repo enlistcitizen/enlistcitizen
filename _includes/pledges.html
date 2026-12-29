@@ -1,7 +1,7 @@
 {%- assign enlist = include.enlist | default: "Enlist Today!" -%}
 {%- assign club = include.club | default: "Referral Club Org" -%}
 <section id="referralcode" class="band dark wide">
-  <div class="back low still">{% include picture.html name="aegis-avenger-in-flight" sizes="(max-width: 47.99rem) 92vh, max(100vw, 230vh)" %}</div>
+  <div class="back low still" aria-hidden="true">{% include picture.html name="aegis-avenger-in-flight" sizes="(max-width: 47.99rem) 92vh, max(100vw, 230vh)" %}</div>
   {% if include.edge %}
   <div class="edge top {{ include.edge }}"></div>
   {% endif %}

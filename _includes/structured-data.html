@@ -37,7 +37,7 @@
       "mainEntityOfPage": "{{ address }}",
       "author": { "@id": "{{ club }}" },
       "publisher": { "@id": "{{ club }}" },
-      "about": { "@type": "VideoGame", "name": "Star Citizen" }
+      "about": { "@type": "Thing", "name": "Star Citizen" }
     }
     {% elsif page.schema == "WebPage" %}
     ,{
@@ -54,7 +54,7 @@
       {% if page.url == "/" %}
       "isPartOf": { "@id": "{{ site.url }}/#website" },
       {% endif %}
-      "about": { "@type": "VideoGame", "name": "Star Citizen" }
+      "about": { "@type": "Thing", "name": "Star Citizen" }
     }
     {% elsif page.schema == "CollectionPage" %}
     ,{
