@@ -23,7 +23,7 @@
                 </div>
                 <blockquote>
                   <div class="text">
-                    <p>{% if include.first %}{{ include.first }}{% else %}DirectorGunner is a super friendly and very active member of the SC community. He’s a leader within the SC cosplay community and has helped so many of us interested in SC 3D printing and modeling. He’s answered my questions many times within our discord and is one of those awesome guys that helps because he can.{% endif %}</p>
+                    <p>{% if include.first_review %}{{ include.first_review }}{% else %}DirectorGunner is a super friendly and very active member of the SC community. He’s a leader within the SC cosplay community and has helped so many of us interested in SC 3D printing and modeling. He’s answered my questions many times within our discord and is one of those awesome guys that helps because he can.{% endif %}</p>
                   </div>
                 </blockquote>
                 <figcaption>{% include picture.html name="solarmute-citizencon-2949" sizes="68px" ratio="640/360" alt="Solarmute" %}<span><strong><a href="https://robertsspaceindustries.com/citizens/Solarmute" target="_blank" rel="nofollow noopener">Solarmute</a></strong><br><span class="role">{{ include.first_role | default: "Star Citizen Cosplayer" }}</span></span></figcaption>
@@ -40,7 +40,7 @@
                 </div>
                 <blockquote>
                   <div class="text">
-                    <p>{% if include.second %}{{ include.second }}{% else %}I’ve been watching Star Citizen for a while but was waiting to pull the trigger. Around 2017 I decided to give it a go. I knew DirectorGunner from another game I played and I knew he was big into Star Citizen so I used his referral code. He then took the time to show me the ropes and let me try out the ships I was eyeballing. I am really impressed with his fleet, I’ve never known anyone who has supported a video game so much and knows so much about it. If you are like I was, waiting, I highly recommend contacting him!{% endif %}</p>
+                    <p>{% if include.second_review %}{{ include.second_review }}{% else %}I’ve been watching Star Citizen for a while but was waiting to pull the trigger. Around 2017 I decided to give it a go. I knew DirectorGunner from another game I played and I knew he was big into Star Citizen so I used his referral code. He then took the time to show me the ropes and let me try out the ships I was eyeballing. I am really impressed with his fleet, I’ve never known anyone who has supported a video game so much and knows so much about it. If you are like I was, waiting, I highly recommend contacting him!{% endif %}</p>
                   </div>
                 </blockquote>
                 <figcaption>{% include picture.html name="enlist-citizen-icon" sizes="68px" ratio="512/360" alt="Admiral Robinson" %}<span><strong><a href="https://robertsspaceindustries.com/citizens/AdmiralRobinson" target="_blank" rel="nofollow noopener">Admiral Robinson</a></strong><br><span class="role">{{ include.second_role | default: "Referral Code Recruit" }}</span></span></figcaption>

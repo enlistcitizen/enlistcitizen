@@ -46,7 +46,7 @@ layout: page
 {% endcapture %}
 {% capture director %}{% include linked.html text=says.team.director %}{% endcapture %}
 {% include team.html heading=heading role=says.team.project_manager manager=says.team.manager assistant=says.team.assistant director=director sourpatch=says.team.sourpatch captain=says.team.captain %}
-{% include reviews.html heading=says.reviews.heading label=says.reviews.label stars=says.reviews.stars first=says.reviews.first first_role=says.reviews.first_role second=says.reviews.second second_role=says.reviews.second_role picture="rsi-polaris-2" sizes="max(100vw, 178vh)" edge="notch-left" %}
+{% include reviews.html heading=says.reviews.heading label=says.reviews.label stars=says.reviews.stars first_review=says.reviews.first first_role=says.reviews.first_role second_review=says.reviews.second second_role=says.reviews.second_role picture="rsi-polaris-2" sizes="max(100vw, 178vh)" edge="notch-left" %}
 {% include blog.html edges=true heading=says.posts %}
 {% include pledges.html edge="gable-left" lead=says.pledges.heading enlist=says.pledges.enlist club=says.pledges.club best=says.pledges.best words=says.pledges.test_squadron %}
 {% capture words %}{% include linked.html text=says.contact.text %}{% endcapture %}
