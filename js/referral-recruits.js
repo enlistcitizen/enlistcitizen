@@ -33,9 +33,10 @@ const search = (wanted) => {
     for (const part of list.parts) {
       part.found = wanted ? 0 : part.total;
       for (const player of part.players ?? []) {
-        const shown = player.name.includes(wanted);
-        if (shown && wanted) part.found += 1;
-        if (shown === player.shown || (wanted && list !== chosen)) continue;
+        const matches = player.name.includes(wanted);
+        if (matches && wanted) part.found += 1;
+        const shown = matches || list !== chosen;
+        if (shown === player.shown) continue;
         player.row.hidden = !shown;
         player.shown = shown;
       }
