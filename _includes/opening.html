@@ -1,0 +1,18 @@
+<section id="home" class="band dark wide">
+  {% include background-film.html sizes="max(100vw, 178vh)" %}
+  <div class="in">
+    <div class="row">
+      <div class="col c12 center">
+        <div class="gap small"></div>
+        {% include club-name.html headline=include.headline %}
+        <div class="call">
+          <p class="code"><a href="{{ site.enlist }}" target="_blank" rel="nofollow noopener">{{ site.code }}</a></p>
+          <div class="press"><a class="btn enlist" href="{{ site.enlist }}" target="_blank" rel="nofollow noopener">{{ include.enlist | default: "ENLIST TODAY!" }}</a></div>
+        </div>
+        <div class="gap small"></div>
+        <div class="press"><a href="#about" class="btn plain">{{ include.about | default: "About Us" }}</a></div>
+        <div class="gap small"></div>
+      </div>
+    </div>
+  </div>
+</section>

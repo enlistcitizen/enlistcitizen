@@ -18,7 +18,7 @@
 {%- if page.news_page and description == nil -%}{%- capture description -%}{% include news-names.html %}{%- endcapture -%}{%- assign description = description | strip -%}{%- endif -%}
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://connect.facebook.net https://apis.google.com https://www.youtube.com https://static.cloudflareinsights.com">
-<meta name="color-scheme" content="{% if page.lang == "de" %}light{% else %}light dark{% endif %}">
+<meta name="color-scheme" content="light dark">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page_title | escape }}</title>
 <meta name="description" content="{{ description | escape }}">
@@ -28,12 +28,17 @@
 <meta name="robots" content="max-image-preview:large">
 <link rel="canonical" href="{{ address }}">
 {% endif %}
-{% if page.url == "/" or page.lang == "de" %}
+{% if page.url == "/" or page.lang %}
+{% assign versions = site.pages | sort: "hreflang" %}
 <link rel="alternate" hreflang="en" href="{{ site.url }}/">
-<link rel="alternate" hreflang="de" href="{{ site.url }}/was-ist-star-citizen/">
+{% for version in versions %}
+{% if version.hreflang %}
+<link rel="alternate" hreflang="{{ version.hreflang }}" href="{{ site.url }}{{ version.url }}">
+{% endif %}
+{% endfor %}
 <link rel="alternate" hreflang="x-default" href="{{ site.url }}/">
 {% endif %}
-<link rel="stylesheet" href="/css/{{ page.style | default: "site.css" | replace: ".css", ".min.css" }}?v={{ build }}">
+<link rel="stylesheet" href="/css/site.min.css?v={{ build }}">
 <script src="/js/site.min.js?v={{ build }}" defer></script>
 {% if page.head %}
 {% include {{ page.head }} %}

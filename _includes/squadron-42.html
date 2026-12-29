@@ -1,9 +1,16 @@
 <div class="part turned squadron">
   <div class="text f11">
+    {% if include.opener %}
+    {{ include.opener }}
+    {% else %}
     <p class="opener">The singleplayer version called <strong>Squadron 42</strong> has Mark Hamill (<em>Luke Skywalker</em>) as your squadron leader.</p>
+    {% endif %}
   </div>
   {% include film.html id="i4rVtLAenmk" sizes="(max-width: 47.99rem) 100vw, 58vw" %}
   <div class="text f11">
+    {% if include.cast %}
+    {{ include.cast }}
+    {% else %}
     <p><a href="https://robertsspaceindustries.com/squadron42" target="_blank" rel="noopener">Squadron 42</a> has many many more science fiction fan-favorite <em>Academy Award</em> and <em>Emmy</em> and <em>Golden Globe</em> winning actors. Such as</p>
     <ul class="cast">
       <li><strong>Gary Oldman</strong> <em>from movie franchises like Harry Potter and Batman</em></li>
@@ -16,5 +23,6 @@
       <li><strong>Sophie Wu</strong> <em>Kick-ass</em></li>
     </ul>
     <p>and many more!</p>
+    {% endif %}
   </div>
 </div>

@@ -11,7 +11,7 @@ layout: null
 <language>en</language>
 <atom:link href="{{ site.url }}/feed.xml" rel="self" type="application/rss+xml"/>
 {% for entry in entries %}
-{% if entry.first_published and entry.lang != "de" %}
+{% if entry.first_published and entry.lang == nil %}
 <item>
 <title>{{ entry.title | xml_escape }}</title>
 <link>{{ site.url }}{{ entry.url }}</link>

@@ -1,0 +1,11 @@
+# The links inside the words of the translated pages: <a roberts> in the words of a page gets what stands here (_includes/linked.html)
+roberts: 'href="https://en.wikipedia.org/wiki/Chris_Roberts_(video_game_developer)" target="_blank" rel="noopener"'
+cig: 'href="https://cloudimperiumgames.com/" target="_blank" rel="noopener"'
+wing_commander: 'href="https://en.wikipedia.org/wiki/Wing_Commander_(franchise)" target="_blank" rel="noopener"'
+freelancer: 'href="https://en.wikipedia.org/wiki/Freelancer_(video_game)" target="_blank" rel="noopener"'
+star_citizen: 'href="https://robertsspaceindustries.com/star-citizen" target="_blank" rel="noopener"'
+funding: 'href="https://robertsspaceindustries.com/funding-goals" target="_blank" rel="noopener"'
+squadron_42: 'href="https://robertsspaceindustries.com/squadron42" target="_blank" rel="noopener"'
+red_bull: 'href="https://youtu.be/mhKrLCoUte0?t=599" target="_blank" rel="noopener" class="ink"'
+hub: 'href="https://robertsspaceindustries.com/playstarcitizen" target="_blank" rel="nofollow noopener"'
+guide: 'href="https://robertsspaceindustries.com/spectrum/guide" target="_blank" rel="nofollow noopener"'

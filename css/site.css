@@ -282,7 +282,7 @@ iframe.playing-now { height: auto; margin: 20px; aspect-ratio: 16 / 9; }
 .stars { display: flex; margin-bottom: 0.7rem; }
 .review blockquote { margin: 0 0 0.7rem; }
 .review figcaption { display: flex; align-items: center; margin-bottom: 1rem; }
-.review figcaption img { width: 4rem; object-fit: cover; margin-right: 1rem; border-radius: 50%; }
+.review figcaption img { width: 4rem; object-fit: cover; margin-inline-end: 1rem; border-radius: 50%; }
 .review figcaption span { line-height: 1.5; }
 .dark .review .role { opacity: 1; }
 @media not all and (min-width: 600px) {
@@ -473,12 +473,12 @@ main .film { inset: 0; }
 .banner picture { display: block; }
 .banner img { aspect-ratio: 16 / 9; object-fit: cover; }
 .banner-name, .banner-more, .banner-more a { background: var(--panel); }
-.banner-name { padding: 0.9em 1rem; font-size: 1rem; text-align: left; }
+.banner-name { padding: 0.9em 1rem; font-size: 1rem; text-align: start; }
 #advantages .row .row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3rem; }
 #advantages .c4 { width: auto; }
-.sign.left .sign-icon { display: flex; justify-content: center; width: 1.05em; height: auto; margin: 0.1em 0.9rem 0 0; box-shadow: none; color: var(--strong); font-size: 1.6rem; }
+.sign.left .sign-icon { display: flex; justify-content: center; width: 1.05em; height: auto; margin: 0.1em 0 0; margin-inline-end: 0.9rem; box-shadow: none; color: var(--strong); font-size: 1.6rem; }
 #advantages .sign .t3 { margin: 0 0 0.6rem; font-size: 1.5rem; line-height: 1.15; }
-.count { text-align: left; }
+.count { text-align: start; }
 .count .value, .count.on-light .value, .count.on-dark .value, .count.on-light .t6 { background: none; color: var(--strong); font-variant-numeric: tabular-nums; }
 .count .t6 { padding: 0; }
 .person { max-width: none; }
@@ -508,7 +508,7 @@ main .film { inset: 0; }
   .posts li:first-child span { font-size: clamp(1.35rem, 2vw, 1.9rem); }
 }
 .arrows { height: 110px; }
-.arrows span { top: -60px; left: 14px; width: 64px; height: 64px; margin-bottom: -26px; border-width: 0 4px 4px 0; border-color: #fff; }
+.arrows span { top: -60px; inset-inline-start: 14px; width: 64px; height: 64px; margin-bottom: -26px; border-width: 0 4px 4px 0; border-color: #fff; }
 #referralcode { padding: min(4rem, var(--space)) 0 31vw; background: linear-gradient(var(--ground), var(--panel)); }
 #referralcode .back img { position: absolute; inset: auto 0 0; width: 100%; height: auto; }
 #referralcode > .in > .row { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start; }
@@ -516,10 +516,10 @@ main .film { inset: 0; }
 #referralcode .boxes > .col { padding: 0; }
 #referralcode :is(.c6, .c12) { width: auto; }
 #referralcode .c6 + .c6 > .row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); }
-#referralcode .t3 { text-wrap: balance; max-width: 13em; margin: 0 0 0.5rem; font-size: 1.6rem; line-height: 1.2; text-align: left; }
+#referralcode .t3 { text-wrap: balance; max-width: 13em; margin: 0 0 0.5rem; font-size: 1.6rem; line-height: 1.2; text-align: start; }
 #referralcode .count .value { font-size: clamp(3.6rem, 8.2vw, 8.8rem); line-height: 1; white-space: nowrap; }
 #referralcode .pic img { margin: 0; border-radius: var(--round); }
-#referralcode .c6 .center { text-align: left; }
+#referralcode .c6 .center { text-align: start; }
 @media (min-width: 1025px) {
   #referralcode { padding-bottom: 0; }
   #referralcode > .in > .row > .col:first-child { padding-bottom: 32vw; }
@@ -539,7 +539,7 @@ main .film { inset: 0; }
   #referralcode .c6 .c6 > p { grid-area: 3 / 2 / span 3; align-self: center; margin: 1.5rem 0 0; }
 }
 #referralcode :is(.c6, p) { font-size: 1rem; line-height: 1.55; }
-.sign.top { max-width: none; margin: 0; text-align: left; }
+.sign.top { max-width: none; margin: 0; text-align: start; }
 .sign.top .sign-icon { display: none; }
 .rule { height: 2rem; color: transparent; }
 #contact { padding-block: 54vh calc(var(--space) / 2); --shade: linear-gradient(var(--ground), transparent 24%, transparent 62%, var(--ground)); }
@@ -551,7 +551,7 @@ main .film { inset: 0; }
 #contact .sign .t4 { margin: 0 0 0.75rem; padding: 0; }
 #contact .sign { margin-bottom: 1rem; }
 #contact .c4 > .rule { display: none; }
-#contact .c4 .center, #contact .c4 p { text-align: left; }
+#contact .c4 .center, #contact .c4 p { text-align: start; }
 #contact .c4 { font-size: 1rem; line-height: 1.55; }
 .discord-name { margin-bottom: 0.75rem; }
 .discord { border-radius: var(--round); }
@@ -604,14 +604,14 @@ main .film { inset: 0; }
   #referralcode .back img { width: 190vw; max-width: none; right: auto; }
   #referralcode .count .value { font-size: 19vw; }
   #whatisstarcitizen .banner-more { position: static; opacity: 1; transform: none; }
-  .banner-more p { padding: 0 1rem; text-align: left; }
+  .banner-more p { padding: 0 1rem; text-align: start; }
   .banner-more a { margin: 0.75rem 1rem 1.1rem; padding: 0; }
   .call { flex-wrap: wrap; }
 }
 @media (hover: none), (pointer: coarse) {
   .other { opacity: 1; }
   .banner-more { position: static; opacity: 1; transform: none; }
-  .banner-more p { padding: 0 1rem; text-align: left; }
+  .banner-more p { padding: 0 1rem; text-align: start; }
   .banner-more a { margin: 0.75rem 1rem 1.1rem; padding: 0; }
 }
 @media (hover: none) and (min-width: 800px), (pointer: coarse) and (min-width: 800px) {
@@ -691,11 +691,11 @@ main .film { inset: 0; }
   :where(.world) .review { padding: 0; }
 }
 .part { --gap: 1.5rem; grid-column: 1 / -1; display: grid; grid-template: auto 1fr / repeat(12, minmax(0, 1fr)); column-gap: var(--gap); }
-:is(#whatisstarcitizen, .post) .part > :is(.play, .playing-now, .credited) { position: sticky; top: max(min(5rem, 100 * var(--svh) - 33vw), (100 * var(--svh) + var(--bar) - 33vw) / 2); align-self: start; grid-area: 1 / 1 / span 2 / span 7; width: calc(100% + var(--gut)); max-width: none; margin: 0 0 0 calc(-1 * var(--gut)); }
-.part > :is(.text, .f14) { grid-column: 8 / -1; padding-left: 1.5rem; }
+:is(#whatisstarcitizen, .post) .part > :is(.play, .playing-now, .credited) { position: sticky; top: max(min(5rem, 100 * var(--svh) - 33vw), (100 * var(--svh) + var(--bar) - 33vw) / 2); align-self: start; grid-area: 1 / 1 / span 2 / span 7; width: calc(100% + var(--gut)); max-width: none; margin: 0; margin-inline-start: calc(-1 * var(--gut)); }
+.part > :is(.text, .f14) { grid-column: 8 / -1; padding-inline-start: 1.5rem; }
 :is(#whatisstarcitizen, .post) .part .f14 { align-self: start; margin-top: 1.75rem; }
-:is(#whatisstarcitizen, .post) .turned > :is(.play, .playing-now, .credited) { grid-column: 6 / -1; margin: 0 calc(-1 * var(--gut)) 0 0; }
-.turned > .text { grid-column: 1 / span 5; padding: 0 1.5rem 0 0; }
+:is(#whatisstarcitizen, .post) .turned > :is(.play, .playing-now, .credited) { grid-column: 6 / -1; margin: 0; margin-inline-end: calc(-1 * var(--gut)); }
+.turned > .text { grid-column: 1 / span 5; padding: 0; padding-inline-end: 1.5rem; }
 .squadron { margin-block: 6.5rem 2rem; }
 #whatisstarcitizen .squadron p { margin: 0; }
 :is(#whatisstarcitizen, .post) .opener { font: 700 clamp(1.6rem, 1.1rem + 1.5vw, 2.5rem)/1.15 var(--face); font-stretch: 80%; text-wrap: balance; }
@@ -720,13 +720,13 @@ main .film { inset: 0; }
 :where(.fleet) body { font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; }
 :where(.fleet) :is(.t1, .t2, .t3, .t4, .t6, .name, .code, .btn, .value, #menu a, .banner-name) { font-family: var(--face); font-stretch: 80%; }
 :where(.fleet) :is(.t1, .t2, .value) { font-weight: 700; letter-spacing: -0.01em; }
-:where(.fleet) main .center { text-align: left; }
+:where(.fleet) main .center { text-align: start; }
 :where(.fleet) #home { justify-content: flex-end; --shade: linear-gradient(transparent 45%, rgb(9 11 14 / 0.72) 72%, var(--ground)); }
 :where(.fleet) #home .in { padding: 0 var(--gut) 2.75rem; }
 :where(.fleet) #home .col { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 1.1rem 2rem; }
 :where(.fleet) #home .col > :is(.big, h1) { grid-column: 1 / -1; }
 #home .big { font-size: 1.5rem; letter-spacing: 0.14em; }
-:where(.fleet) #home h1 { margin-top: -0.6rem; font-size: calc((100vw - 2 * var(--gut)) / 11.6); line-height: 0.95; }
+:where(.fleet) #home h1 { margin-top: -0.6rem; font-size: calc((100vw - 2 * var(--gut)) / 11.8); line-height: 0.95; }
 :where(.fleet) #home h1 strong { font-weight: inherit; }
 :where(.fleet) .call { gap: 1.75rem; }
 :where(.fleet) .code { font-size: clamp(1.7rem, 2.7vw, 2.9rem); }
@@ -781,7 +781,7 @@ main .film { inset: 0; }
 :where(.fleet) #team .row .row { display: grid; grid-template-columns: 6fr 6fr; gap: 3rem 5rem; align-items: center; margin-top: 3rem; }
 :where(.fleet) #team .c4 { width: auto; }
 :where(.fleet) #team .c4:first-child { grid-row: span 2; }
-:where(.fleet) #team .person { text-align: left; }
+:where(.fleet) #team .person { text-align: start; }
 :where(.fleet) #team .c4:not(:first-child) .person { display: grid; grid-template-columns: 200px 1fr; gap: 1.75rem; align-items: center; }
 :where(.fleet) #team .c4:first-child .face { max-width: 460px; }
 :where(.fleet) #team .c4:first-child .t4 { font-size: 2.4rem; line-height: 1.1; }
@@ -798,7 +798,7 @@ main .film { inset: 0; }
 :where(.fleet) #reviews { --shade: linear-gradient(var(--ground), rgb(9 11 14 / 0.7) 30%, rgb(9 11 14 / 0.7) 70%, var(--ground)); }
 :where(.fleet) .reviews { margin: 2rem 0 0; }
 :where(.fleet) .review { padding: 0; }
-:where(.fleet) .review + .review { padding-left: 4rem; }
+:where(.fleet) .review + .review { padding-inline-start: 4rem; }
 :where(.fleet) .review-card { display: flex; flex-direction: column; height: 100%; padding: 0; }
 :where(.fleet) .review-card blockquote { margin-bottom: auto; padding-bottom: 1.5rem; font-size: 1.15rem; line-height: 1.6; }
 @media not all and (max-height: 450px) {
@@ -819,6 +819,8 @@ main .film { inset: 0; }
   :where(.fleet) #advantages .c12 > .row { position: static; margin-top: calc(72vh - 6rem); }
   :where(.fleet) #advantages .back { --words: 66vh; }
   :where(.fleet) #home h1 { font-size: calc((100vw - 2 * var(--gut)) / 5.6); }
+  :where(.fleet) #home h1:is(:lang(de), :lang(da)) { font-size: calc((100vw - 2 * var(--gut)) / 10.6); }
+  :where(.fleet) #home h1:lang(ru) { font-size: calc((100vw - 2 * var(--gut)) / 6.8); }
 }
 @media not all and (min-width: 960px) {
   :where(.fleet) #whatisstarcitizen { padding-top: 3.5rem; }
@@ -835,6 +837,8 @@ main .film { inset: 0; }
   :where(.fleet) #home .in { padding-bottom: 2rem; }
   :where(.fleet) #home .col { grid-template-columns: 1fr; }
   #home .big { font-size: 1.15rem; }
+  :where(.fleet) #home h1:is(:lang(de), :lang(da)) { font-size: calc((100vw - 2 * var(--gut)) / 8.2); }
+  #home .cut::after { content: "-\A"; content: "-\A" / ""; white-space: pre; }
   :where(.fleet) .call { gap: 1rem; }
   :where(.fleet) .call .press, :where(.fleet) .call .enlist { width: 100%; }
   :where(.fleet) .code { font-size: 10.4vw; }
@@ -852,8 +856,23 @@ main .film { inset: 0; }
   .bay:nth-child(6) { grid-column: 12 / -1; height: 44vw; }
   .bay .count { padding: 1rem; }
   :where(.fleet) #team .row .row { grid-template-columns: 1fr; }
-  :where(.fleet) .review + .review { padding-left: 0; }
+  :where(.fleet) .review + .review { padding-inline-start: 0; }
 }
+.whole, .hi:lang(zh), .opener :is(strong, em):lang(zh) { white-space: nowrap; }
+h1:lang(zh) { word-break: keep-all; }
+em:is(:lang(ar), :lang(hi), :lang(ja), :lang(ko), :lang(zh)) { font-style: normal; }
+main:lang(ja) { word-break: auto-phrase; overflow-wrap: anywhere; }
+main:lang(ko) { word-break: keep-all; overflow-wrap: anywhere; }
+.news h2:is(:lang(ja), :lang(ko)) { word-break: keep-all; }
+#content :is(.t1, .t2, .t3, .t4, .t6, .btn, .banner-name):not(.big):is(:lang(ar), :lang(hi)) { letter-spacing: 0; }
+#content :is(.t2, .t3, .t4, .opener):is(:lang(ar), :lang(hi)), #advantages .c12 > .text .t3:is(:lang(ar), :lang(hi)) { line-height: 1.35; }
+#content h1:is(:lang(ar), :lang(hi)) { line-height: 1.2; }
+#content h1:is(:lang(es), :lang(ko), :lang(pt)) { margin-top: 0.12em; }
+#content h1:is(:lang(ko), :lang(pl), :lang(pt)) { line-height: 1.1; }
+@media screen { html:not([lang="en"]) :is(#home .big, #fleet h2, #fleet .n) { text-shadow: 0 0 0.35em rgb(9 11 14 / 0.75), 0 0 0.1em rgb(9 11 14 / 0.5); } }
+@media screen { html:is([lang="pt-BR"], [lang="pl"]) #home h1 { text-shadow: 0 0 0.35em rgb(9 11 14 / 0.9), 0 0 0.12em rgb(9 11 14 / 0.9), 0 0 0.05em rgb(9 11 14 / 0.8); } }
+[dir="rtl"] #referralcode .back img { left: auto; right: 0; transform: scaleX(-1); }
+[dir="rtl"] .up { left: 0; right: auto; }
 :root:where(.world) { --space: clamp(3.5rem, 12 * var(--svh), 5.5rem); }
 :where(.world) #home h1 { max-width: none; margin-top: 0; font-size: clamp(2.2rem, 5.4vw, 6.6rem); }
 #home h1 .code { display: block; margin-top: 0.75em; font-size: 0.5em; font-weight: 400; letter-spacing: 0.1em; }

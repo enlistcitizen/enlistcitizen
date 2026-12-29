@@ -1,0 +1,8 @@
+{%- assign text = include.text -%}
+{%- for link in site.data.links -%}
+{%- assign name = link[0] | prepend: "<a " | append: ">" -%}
+{%- assign whole = link[1] | prepend: "<a " | append: ">" -%}
+{%- assign text = text | replace: name, whole -%}
+{%- endfor -%}
+{%- capture code -%}<a href="{{ site.enlist }}">{{ site.code }}</a>{%- endcapture -%}
+{{- text | replace: "<a code>", code -}}
