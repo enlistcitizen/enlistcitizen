@@ -1,4 +1,4 @@
-# The numbers of the fleet and of the pledges on the home page and the referral code page
+# The numbers of the fleet and of the pledges on the home page, the referral code page and the translated pages; their names in other languages stand in those pages
 pledges: "255,302"
 counts:
   - { label: Capital Ships, number: 33, picture: aegis-idris, sizes: "(max-width: 47.99rem) 100vw, 100vw" }
@@ -7,12 +7,3 @@ counts:
   - { label: Fighter Ships, number: 49, picture: aegis-sabre, sizes: "(max-width: 47.99rem) 100vw, 42vw" }
   - { label: Ground Vehicles, number: 37, picture: ursa-rover-fortuna, sizes: "(max-width: 47.99rem) 100vw, 25vw" }
   - { label: Estate Claims, number: 5, picture: cnou-pioneer, sizes: "(max-width: 47.99rem) 100vw, 33vw", time: 2000 }
-
-# The German page still has its first numbers
-german:
-  - { label: Hauptschiffe, number: 16 }
-  - { label: Nutzschiffe, number: 78 }
-  - { label: Exotische Schiffe, number: 28 }
-  - { label: Großkampfschiffe, number: 43 }
-  - { label: Bodenfahrzeuge, number: 37 }
-  - { label: Estate Claims, number: 3, time: 2000 }

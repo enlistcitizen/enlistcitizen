@@ -7,6 +7,5 @@ reviews:
     - "!fonts/**"
     - "!**/*.avif"
     - "!_data/referrals.yml"
-    - "!css/german.css"
     - "!**/*.min.css"
     - "!**/*.min.js"

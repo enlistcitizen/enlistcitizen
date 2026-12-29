@@ -1,0 +1,17 @@
+<section id="fleet" class="band soft wide">
+  <div class="in">
+    <div class="row">
+      <div class="col c12">
+        <div class="gap small"></div>
+        <div class="text">
+          <h2 class="t2 center"><strong>{% if include.heading %}{{ include.heading }}{% else %}<span class="hi">OUR</span> FLEET{% endif %}</strong></h2>
+        </div>
+        <div class="gap small"></div>
+        <div class="row">
+          {% include fleet.html pictures=true %}
+        </div>
+        <div class="gap small"></div>
+      </div>
+    </div>
+  </div>
+</section>

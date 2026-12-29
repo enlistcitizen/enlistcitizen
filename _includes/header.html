@@ -1,4 +1,4 @@
-{%- if page.lang == "de" %}{% assign english = ' lang="en"' %}{% else %}{% assign english = "" %}{% endif -%}
+{%- capture english %}{% include english.html %}{% endcapture -%}
 {%- if page.url == "/" %}{% assign top = "#home" %}{% else %}{% assign top = "/" %}{% endif -%}
 <a class="skip" href="#content"{{ english }}>Skip to content</a>
 <header class="head{% if page.layout == "news" %} plain{% endif %}"{{ english }}>
@@ -19,9 +19,7 @@
         </ul>
       </li>
       <li><a href="/#contact">CONTACT</a></li>
-      {% unless page.lang == "de" %}
       <li><a class="btn enlist" href="{{ site.enlist }}" target="_blank" rel="nofollow noopener">ENLIST TODAY!</a></li>
-      {% endunless %}
     </ul>
   </nav>
 </header>

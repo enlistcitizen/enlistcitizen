@@ -1,7 +1,9 @@
+{%- assign club = include.club | default: "REFERRAL CODE CLUB" -%}
+{%- assign write = include.write | default: "Message DirectorGunner on RSI Spectrum" -%}
 <div class="row">
   <div class="col c4">
     <hr class="rule small">
-    {% include discord.html level=3 id="discord" name="REFERRAL CODE CLUB" server="672251451342585889" %}
+    {% include discord.html level=3 id="discord" name=club server="672251451342585889" %}
     <p class="center">{{ include.verified }}</p>
   </div>
   <div class="col c4">
@@ -9,11 +11,15 @@
     <div class="sign top">
       <span class="sign-icon small">{% include icon.html name="comments" %}</span>
       <div>
+        {% if include.direct %}
+        {{ include.direct }}
+        {% else %}
         <h3 class="t4">Direct Contact</h3>
         <div class="text"><p><a href="{{ site.enlist }}" target="_blank" rel="noopener">Register with this link first for direct contact.</a><br>then come back here, once logged in,<br>and click this image below for direct contact<br>through RSI spectrum</p></div>
+        {% endif %}
       </div>
     </div>
-    <a href="{{ site.contact }}" target="_blank" rel="nofollow noopener" class="pic">{% include picture.html name="rsi-spectrum" sizes="(max-width: 47.99rem) 100vw, 33vw" alt="Message DirectorGunner on RSI Spectrum" %}</a>
+    <a href="{{ site.contact }}" target="_blank" rel="nofollow noopener" class="pic">{% include picture.html name="rsi-spectrum" sizes="(max-width: 47.99rem) 100vw, 33vw" alt=write %}</a>
   </div>
   <div class="col c4">
     <hr class="rule small">

@@ -1,4 +1,4 @@
-{%- if page.lang == "de" %}{% assign english = ' lang="en"' %}{% else %}{% assign english = "" %}{% endif -%}
+{%- capture english %}{% include english.html %}{% endcapture -%}
 <footer class="foot"{{ english }}>
   <p><a href="/terms-of-service/" target="_blank">Terms of Service</a></p>
   <div>

@@ -1,6 +1,8 @@
 {%- capture director -%}DirectorGunner is an enthusiastic backer of Star Citizen and Star Citizen cosplayer as seen on CIG videos and <a href="https://youtu.be/mhKrLCoUte0?t=599" target="_blank" rel="noopener" class="ink">other Star Citizen promo content like Red Bull’s mini documentary</a>.{%- endcapture -%}
 {%- assign director = include.director | default: director -%}
 {%- assign role = include.role | default: "Project Manager" -%}
+{%- assign manager = include.manager | default: "Manager" -%}
+{%- assign assistant = include.assistant | default: "Assistant Manager" -%}
 {%- assign sourpatch = include.sourpatch -%}
 {%- assign captain = include.captain -%}
 <section id="team" class="band soft">
@@ -19,8 +21,8 @@
         <div class="gap small"></div>
         <div class="row">
           {% include person.html name="DirectorGunner" role=role profile=site.contact picture="directorgunner-cosplay" other="directorgunner-greeting" level=3 words=director %}
-          {% include person.html name="SourPatch" role="Manager" profile="https://robertsspaceindustries.com/en/citizens/SourPatch76" picture="sourpatch-blurred" other="sourpatch" level=3 words=sourpatch %}
-          {% include person.html name="Captain Big Guns" role="Assistant Manager" profile="https://robertsspaceindustries.com/en/citizens/CaptainBigGuns" picture="captain-big-guns-shadow" other="captain-big-guns" level=3 words=captain %}
+          {% include person.html name="SourPatch" role=manager profile="https://robertsspaceindustries.com/en/citizens/SourPatch76" picture="sourpatch-blurred" other="sourpatch" level=3 words=sourpatch %}
+          {% include person.html name="Captain Big Guns" role=assistant profile="https://robertsspaceindustries.com/en/citizens/CaptainBigGuns" picture="captain-big-guns-shadow" other="captain-big-guns" level=3 words=captain %}
         </div>
         <div class="gap small"></div>
       </div>

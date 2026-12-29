@@ -237,6 +237,7 @@ const setUpReviews = (box) => {
   if (calm) return;
   const track = box.firstElementChild;
   const narrow = matchMedia("not all and (min-width: 600px)");
+  const toward = getComputedStyle(box).direction === "rtl" ? 1 : -1;
   const total = track.children.length;
   const copy = track.firstElementChild.cloneNode(true);
   Object.assign(copy, { inert: true, ariaHidden: "true", hidden: true });
@@ -252,7 +253,7 @@ const setUpReviews = (box) => {
     at = index;
     copy.hidden = !narrow.matches;
     track.style.transition = slide ? "transform 0.4s" : "none";
-    track.style.transform = narrow.matches ? `translateX(${-100 * at}%)` : "";
+    track.style.transform = narrow.matches ? `translateX(${toward * 100 * at}%)` : "";
   };
   const jump = (index) => {
     show(index, false);
@@ -291,7 +292,7 @@ const setUpReviews = (box) => {
     pointed = false;
     if (!narrow.matches || Math.abs(way) <= 40) return;
     paused = true;
-    (way < 0 ? forward : back)();
+    (way * toward > 0 ? forward : back)();
   });
   narrow.addEventListener("change", () => show(0, false));
   show(0, false);

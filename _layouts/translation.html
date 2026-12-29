@@ -1,0 +1,57 @@
+---
+layout: page
+---
+{%- assign says = page.words -%}
+{% include opening.html headline=says.headline enlist=says.enlist about=says.about %}
+{% capture words %}
+<h2 class="t2 center"><strong>{{ says.game.heading }}</strong></h2>
+<p class="center">{% include linked.html text=says.game.text %}</p>
+{% endcapture %}
+{% capture opener %}
+<p class="opener">{{ says.game.leader }}</p>
+{% endcapture %}
+{% capture cast %}
+<p>{% include linked.html text=says.game.actors %}</p>
+<ul class="cast">
+  {% for actor in says.game.cast %}
+  <li><strong>{{ actor.name }}</strong> <em>{{ actor.known }}</em></li>
+  {% endfor %}
+</ul>
+<p>{{ says.game.more }}</p>
+{% endcapture %}
+{% capture hub %}
+<h3 class="banner-name">{{ says.game.hub.name }}</h3>
+<div class="banner-more"><p>{{ says.game.hub.text }}</p><a {{ site.data.links.hub }}>{{ says.game.hub.link }}</a></div>
+{% endcapture %}
+{% capture guide %}
+<h3 class="banner-name">{{ says.game.guide.name }}</h3>
+<div class="banner-more"><p>{{ says.game.guide.text }}</p><a {{ site.data.links.guide }}>{{ says.game.guide.link }}</a></div>
+{% endcapture %}
+{% include star-citizen.html words=words opener=opener cast=cast hub=hub guide=guide note=says.game.note sign_up=says.game.sign_up %}
+{% capture words %}
+<h2 class="t2 center"><strong>{{ says.club.heading }}</strong></h2>
+<h3 class="t3 center"><strong>{{ says.club.text }}</strong></h3>
+{% endcapture %}
+{% include enlist-citizen.html picture="aegis-vanguard" sizes="max(100vw, 178vh)" words=words %}
+{% capture three %}
+{% include advantage.html icon="rocket" title=says.advantages.test.name words=says.advantages.test.text %}
+{% include advantage.html icon="bolt" title=says.advantages.earn.name words=says.advantages.earn.text %}
+{% include advantage.html icon="heart" title=says.advantages.support.name words=says.advantages.support.text %}
+{% endcapture %}
+{% include advantages.html picture="aegis-vanguard-variants" heading=says.advantages.heading three=three %}
+{% include our-fleet.html heading=says.fleet.heading %}
+{% capture heading %}
+<h2 class="t2 center"><strong>{{ says.team.heading }}</strong></h2>
+<p class="center">{{ says.team.text }}</p>
+{% endcapture %}
+{% capture director %}{% include linked.html text=says.team.director %}{% endcapture %}
+{% include team.html heading=heading role=says.team.project_manager manager=says.team.manager assistant=says.team.assistant director=director sourpatch=says.team.sourpatch captain=says.team.captain %}
+{% include reviews.html heading=says.reviews.heading label=says.reviews.label stars=says.reviews.stars first=says.reviews.first first_role=says.reviews.first_role second=says.reviews.second second_role=says.reviews.second_role picture="rsi-polaris-2" sizes="max(100vw, 178vh)" edge="notch-left" %}
+{% include blog.html edges=true heading=says.posts %}
+{% include pledges.html edge="gable-left" lead=says.pledges.heading enlist=says.pledges.enlist club=says.pledges.club best=says.pledges.best words=says.pledges.test_squadron %}
+{% capture words %}{% include linked.html text=says.contact.text %}{% endcapture %}
+{% capture direct %}
+<h3 class="t4">{{ says.contact.direct }}</h3>
+<div class="text"><p><a href="{{ site.enlist }}" target="_blank" rel="noopener">{{ says.contact.first }}</a><br>{{ says.contact.then }}</p></div>
+{% endcapture %}
+{% include contact.html narrow=true column="c6" heading=says.contact.heading words=words club=says.contact.club direct=direct write=says.contact.write verified=says.contact.verified %}

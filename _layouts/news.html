@@ -54,7 +54,7 @@ layout: page
       <li{% if entry.news_size %} class="{{ entry.news_size }}"{% endif %} data-published="{{ entry.first_published }}" data-keywords="{{ entry.keywords | join: "|" }}" data-about="{{ entry.description | escape }}">
         <a href="{{ entry.url }}" tabindex="-1" aria-hidden="true">{% include picture.html name=picture sizes=sizes load=load %}</a>
         <div class="named">
-          <h2 class="t2"><a href="{{ entry.url }}">{{ entry.short_title | default: entry.title }}</a></h2>
+          <h2 class="t2"{% if entry.lang %} lang="{{ entry.lang }}"{% endif %}{% if entry.direction %} dir="{{ entry.direction }}"{% endif %}><a href="{{ entry.url }}">{{ entry.short_title | default: entry.title }}</a></h2>
           <time datetime="{{ entry.first_published | date: "%Y-%m-%d" }}">{% include day.html of=entry.first_published short=true %}</time>
         </div>
       </li>

@@ -25,6 +25,7 @@ aopoa-khartu-al: { widths: [480, 960, 1440, 1920], webp: 960, width: 3655, heigh
 aopoa-nox: { widths: [480, 960, 1440, 1920], webp: 960, width: 2560, height: 1440, alt: "Aopoa Nox" }
 aopoa-nox-2: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 2160, alt: "Aopoa Nox" }
 argo-mpuv: { widths: [480, 960, 1440, 1920], webp: 960, width: 3300, height: 1856, alt: "Argo MPUV" }
+argo-srv: { widths: [480, 960, 1440, 1920], webp: 960, width: 4000, height: 2250, alt: "Argo SRV" }
 banu-defender: { widths: [480, 960, 1440, 1920], webp: 960, width: 2560, height: 1438, alt: "Banu Defender" }
 banu-defender-2: { widths: [480, 960, 1440, 1920], webp: 960, width: 3189, height: 1794, alt: "Banu Defender" }
 banu-merchantman: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 1936, alt: "Banu Merchantman" }
@@ -38,16 +39,17 @@ directorgunner-greeting: { widths: [480, 734], webp: 734, width: 734, height: 73
 drake-buccaneer: { widths: [480, 960, 1440, 1920], webp: 960, width: 2560, height: 1440, alt: "Drake Buccaneer" }
 drake-buccaneer-2: { widths: [480, 960, 1440, 1920], webp: 960, width: 2183, height: 1228, alt: "Drake Buccaneer" }
 drake-caterpillar: { widths: [480, 960, 1440, 1920], webp: 960, width: 4096, height: 1896, alt: "Drake Caterpillar" }
+drake-corsair: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 2160, alt: "Drake Corsair" }
 drake-cutlass: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 2160, alt: "Drake Cutlass" }
 drake-dragonfly: { widths: [480, 960, 1440, 1920], webp: 960, width: 2036, height: 1145, alt: "Drake Dragonfly" }
 drake-herald: { widths: [480, 960, 1486], webp: 960, width: 1486, height: 836, alt: "Drake Herald" }
+drake-vulture: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 2022, alt: "Drake Vulture" }
 enlist-citizen-icon: { widths: [480, 512], webp: 512, width: 512, height: 512, alt: "Enlist Citizen" }
 enlist-citizens-celebrate: { widths: [480, 960, 1440, 1920], webp: 960, width: 3838, height: 1208, alt: "Star Citizens getting together at Port Olisar" }
 esperia-blade: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 2160, alt: "Esperia Blade" }
 esperia-glaive: { widths: [480, 960, 1440, 1920], webp: 960, width: 3186, height: 1792, alt: "Esperia Glaive" }
 esperia-prowler: { widths: [480, 960, 1440, 1920], webp: 960, width: 2560, height: 1440, alt: "Esperia Prowler" }
 esperia-prowler-2: { widths: [480, 960, 1440, 1920], webp: 960, width: 3093, height: 1740, alt: "Esperia Prowler" }
-join-star-citizen: { widths: [480, 648], webp: 648, width: 648, height: 372, alt: "Star Citizen Terrapin" }
 khartu-al: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 1973, alt: "Aopoa Khartu-Al" }
 kraken-shipyard: { widths: [480, 960, 1440, 1920], webp: 960, width: 1920, height: 1007, alt: "KRAKEN Star Citizen Referral Code STAR-GN2F-6JLW" }
 kruger-merlin: { widths: [480, 960, 1354], webp: 960, width: 1354, height: 762, alt: "Kruger Merlin" }
@@ -57,6 +59,7 @@ misc-freelancer: { widths: [480, 960, 1440, 1920], webp: 960, width: 2315, heigh
 misc-hull-series: { widths: [480, 960, 1440, 1707], webp: 960, width: 1707, height: 960, alt: "MISC Hull series" }
 misc-prospector: { widths: [480, 960, 1440, 1920], webp: 960, width: 3295, height: 1853, alt: "MISC Prospector" }
 misc-razor: { widths: [480, 960, 1440, 1920], webp: 960, width: 3285, height: 1848, alt: "MISC Razor" }
+misc-razor-lx: { widths: [480, 960, 1440, 1920], webp: 960, width: 3840, height: 2160, alt: "MISC Razor LX" }
 misc-reliant-kore: { widths: [480, 960, 1440, 1920], webp: 960, width: 2300, height: 1294, alt: "MISC Reliant Kore" }
 misc-starfarer: { widths: [480, 960, 1440, 1854], webp: 960, width: 1854, height: 1043, alt: "MISC Starfarer" }
 mole-crew: { widths: [480, 960, 1440, 1920], webp: 960, width: 1920, height: 823, alt: "Star Citizen Industry is best with friends" }
