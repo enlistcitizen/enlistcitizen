@@ -4,13 +4,23 @@
 {%- if page.layout == "ship" -%}
   {%- if page.keywords contains "Ground Vehicles" -%}{%- assign full_title = full_title | append: " - Star Citizen Vehicle" -%}{%- else -%}{%- assign full_title = full_title | append: " - Star Citizen Ship" -%}{%- endif -%}
 {%- endif -%}
+{%- assign page_title = full_title -%}
+{%- unless page.whole_title -%}
+  {%- assign page_title = full_title | append: " - " | append: site.title -%}
+  {%- assign length = page_title | size -%}
+  {%- if length > 75 -%}
+    {%- assign page_title = full_title -%}
+    {%- assign length = page_title | size -%}
+    {%- if length > 75 -%}{%- assign page_title = page.title | append: " - Star Citizen" -%}{%- endif -%}
+  {%- endif -%}
+{%- endunless -%}
 {%- assign description = page.description -%}
 {%- if page.news_page and description == nil -%}{%- capture description -%}{% include news-names.html %}{%- endcapture -%}{%- assign description = description | strip -%}{%- endif -%}
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://connect.facebook.net https://apis.google.com https://www.youtube.com https://static.cloudflareinsights.com">
 <meta name="color-scheme" content="{% if page.lang == "de" %}light{% else %}light dark{% endif %}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ full_title | escape }}{% unless page.whole_title %} - {{ site.title | escape }}{% endunless %}</title>
+<title>{{ page_title | escape }}</title>
 <meta name="description" content="{{ description | escape }}">
 {% if page.url == "/404.html" %}
 <meta name="robots" content="noindex">
@@ -23,8 +33,8 @@
 <link rel="alternate" hreflang="de" href="{{ site.url }}/was-ist-star-citizen/">
 <link rel="alternate" hreflang="x-default" href="{{ site.url }}/">
 {% endif %}
-<link rel="stylesheet" href="/css/{{ page.style | default: "site.css" }}?v={{ build }}">
-<script src="/js/site.js?v={{ build }}" defer></script>
+<link rel="stylesheet" href="/css/{{ page.style | default: "site.css" | replace: ".css", ".min.css" }}?v={{ build }}">
+<script src="/js/site.min.js?v={{ build }}" defer></script>
 {% if page.head %}
 {% include {{ page.head }} %}
 {% endif %}

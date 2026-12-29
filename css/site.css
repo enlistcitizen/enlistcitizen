@@ -296,7 +296,7 @@ iframe.playing-now { height: auto; margin: 20px; aspect-ratio: 16 / 9; }
 .discord { width: 100%; height: 300px; margin-bottom: 9px; }
 .discord-name { margin: 0; padding: 0; }
 .subscribe { margin: 0; }
-.subscribe > span { display: inline-block; min-height: 24px; }
+.subscribe > :is(span, div) { display: inline-block; min-width: 85px; height: 24px; vertical-align: middle !important; }
 .news { margin: 0; list-style: none; }
 .news li { transition: box-shadow 0.3s; }
 .news li:last-child { margin-bottom: 0; }
@@ -973,7 +973,7 @@ main .post .center { text-align: left; }
 .reel .film-name { background: linear-gradient(rgb(0 0 0 / 0.9), rgb(0 0 0 / 0.78) 55%, transparent); }
 .last { margin-block: 4rem; padding-block: 1.5rem; border-block: 1px solid var(--rule); }
 .last :is(.subscribe, .t6) { max-width: none; margin: 0; font: 700 clamp(1.25rem, 1rem + 0.7vw, 1.7rem)/1.3 var(--face); font-stretch: 80%; }
-.post .subscribe > span { margin-left: 0.4rem; vertical-align: middle; }
+.post .subscribe > :is(span, div) { margin-left: 0.4rem !important; }
 .post .say ~ .text .subscribe { margin-top: 0.4rem; padding-top: 1.1rem; border-top: 1px solid var(--rule); font: inherit; }
 .post .part > :first-child:not(.text) ~ .text:last-child .subscribe { margin: 0; font: 700 clamp(1.45rem, 1rem + 1.25vw, 2.2rem)/1.25 var(--face); font-stretch: 80%; }
 .land { position: relative; display: grid; align-items: end; min-height: calc(62 * var(--svh)); --shade: linear-gradient(var(--ground), rgb(9 11 14 / 0.3) 14%, rgb(9 11 14 / 0.6) 62%, var(--ground)); }

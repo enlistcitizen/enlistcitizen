@@ -33,7 +33,7 @@ main .lists .sides .t2 { margin: 0; font-size: clamp(1.3rem, 2.4vw, 2.4rem); lin
 .letters button[aria-pressed="true"] { background: var(--accent); color: var(--ink); }
 main .lists h3 { margin: 0; padding: 1.6rem 0 0.8rem; color: var(--accent); font: 700 3rem/1 var(--face); }
 .ready .whose { display: none; }
-.lists:not(.ready) .letter { content-visibility: auto; contain-intrinsic-height: auto 40rem; }
+.lists:not(.finding) .letter:not([hidden]) { content-visibility: auto; contain-intrinsic-height: auto 40rem; }
 .names { display: grid; grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr)); gap: 0 1.2rem; margin: 0; padding: 0; list-style: none; }
 .names li { position: relative; margin: 0; padding: 0.42rem 0 0.42rem 2rem; border-top: 1px solid var(--rule); line-height: 1.3; overflow-wrap: anywhere; }
 main .names a { display: block; margin: -0.42rem 0; padding: 0.42rem 0; text-decoration: none; }

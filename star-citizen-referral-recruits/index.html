@@ -4,13 +4,13 @@ title: "Star Citizen Referral Recruits"
 description: "Forgot which Star Citizen referral code you used? Find your RSI dossier name among the prospects and recruits of Enlist Citizen."
 code_in_preview: true
 share_card: star-citizen-referral-recruits
-last_changed: "2026-12-27"
+last_changed: "2026-12-28"
 schema: WebPage
 head: referral-recruits-head.html
 ---
 <section id="referral-recruits" class="roll band dark wide">
   <div class="land story">
-    <div class="back">{% include picture.html name="mole-crew" sizes="max(100vw, 234vh)" load="first" %}</div>
+    <div class="back" aria-hidden="true">{% include picture.html name="mole-crew" sizes="max(100vw, 234vh)" load="first" %}</div>
     <div class="chapter">
       <h1 class="t1"><strong>Star Citizen <span class="hi">Referral Recruits</span></strong></h1>
       <div class="text">
@@ -25,7 +25,7 @@ head: referral-recruits-head.html
     </div>
   </div>
   <div class="land story">
-    <div class="back">{% include picture.html name="star-citizen-guides" sizes="max(100vw, 186vh)" %}</div>
+    <div class="back" aria-hidden="true">{% include picture.html name="star-citizen-guides" sizes="max(100vw, 186vh)" %}</div>
     <div class="chapter">
       <div class="text">
         <h2>Asking for club access</h2>
@@ -39,7 +39,7 @@ head: referral-recruits-head.html
   </div>
 </section>
 <section id="referral-list" class="lists band dark wide" aria-label="Prospects and recruits">
-  <div class="back still">{% include picture.html name="rsi-polaris-2" sizes="max(100vw, 178vh)" %}</div>
+  <div class="back still" aria-hidden="true">{% include picture.html name="rsi-polaris-2" sizes="max(100vw, 178vh)" %}</div>
   <div class="in">
     <div class="sides" role="tablist" aria-label="Lists" hidden>
       {% for list in site.data.referrals.lists %}
@@ -60,7 +60,7 @@ head: referral-recruits-head.html
         <h3>{{ part.letter }}</h3>
         <ul class="names">
           {% for group in part.groups %}
-          {% for name in group.names %}<li{% if forloop.first %} data-start="{{ group.start }}"{% endif %}><a href="https://robertsspaceindustries.com/en/citizens/{{ name }}">{{ name }}</a></li>{% endfor %}
+          {% for name in group.names %}<li{% if forloop.first %} data-start="{{ group.start }}"{% endif %}>{% if site.data.gone_profiles contains name %}{{ name }}{% else %}<a href="https://robertsspaceindustries.com/en/citizens/{{ name }}">{{ name }}</a>{% endif %}</li>{% endfor %}
           {% endfor %}
         </ul>
       </div>

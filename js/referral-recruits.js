@@ -7,30 +7,37 @@ const written = (number) => number.toLocaleString("en-US");
 
 const lists = [...section.querySelectorAll("[role=tab]")].map((tab) => {
   const panel = document.getElementById(tab.getAttribute("aria-controls"));
-  const parts = [...panel.children].map((box) => ({
-    box,
-    letter: box.dataset.letter,
-    players: [...box.querySelectorAll("li")].map((row) => ({ row, name: row.textContent.toLowerCase() })),
-  }));
-  return { tab, panel, parts, total: parts.reduce((sum, { players }) => sum + players.length, 0) };
+  const parts = [...panel.querySelectorAll(".letter")].map((box) => ({ box, letter: box.dataset.letter, total: box.querySelector("ul").childElementCount }));
+  return { tab, panel, parts, total: parts.reduce((sum, part) => sum + part.total, 0) };
 });
 
 let chosen = lists[0];
 let letter = "A";
+let typed = 0;
 
 const hide = (element, state) => {
   if (state) element.setAttribute("hidden", "until-found");
   else element.removeAttribute("hidden");
 };
 
+const readNames = () => {
+  for (const { parts } of lists) {
+    for (const part of parts) part.players ??= [...part.box.querySelectorAll("li")].map((row) => ({ row, name: row.textContent.toLowerCase(), shown: true }));
+  }
+};
+
 const search = (wanted) => {
+  if (wanted) readNames();
   for (const list of lists) {
     list.found = 0;
     for (const part of list.parts) {
-      part.found = 0;
-      for (const { row, name } of part.players) {
-        row.hidden = !name.includes(wanted);
-        if (!row.hidden) part.found += 1;
+      part.found = wanted ? 0 : part.total;
+      for (const player of part.players ?? []) {
+        const shown = player.name.includes(wanted);
+        if (shown && wanted) part.found += 1;
+        if (shown === player.shown || (wanted && list !== chosen)) continue;
+        player.row.hidden = !shown;
+        player.shown = shown;
       }
       list.found += part.found;
     }
@@ -39,7 +46,7 @@ const search = (wanted) => {
 
 const report = (wanted) => {
   const other = lists.find((list) => list !== chosen);
-  const here = wanted ? chosen.found : (chosen.parts.find((part) => part.letter === letter)?.players.length ?? 0);
+  const here = wanted ? chosen.found : (chosen.parts.find((part) => part.letter === letter)?.total ?? 0);
   if (here || !wanted) return `${written(here)} of ${written(chosen.total)} ${chosen.tab.id}`;
   if (other.found) return `None in ${chosen.tab.id}, ${written(other.found)} in ${other.tab.id}`;
   return "Not found. Search for the name at the end of the RSI profile URL, not the display name.";
@@ -48,6 +55,7 @@ const report = (wanted) => {
 const draw = () => {
   const wanted = field.value.trim().toLowerCase().split("/").filter(Boolean).at(-1) ?? "";
   search(wanted);
+  section.classList.toggle("finding", Boolean(wanted));
   for (const list of lists) {
     const on = list === chosen;
     list.tab.setAttribute("aria-selected", String(on));
@@ -90,6 +98,7 @@ for (const value of ["#", ..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"]) {
 section.addEventListener("beforematch", ({ target }) => {
   const list = lists.find(({ panel }) => panel.contains(target));
   letter = target.dataset.letter ?? letter;
+  field.value = "";
   choose(list);
 });
 
@@ -98,6 +107,13 @@ section.addEventListener("click", ({ target }) => {
 });
 
 for (const part of section.querySelectorAll(".sides, .finder")) part.hidden = false;
-field.addEventListener("input", draw);
+field.addEventListener("focus", () => (window.requestIdleCallback ?? setTimeout)(readNames), { once: true });
+field.addEventListener("input", () => {
+  typed += 1;
+  const now = typed;
+  requestAnimationFrame(() => setTimeout(() => {
+    if (now === typed) draw();
+  }));
+});
 draw();
 section.classList.add("ready");
