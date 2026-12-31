@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: null
 title: "Star Citizen Ship Sales Timeline"
 description: "This page is a timeline of all Star Citizen ship sales in order."
 share_card: star-citizen-ship-sales-timeline-card
@@ -9,6 +9,43 @@ first_published: "2019-05-12T00:24:27-07:00"
 last_changed: "2026-12-30"
 keywords: [News]
 ---
+<!DOCTYPE html>
+<html lang="en" class="fleet">
+<head>
+{% include head.html %}
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="head">
+  <a class="name" href="/">ENLIST CITIZEN</a>
+  <a class="bars" href="#menu" aria-label="Menu" hidden><span></span></a>
+  <nav id="menu" aria-label="Main">
+    <ul>
+      <li><a href="/">HOME</a></li>
+      <li><a href="/star-citizen-news/">NEWS</a></li>
+      <li><a href="/star-citizen-ship-sales-timeline/" aria-current="page">TIMELINE</a></li>
+      <li><button type="button" style="display:none"></button><a href="/#about">ABOUT</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="content" tabindex="-1">
+<section id="welcome" class="band dark wide">
+  <div class="film" aria-hidden="true" data-film="{{ site.background_film }}">{% include picture.html name="mustang-omega" sizes="(max-width: 47.99rem) 50vh, max(100vw, 124vh)" alt="Star Citizen AMD Omega" load="first" %}</div>
+  <div class="in">
+    <div class="row">
+      <div class="col c12 center">
+        <div class="row mid lead trail">
+          <div class="col c6">
+            <div class="gap large"></div>
+            <p class="t2 big center"><a href="/">WELCOME TO</a></p>
+            <p class="t1 huge center"><a href="/"><strong>ENLIST CITIZEN</strong></a></p>
+            <div class="gap large"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 <section id="conceptship" class="post years band wide cool">
   <div class="edge top wedge"></div>
   <div class="in">
@@ -48,3 +85,8 @@ keywords: [News]
     </div>
   </div>
 </section>
+</main>
+{% include footer.html %}
+{% include tracking.html %}
+</body>
+</html>
