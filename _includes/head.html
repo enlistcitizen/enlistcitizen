@@ -2,7 +2,7 @@
 {%- assign build = site.time | date: "%Y%m%d%H%M%S" -%}
 {%- assign full_title = page.title -%}
 {%- if page.layout == "ship" -%}
-  {%- if page.keywords contains "Ground Vehicles" -%}{%- assign full_title = full_title | append: " - Star Citizen Vehicle" -%}{%- else -%}{%- assign full_title = full_title | append: " - Star Citizen Ship" -%}{%- endif -%}
+  {%- if page.keywords contains "Ground Vehicles" -%}{%- assign full_title = full_title | append: " - Star Citizen Vehicle" -%}{%- elsif page.keywords contains "News" -%}{%- assign full_title = full_title | append: " - Star Citizen" -%}{%- else -%}{%- assign full_title = full_title | append: " - Star Citizen Ship" -%}{%- endif -%}
 {%- endif -%}
 {%- assign page_title = full_title -%}
 {%- unless page.whole_title -%}
@@ -17,7 +17,7 @@
 {%- assign description = page.description -%}
 {%- if page.news_page and description == nil -%}{%- capture description -%}{% include news-names.html %}{%- endcapture -%}{%- assign description = description | strip -%}{%- endif -%}
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://connect.facebook.net https://apis.google.com https://www.youtube.com https://static.cloudflareinsights.com">
+<meta http-equiv="Content-Security-Policy" content="script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://connect.facebook.net https://www.youtube.com https://static.cloudflareinsights.com">
 <meta name="color-scheme" content="light dark">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page_title | escape }}</title>
@@ -44,6 +44,7 @@
 {% include {{ page.head }} %}
 {% endif %}
 <link rel="alternate" type="application/rss+xml" title="{{ site.title | escape }}" href="{{ site.url }}/feed.xml">
+<link rel="describedby" type="text/plain" href="/llms.txt">
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">

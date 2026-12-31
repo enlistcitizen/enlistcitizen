@@ -1,11 +1,16 @@
 {%- assign ships = site.pages | where: "layout", "ship" | sort: "first_published" -%}
 {%- assign shown = "" -%}
-<ul>
-  {% for ship in ships %}
-  {% assign year = ship.first_published | date: "%Y" %}
-  {% if year != shown %}
+{%- assign years = 0 -%}
+{%- capture entries -%}
+{%- for ship in ships -%}
+  {%- assign year = ship.first_published | date: "%Y" -%}
+  {%- if year != shown %}
   <li><a href="#y{{ year }}">{{ year }}</a></li>
-  {% assign shown = year %}
-  {% endif %}
-  {% endfor %}
+    {%- assign shown = year -%}
+    {%- assign years = years | plus: 1 -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- endcapture -%}
+<ul style="--years: {{ years }}">
+  {{ entries }}
 </ul>

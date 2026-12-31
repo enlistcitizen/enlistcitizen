@@ -4,13 +4,13 @@ layout: post
 {%- assign heading = page.heading | default: page.title -%}
 {%- assign letter = heading | slice: 0 -%}
 {%- assign accent = page.accent | prepend: '<span class="hi">' | append: "</span>" -%}
-{%- assign alt = page.picture_alt | default: page.title -%}
+{%- assign alt = page.picture_alt | default: "" -%}
 {%- assign store = site.store | append: page.store_search -%}
 {%- if page.store_link -%}{%- assign store = page.store_link -%}{%- endif -%}
 <section id="conceptship" class="post craft band wide cool">
   <div class="in">
     <div class="hull">
-      <div class="text" style="--n: {{ heading | size }}{% if page.show_first_sale %}; --edge: {{ site.data.letter_edges[letter] }}{% endif %}"><h1 class="t1"><strong>{{ heading | replace: page.accent, accent }}</strong></h1>{% if page.show_first_sale %}<p class="offered">First offered on <time datetime="{{ page.first_published | date: "%Y-%m-%d" }}">{% include day.html of=page.first_published short=true %}</time></p>{% endif %}</div>
+      <div class="text" style="--n: {{ heading | size }}; --edge: {{ site.data.letter_edges[letter] }}"><h1 class="t1"><strong>{{ heading | replace: page.accent, accent }}</strong></h1><p class="offered">First offered on <time datetime="{{ page.first_published | date: "%Y-%m-%d" }}">{% include day.html of=page.first_published short=true %}</time></p></div>
       <a href="{{ store | escape }}" target="_blank" rel="nofollow noopener" class="pic">{% include picture.html name=page.picture sizes="100vw" alt=alt load="first" %}</a>
     </div>
   </div>

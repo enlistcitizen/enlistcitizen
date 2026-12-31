@@ -3,6 +3,7 @@
 {% for ship in ships %}
 {% assign year = ship.first_published | date: "%Y" %}
 {% assign picture = ship.second_picture | default: ship.picture %}
+{% assign alt = ship.picture_alt | default: "" %}
 {% if year != shown %}
 {% if shown != "" %}
   </ol>
@@ -20,7 +21,7 @@
       <span class="node">{% include clock.html %}</span>
       <article>
         <h3><a href="{{ ship.url }}">{{ ship.title }}</a></h3>
-        <a href="{{ ship.url }}" tabindex="-1" aria-hidden="true">{% include picture.html name=picture sizes="(max-width: 860px) 90vw, 48vw" %}</a>
+        <a href="{{ ship.url }}" tabindex="-1" aria-hidden="true">{% include picture.html name=picture sizes="(max-width: 860px) 90vw, 48vw" alt=alt %}</a>
         <p>{{ ship.description | escape }}</p>
       </article>
     </li>

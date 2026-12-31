@@ -6,6 +6,10 @@
 {%- elsif include.id -%}
   {%- assign watch = "https://www.youtube.com/watch?v=" | append: include.id -%}
   {%- assign embed = "https://www.youtube.com/embed/" | append: include.id | append: "?autoplay=1&amp;rel=0" -%}
+  {%- if include.start -%}
+    {%- assign watch = watch | append: "&amp;t=" | append: include.start | append: "s" -%}
+    {%- assign embed = embed | append: "&amp;start=" | append: include.start -%}
+  {%- endif -%}
   {%- if known.embed == false -%}{%- assign embed = nil -%}{%- endif -%}
 {%- else -%}
   {%- assign watch = include.watch -%}
@@ -16,9 +20,11 @@
 {%- assign stills = "https://i.ytimg.com/vi_webp/" | append: still -%}
 {%- assign kind = "webp" -%}
 {%- if known.jpg -%}{%- assign stills = "https://i.ytimg.com/vi/" | append: still -%}{%- assign kind = "jpg" -%}{%- endif -%}
-<a href="{{ watch }}" class="play {{ include.kind | default: "bare" }}"{% if embed %} data-embed="{{ embed }}"{% endif %} aria-label="Play {{ title | escape }}">
-  {% if still %}
-  <img src="{{ stills }}/{% if include.small %}sd{% else %}maxres{% endif %}default.{{ kind }}" srcset="{{ stills }}/mqdefault.{{ kind }} 320w, {{ stills }}/sddefault.{{ kind }} 640w{% unless include.small %}, {{ stills }}/maxresdefault.{{ kind }} 1280w{% endunless %}" sizes="{{ include.sizes | default: "(max-width: 959.98px) 100vw, 58vw" }}" width="640" height="360" alt="{{ title | escape }}" loading="lazy" decoding="async">
+<a href="{{ watch }}" class="play {{ include.kind | default: "bare" }}{% if known.fill %} loop{% endif %}"{% if known.fill %} data-loop="{{ include.id }}" style="--fill: {{ known.fill }}{% if known.shift %}; --shift: {{ known.shift }}{% endif %}"{% endif %}{% if embed %} data-embed="{{ embed }}"{% endif %} aria-label="Play {{ title | escape }}">
+  {% if known.picture %}
+  <img src="/images/{{ known.picture }}-1280.webp" srcset="/images/{{ known.picture }}-640.webp 640w, /images/{{ known.picture }}-1280.webp 1280w" sizes="{{ include.sizes | default: "(max-width: 959.98px) 100vw, 58vw" }}" width="640" height="360" alt="{{ title | escape }}" loading="lazy" decoding="async">
+  {% elsif still %}
+  <img src="{{ stills }}/{% if include.small %}sd{% else %}maxres{% endif %}default.{{ kind }}" srcset="{{ stills }}/mqdefault.{{ kind }} 320w{% unless known.mid == false %}, {{ stills }}/sddefault.{{ kind }} 640w{% endunless %}{% unless include.small %}, {{ stills }}/maxresdefault.{{ kind }} 1280w{% endunless %}" sizes="{{ include.sizes | default: "(max-width: 959.98px) 100vw, 58vw" }}" width="640" height="360" alt="{{ title | escape }}" loading="lazy" decoding="async">
   {% else %}
   <img src="{{ known.still }}" width="640" height="360" alt="{{ title | escape }}" loading="lazy" decoding="async">
   {% endif %}

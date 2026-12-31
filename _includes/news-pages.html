@@ -1,7 +1,10 @@
 {%- assign sheets = site.pages | where: "layout", "news" | sort: "news_page" -%}
 {%- assign earlier = page.news_page | minus: 1 -%}
 {%- assign later = page.news_page | plus: 1 -%}
-<nav class="pages" aria-label="News pages">
+{%- assign last = sheets.size -%}
+{%- assign inner = last | minus: 4 -%}
+{%- assign tail = last | minus: 5 -%}
+<nav class="pages" aria-label="News pages" data-pages="{{ last }}">
   <ul>
     {% for sheet in sheets %}
     {% if sheet.news_page == earlier %}
@@ -9,7 +12,20 @@
     {% endif %}
     {% endfor %}
     {% for sheet in sheets %}
-    <li><a href="{{ sheet.url }}"{% if sheet.url == page.url %} aria-current="page"{% endif %}>{{ sheet.news_page }}</a></li>
+    {% assign at = sheet.news_page %}
+    {% assign shown = false %}
+    {% if last < 8 or at == 1 or at == last or at == earlier or at == page.news_page or at == later %}{% assign shown = true %}{% endif %}
+    {% if page.news_page < 5 and at < 6 %}{% assign shown = true %}{% endif %}
+    {% if page.news_page > inner and at > tail %}{% assign shown = true %}{% endif %}
+    {% if shown %}
+    {% if at == last and last > 7 and inner > page.news_page or at == last and last > 7 and inner == page.news_page %}
+    <li><span aria-hidden="true">…</span></li>
+    {% endif %}
+    <li><a href="{{ sheet.url }}"{% if sheet.url == page.url %} aria-current="page"{% endif %}>{{ at }}</a></li>
+    {% if at == 1 and last > 7 and page.news_page > 4 %}
+    <li><span aria-hidden="true">…</span></li>
+    {% endif %}
+    {% endif %}
     {% endfor %}
     {% for sheet in sheets %}
     {% if sheet.news_page == later %}

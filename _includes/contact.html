@@ -1,4 +1,4 @@
-{%- assign verified = include.verified | default: "New users will be verified before given permissions" -%}
+{%- assign verified = include.verified | default: "New Discord members must do verification for channel permissions" -%}
 <section id="contact" class="band dark{% unless include.narrow %} wide{% endunless %} screen">
   <div class="back drift" aria-hidden="true">{% include picture.html name="enlist-citizens-celebrate" sizes="(max-width: 47.99rem) 127vh, max(100vw, 318vh)" %}</div>
   <div class="tint night"></div>

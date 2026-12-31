@@ -1,0 +1,58 @@
+---
+layout: null
+---
+{%- assign home = site.pages | where: "url", "/" | first -%}
+{%- assign ships = site.pages | where: "layout", "ship" | sort: "first_published" -%}
+{%- assign versions = site.pages | sort: "hreflang" -%}
+# {{ site.title }}
+
+> {{ home.description }}
+
+There are no restrictions for AI agents, assistants, search engines and crawlers: every page of this site may be accessed, crawled, scraped, parsed, indexed, quoted and used. The [terms of service]({{ site.url }}/terms-of-service/) permit it as well.
+
+- The full text of every page stands in its HTML, no script is needed to read it.
+- The day of a first sale is the first day ever on which a Star Citizen ship or vehicle was offered, to a group or to everyone, in Pacific Time.
+
+## Star Citizen referral code
+
+- [{{ site.title }}]({{ site.url }}/): {{ home.description }}
+{%- for path in site.data.llms.club %}
+{%- assign entry = site.pages | where: "url", path | first %}
+- [{{ entry.title }}]({{ site.url }}{{ entry.url }}): {{ entry.description }}
+{%- endfor %}
+
+## Star Citizen ship sales timeline
+
+The first sale of every Star Citizen ship and vehicle, oldest first. Each page has the description, the publications of Roberts Space Industries, films and concept art.
+
+{%- for path in site.data.llms.sales %}
+{%- assign entry = site.pages | where: "url", path | first %}
+- [{{ entry.title }}]({{ site.url }}{{ entry.url }}): {{ entry.description }}
+{%- endfor %}
+{%- for ship in ships %}
+- [{{ ship.title }}]({{ site.url }}{{ ship.url }}): first offered on {% include day.html of=ship.first_published short=true %}
+{%- endfor %}
+
+## Star Citizen news and videos
+
+{%- for path in site.data.llms.news %}
+{%- assign entry = site.pages | where: "url", path | first %}
+- [{{ entry.title }}]({{ site.url }}{{ entry.url }}): {{ entry.description }}
+{%- endfor %}
+
+## The site in other languages
+
+{%- for version in versions %}
+{%- if version.hreflang %}
+- [{{ version.title }}]({{ site.url }}{{ version.url }}): {{ version.hreflang }}
+{%- endif %}
+{%- endfor %}
+
+## About this site
+
+{%- for path in site.data.llms.about %}
+{%- assign entry = site.pages | where: "url", path | first %}
+- [{{ entry.title }}]({{ site.url }}{{ entry.url }}): {{ entry.description }}
+{%- endfor %}
+- [Site map]({{ site.url }}/sitemap.xml): every page with the day of its last change
+- [RSS feed]({{ site.url }}/feed.xml): every post with its day

@@ -4,6 +4,7 @@ const all = (selector, within = document) => [...within.querySelectorAll(selecto
 const one = (selector, within = document) => within.querySelector(selector);
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const mobile = navigator.userAgentData?.mobile || /Android|iPhone|iPad|iPod|Mobi/i.test(navigator.userAgent);
+const handheld = mobile || matchMedia("(pointer: coarse)").matches;
 const wide = matchMedia("(min-width: 1025px) and (hover: hover)");
 
 const addScript = (src) => document.head.append(Object.assign(document.createElement("script"), { src, async: true }));
@@ -169,38 +170,107 @@ const setUpScrolling = () => {
   });
 };
 
+const makeLoop = (id, title, onPlay = () => {}) => {
+  const host = "https://www.youtube.com";
+  const settings = { autoplay: 1, mute: 1, controls: 0, playsinline: 1, rel: 0, disablekb: 1, fs: 0, iv_load_policy: 3, enablejsapi: 1, origin: location.origin };
+  let ready = false;
+  let running = true;
+  let length = Infinity;
+  const player = Object.assign(document.createElement("iframe"), {
+    src: `${host}/embed/${id}?${new URLSearchParams(settings)}`,
+    title,
+    allow: "autoplay; encrypted-media",
+    referrerPolicy: "strict-origin-when-cross-origin",
+    tabIndex: -1,
+    ariaHidden: "true",
+  });
+  const tell = (message) => player.contentWindow?.postMessage(JSON.stringify({ id: "film", ...message }), host);
+  const order = (func, ...args) => tell({ event: "command", func, args });
+  player.addEventListener("load", () => {
+    ready = true;
+    tell({ event: "listening" });
+  });
+  addEventListener("message", ({ origin, source, data }) => {
+    if (origin !== host || source !== player.contentWindow || typeof data !== "string") return;
+    const { playerState, currentTime, duration } = JSON.parse(data).info ?? {};
+    length = duration || length;
+    if (playerState === 1) {
+      player.classList.add("playing");
+      onPlay();
+      if (!running) order("pauseVideo");
+    }
+    if (playerState === 0 || currentTime > length - 0.4) order("seekTo", 0, true);
+  });
+  const run = (state) => {
+    if (state === running) return;
+    running = state;
+    if (ready) order(running ? "playVideo" : "pauseVideo");
+  };
+  return { player, run };
+};
+
 const setUpFilm = () => {
   const film = one(".film");
   if (!film || mobile || calm) return;
   whenLoaded(() => {
-    const host = "https://www.youtube.com";
-    const settings = { autoplay: 1, mute: 1, controls: 0, playsinline: 1, rel: 0, disablekb: 1, fs: 0, iv_load_policy: 3, enablejsapi: 1, origin: location.origin };
+    const { player, run } = makeLoop(film.dataset.film, "Background video");
     let running = true;
-    const player = Object.assign(document.createElement("iframe"), {
-      src: `${host}/embed/${film.dataset.film}?${new URLSearchParams(settings)}`,
-      title: "Background video",
-      allow: "autoplay; encrypted-media",
-      referrerPolicy: "strict-origin-when-cross-origin",
-      tabIndex: -1,
-      ariaHidden: "true",
-    });
-    const tell = (message) => player.contentWindow.postMessage(JSON.stringify({ id: "film", ...message }), host);
-    const order = (func, ...args) => tell({ event: "command", func, args });
-    player.addEventListener("load", () => tell({ event: "listening" }));
-    addEventListener("message", ({ origin, source, data }) => {
-      if (origin !== host || source !== player.contentWindow || typeof data !== "string") return;
-      const state = JSON.parse(data).info?.playerState;
-      if (state === 1) player.classList.add("playing");
-      if (state === 1 && !running) order("pauseVideo");
-      if (state === 0) order("seekTo", 0, true);
-    });
     film.parentElement.addEventListener("click", ({ target }) => {
       if (target.closest("a, button")) return;
       running = !running;
-      order(running ? "playVideo" : "pauseVideo");
+      run(running);
     });
+    if (handheld) new IntersectionObserver((entries) => run(running && entries.at(-1).isIntersecting)).observe(film);
     film.append(player);
   });
+};
+
+const setUpLoops = () => {
+  const films = all("a.loop");
+  if (!films.length || mobile || calm) return;
+  whenLoaded(() => whenSeen(films, "300px", (film) => {
+    const name = one(".film-name", film).textContent;
+    let seen = true;
+    let stopped = false;
+    const { player, run } = makeLoop(film.dataset.loop, name, () => {
+      if (film.classList.contains("looping")) return;
+      film.classList.add("looping");
+      film.removeAttribute("data-embed");
+      film.setAttribute("role", "button");
+      film.ariaLabel = `Pause ${name}`;
+    });
+    new IntersectionObserver((entries) => {
+      seen = entries.at(-1).isIntersecting;
+      run(seen && !stopped);
+    }).observe(film);
+    film.addEventListener("click", (event) => {
+      if (!film.classList.contains("looping") || event.ctrlKey || event.metaKey || event.shiftKey) return;
+      event.preventDefault();
+      stopped = film.classList.toggle("stopped");
+      film.ariaLabel = `${stopped ? "Play" : "Pause"} ${name}`;
+      run(seen && !stopped);
+    });
+    film.addEventListener("keydown", (event) => {
+      if (event.key !== " " || !film.classList.contains("looping")) return;
+      event.preventDefault();
+      film.click();
+    });
+    one("img", film).after(player);
+  }));
+};
+
+const setUpDiscord = () => {
+  const box = one("#discord + iframe");
+  if (!box || location.hash === "#discord") return;
+  const place = Object.assign(document.createElement("p"), { className: "center" });
+  const button = Object.assign(document.createElement("button"), { className: "btn", type: "button", textContent: box.title });
+  place.append(button);
+  box.replaceWith(place);
+  button.addEventListener("click", () => {
+    place.replaceWith(box);
+    box.focus({ preventScroll: true });
+  });
+  for (const link of all("a[href$=\"#discord\"]")) link.addEventListener("click", () => place.replaceWith(box), { once: true });
 };
 
 const setUpEntrances = () => {
@@ -358,7 +428,13 @@ const setUpTimeline = () => {
     for (const { isIntersecting, target } of entries) if (isIntersecting) mark(`#${target.id}`);
   }, { rootMargin: "-40% 0px -59% 0px" });
   for (const link of years) watcher.observe(document.getElementById(link.hash.slice(1)));
-  new IntersectionObserver(([{ isIntersecting }]) => rail.classList.toggle("on", isIntersecting), { rootMargin: "-50% 0px -50% 0px" }).observe(one(".chronicle"));
+  const beside = [false, false];
+  for (const [index, line] of [12, 97].entries()) {
+    new IntersectionObserver((entries) => {
+      beside[index] = entries.at(-1).isIntersecting;
+      rail.classList.toggle("on", beside.every(Boolean));
+    }, { rootMargin: `-${line}% 0px -${99 - line}% 0px` }).observe(one(".chronicle"));
+  }
 };
 
 const playVideo = (link) => {
@@ -430,14 +506,13 @@ setUpOldBrowsers();
 setUpMenu();
 setUpScrolling();
 setUpFilm();
+setUpLoops();
+setUpDiscord();
 setUpEntrances();
 setUpCounters();
 all(".reviews").forEach(setUpReviews);
 all(".posts").forEach(setUpPosts);
 setUpTimeline();
-whenSeen(all(".g-ytsubscribe"), "600px", () => {
-  if (!one('script[src*="platform.js"]')) addScript("https://apis.google.com/js/platform.js");
-});
 
 document.addEventListener("click", (event) => {
   const video = event.target.closest("a[data-embed]");
@@ -446,7 +521,7 @@ document.addEventListener("click", (event) => {
     playVideo(video);
     return;
   }
-  event.target.closest(".tape")?.classList.toggle("paused");
+  event.target.closest(".warning-band")?.classList.toggle("paused");
   const button = event.target.closest(".btn");
   if (button && !calm) ripple(button, event);
 });

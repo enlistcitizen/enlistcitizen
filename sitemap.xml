@@ -3,9 +3,13 @@ layout: null
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% assign newest = "" %}
+{% for entry in site.pages %}
+{% if entry.first_published and entry.last_changed > newest %}{% assign newest = entry.last_changed %}{% endif %}
+{% endfor %}
 {% for entry in site.pages %}
 {% if entry.layout and entry.url != "/404.html" %}
-<url><loc>{{ site.url }}{{ entry.url }}</loc><lastmod>{{ entry.last_changed }}</lastmod></url>
+<url><loc>{{ site.url }}{{ entry.url }}</loc><lastmod>{{ entry.last_changed | default: newest }}</lastmod></url>
 {% endif %}
 {% endfor %}
 </urlset>

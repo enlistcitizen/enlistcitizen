@@ -3,11 +3,14 @@ const form = document.querySelector(".news-tools");
 const list = document.querySelector(".news");
 const numbers = document.querySelector(".pages ul");
 const told = form.querySelector("output");
+const heading = document.querySelector("h1");
+const [news] = heading.textContent.split(" - Page ");
+const siteName = document.title.replace(heading.textContent, "");
 const front = form.getAttribute("action");
 const fields = ["search", "keyword", "sort"];
 const here = location.pathname;
 const wide = matchMedia("(min-width: 768px)");
-const sheets = [...numbers.querySelectorAll("a:not([rel])")].map((link) => link.getAttribute("href"));
+const sheets = Array.from({ length: Number(numbers.parentElement.dataset.pages) }, (_, at) => (at ? `${front}${at + 1}/` : front));
 
 const plain = (text) => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 
@@ -24,6 +27,11 @@ const addressOf = (state, page) => {
   if (!asked.toString()) return sheets[page - 1] ?? front;
   if (page > 1) asked.set("page", page);
   return `${front}?${asked}`;
+};
+
+const namePage = (page, pages) => {
+  heading.textContent = page > 1 ? `${news} - Page ${page} of ${pages}` : news;
+  document.title = heading.textContent + siteName;
 };
 
 const postsIn = (page) => [...page.querySelectorAll(".news > li")];
@@ -58,6 +66,21 @@ const link = (state, page, label, sign) => {
   return place;
 };
 
+const gap = () => {
+  const place = document.createElement("li");
+  const dots = document.createElement("span");
+  dots.setAttribute("aria-hidden", "true");
+  dots.textContent = "…";
+  place.append(dots);
+  return place;
+};
+
+const row = (state, pages) => {
+  const { page } = state;
+  const shown = Array.from({ length: pages }, (_, at) => at + 1).filter((at) => pages <= 7 || at === 1 || at === pages || Math.abs(at - page) <= 1 || (page <= 4 && at <= 5) || (page >= pages - 3 && at >= pages - 4));
+  return shown.flatMap((at, index) => [...(index && at - shown[index - 1] > 1 ? [gap()] : []), link(state, at, at)]);
+};
+
 const fitSize = (tile) => {
   const image = tile.querySelector("img");
   const source = tile.querySelector("source");
@@ -89,10 +112,11 @@ const draw = async (state) => {
   list.classList.remove("waiting");
   numbers.replaceChildren(
     ...(page > 1 ? [link(now, page - 1, "Previous page", "left")] : []),
-    ...Array.from({ length: pages }, (_, at) => link(now, at + 1, at + 1)),
+    ...row(now, pages),
     ...(page < pages ? [link(now, page + 1, "Next page", "right")] : []),
   );
   numbers.parentElement.hidden = pages === 1;
+  namePage(page, pages);
   told.textContent = found.length ? `${found.length} ${found.length === 1 ? "post" : "posts"}` : words[0] || !state.keyword ? "No posts found" : "No posts yet";
 };
 
@@ -124,6 +148,7 @@ numbers.addEventListener("click", async (event) => {
 addEventListener("popstate", () => draw(read()));
 
 form.hidden = false;
+namePage(sheets.indexOf(here) + 1, sheets.length);
 if (location.search) {
   const state = read();
   if (fields.some((name) => state[name])) {

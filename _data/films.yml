@@ -1,24 +1,82 @@
-# The films by their id at YouTube, each with its name, date and length; the last four are at Vimeo and name their still picture; jpg: true marks the ones whose still YouTube has not as WebP. Search engines get them from every page that shows the film
+# The films by their id at YouTube, each with its name, date and length; the last four are at Vimeo and name their still picture; jpg: true marks the ones whose still YouTube has not as WebP; mid: false marks the ones whose still YouTube has not at 640 pixels; picture names a still in images/, and such a film plays by itself: fill makes it larger than its place, so that its black bars lie outside, and shift moves it down. Search engines get them from every page that shows the film
+"-0Yf6SVAYpw":
+  name: "Star Citizen | Behind the Ships: RSI Apollo"
+  uploaded: "2025-09-17T09:00:00-07:00"
+  duration: PT5M48S
 "-cAOLoX1K6U":
   name: "Designing the Carrack"
   uploaded: "2014-12-03T10:30:32-08:00"
   duration: PT8M38S
+"-ITZD3IIT_E":
+  name: "Star Citizen: RSI Lynx - Rest and Roam"
+  uploaded: "2023-05-25T09:00:09-07:00"
+  duration: PT2M51S
 "-jE0wyM3b54":
   name: "Star Citizen | Galactic Historian: Crusader Industries"
   uploaded: "2019-12-25T12:50:34-08:00"
   duration: PT16M6S
+"-ltLwLGURBE":
+  name: "Star Citizen RSI Aurora Mk I SE Walkaround | Special Edition Tour"
+  uploaded: "2026-12-30T12:30:23-08:00"
+  duration: PT1M5S
+  picture: rsi-aurora-mk-i-se-walkaround
+  fill: 1.339
 "-rOlvSNYcR0":
   name: "ATV Ship Shape: Drake Herald"
   uploaded: "2016-05-17T17:00:44-07:00"
   duration: PT17M44S
+"-ZoC9MlPFdg":
+  name: "Inside Star Citizen: A Space Odyssey | Fall 2021"
+  uploaded: "2021-12-02T12:58:20-08:00"
+  duration: PT10M7S
+"0-MzCEXWnxM":
+  name: "Star Citizen | Talkin' Shop: IAE 2955 - Drake Interplanetary"
+  uploaded: "2025-11-22T07:45:22-08:00"
+  duration: PT22M21S
+"0_e-uGcEOlA":
+  name: "Star Citizen | Behind the Ships: MISC Starlancer TAC"
+  uploaded: "2025-05-01T09:00:17-07:00"
+  duration: PT4M7S
+"0cPZqVDTahM":
+  name: "Star Citizen | Introducing the Argo MOTH"
+  uploaded: "2026-02-11T08:00:12-08:00"
+  duration: PT1M24S
+"0k2jhyOqSNM":
+  name: "Star Citizen: Reverse the Verse LIVE - Drake Corsair"
+  uploaded: "2019-03-22T13:09:34-07:00"
+  duration: PT48M20S
+"0zdzRpacUnY":
+  name: "Inside Star Citizen: Featherweight | Summer 2020"
+  uploaded: "2020-08-13T13:28:24-07:00"
+  duration: PT9M22S
+"190IWzsK_Qw":
+  name: "RSI Zeus: The ORIGINAL Spaceship | Star Citizen Lore"
+  uploaded: "2023-11-11T14:30:00-08:00"
+  duration: PT10M8S
+"19ZurbLzF1Q":
+  name: "AEGIS Javelin Destroyer: Humanities Bulwark | Star Citizen Lore"
+  uploaded: "2022-11-09T09:00:07-08:00"
+  duration: PT11M3S
 "1gdTg6vQT7k":
   name: "Star Citizen: Meet the New RSI Aurora"
   uploaded: "2017-08-25T01:15:02-07:00"
   duration: PT0M59S
+"1H-0x4xk2Xk":
+  name: "Squadron 42 CitizenCon 2954 Live Gameplay Reveal"
+  uploaded: "2024-10-19T17:10:18-07:00"
+  duration: PT76M12S
+"1TQL4xyLFow":
+  name: "Inside Star Citizen: New Conventions | Fall 2020"
+  uploaded: "2020-11-19T13:35:31-08:00"
+  duration: PT9M23S
 "1Vb4QpA354A":
   name: "Star Citizen: Alpha 3.1 - Aegis Reclaimer"
   uploaded: "2018-03-23T16:17:53-07:00"
   duration: PT2M8S
+"1YzZqThl2k8":
+  name: "Star Citizen | Behind the Ships: RSI Galaxy"
+  uploaded: "2026-11-09T08:39:01-08:00"
+  duration: PT9M19S
 "2_QEAqammdw":
   name: "Misfire | Star Citizen Machinima | By CodeGaming and GoodGames"
   uploaded: "2020-06-12T23:00:22-07:00"
@@ -32,6 +90,24 @@
   name: "Star Citizen: Alpha 3.2 - Aegis Avenger"
   uploaded: "2018-06-28T15:44:36-07:00"
   duration: PT2M25S
+"2fYpRGtzWxU":
+  name: "Inside Star Citizen: Patch Dispatch 3.23"
+  uploaded: "2024-05-02T08:00:02-07:00"
+  duration: PT13M24S
+"2otksAGrCOc":
+  name: "CitizenCon 2953: Talking Ship"
+  uploaded: "2023-11-01T08:33:01-07:00"
+  duration: PT42M15S
+"2QX63JLLiQk":
+  name: "Star Citizen: Reverse the Verse LIVE - RSI Apollo and Medical Gameplay"
+  uploaded: "2018-07-20T11:15:28-07:00"
+  duration: PT63M32S
+"2s2cPEbBQmI":
+  name: "Star Citizen Grey's Market Basher Trailer | Junkyard Light Fighter"
+  uploaded: "2026-12-30T11:22:26-08:00"
+  duration: PT0M33S
+  picture: greys-market-basher-trailer
+  fill: 1.281
 "2xEPygBUoqA":
   name: "Star Citizen: Reverse the Verse LIVE - Touring the Phoenix"
   uploaded: "2018-09-28T14:18:53-07:00"
@@ -40,6 +116,10 @@
   name: "Star Citizen: Consolidated Outland - Mustang 2948"
   uploaded: "2018-10-10T08:59:55-07:00"
   duration: PT1M22S
+"30EC-W5jNGU":
+  name: "Star Citizen: Ship Shape - Aegis Hammerhead"
+  uploaded: "2018-09-21T09:45:57-07:00"
+  duration: PT7M24S
 "31v7sSGfTm8":
   name: "Star Citizen: The Prison Escape"
   uploaded: "2020-09-09T09:30:00-07:00"
@@ -48,43 +128,231 @@
   name: "Star Citizen: ATV Anniversary Special - Alien Ships & Ground Vehicles"
   uploaded: "2017-11-26T11:58:05-08:00"
   duration: PT21M51S
+"4-xa9j7xvws":
+  name: "Star Citizen: Around the Verse - The Vulcan Hello"
+  uploaded: "2018-02-15T12:01:04-08:00"
+  duration: PT29M16S
 "4eI3w0kRLUM":
   name: "Star Citizen: ARGO Astronautics MPUV"
   uploaded: "2016-08-19T12:46:27-07:00"
   duration: PT1M16S
+"4fDTWAs0OH0":
+  name: "CitizenCon 2948 - Reverse the Verse Live From CitizenCon"
+  uploaded: "2018-10-19T12:00:02-07:00"
+  duration: PT39M23S
+"4QbFc9iBl64":
+  name: "Star Citizen | Introducing the Drake Clipper"
+  uploaded: "2025-11-22T08:00:03-08:00"
+  duration: PT2M22S
+"4RLYch3lxVk":
+  name: "Star Citizen: Around the Verse - The Banu Defender"
+  uploaded: "2017-04-20T18:12:53-07:00"
+  duration: PT35M10S
+"4X4Dc0CCkq8":
+  name: "Star Citizen ARGO CSV-SM Trailer | Cargo Ground Vehicle"
+  uploaded: "2026-12-30T11:26:20-08:00"
+  duration: PT0M14S
+  picture: argo-csv-sm-trailer
+  fill: 1.281
+"55OAW0ont88":
+  name: "Star Citizen: Around the Verse - A New Origin"
+  uploaded: "2018-04-12T13:18:31-07:00"
+  duration: PT38M11S
 "5BBg3BTbcLo":
   name: "Star Citizen: Anvil Carrack - Flyable Now"
   uploaded: "2020-02-27T10:07:37-08:00"
   duration: PT3M23S
+"5cfBijqlULM":
+  name: "Inside Star Citizen: Arrasted Development"
+  uploaded: "2023-11-23T08:08:32-08:00"
+  duration: PT14M39S
+"5DMBZjickDw":
+  name: "Star Citizen: Crusader Intrepid"
+  uploaded: "2024-11-22T08:02:26-08:00"
+  duration: PT1M1S
 "5gurYlfsB-M":
   name: "Star Citizen: Behind The Scenes: Prowler"
   uploaded: "2016-11-18T15:59:30-08:00"
   duration: PT6M1S
+"5gZLYcIXTYE":
+  name: "Star Citizen: Reverse the Verse LIVE - Hercules Starlifter & Anvil Hurricane"
+  uploaded: "2018-05-04T12:13:48-07:00"
+  duration: PT58M39S
+"5PsXa2jkjF8":
+  name: "Star Citizen Aegis Sabre Raven EX Trailer | Quantum Dampener Fighter"
+  uploaded: "2026-12-30T11:22:40-08:00"
+  duration: PT0M19S
+  picture: aegis-sabre-raven-ex-trailer
+  fill: 1.281
+"5Q6KnRFii40":
+  name: "Star Citizen | Galactic Historian: Aegis Nautilus Lore"
+  uploaded: "2019-08-28T09:30:15-07:00"
+  duration: PT8M3S
+"5r8M8FvUNLE":
+  name: "Star Citizen | Galactic Gear: Gatac Hyūn"
+  uploaded: "2026-11-21T08:01:02-08:00"
+  duration: PT10M23S
+"6-gIsZMQZWI":
+  name: "Star Citizen: Aegis Sabre Firebird"
+  uploaded: "2024-05-21T08:59:44-07:00"
+  duration: PT1M1S
+"6aeRYrT8Zso":
+  name: "Star Citizen: Galactic Tour Anvil Ships"
+  uploaded: "2016-11-22T13:09:09-08:00"
+  duration: PT1M26S
+"6exXWnz9CWY":
+  name: "Star Citizen: RSI Mantis"
+  uploaded: "2019-10-11T06:42:26-07:00"
+  duration: PT0M53S
+"6n_QlTlSJJw":
+  name: "Star Citizen: Discover the San’tok.yāi"
+  uploaded: "2023-12-14T15:07:40-08:00"
+  duration: PT0M54S
+"6zblVvZxoVs":
+  name: "Star Citizen: IAE 2950 – Crusader Industries"
+  uploaded: "2020-11-23T08:00:09-08:00"
+  duration: PT0M53S
+"7-GWARF2LRg":
+  name: "Star Citizen | Behind the Ships: Argo MOTH"
+  uploaded: "2026-02-11T08:00:15-08:00"
+  duration: PT8M41S
+"71uiBVajvFE":
+  name: "Star Citizen Live Q&A: Invictus All-Vehicles"
+  uploaded: "2024-05-17T10:10:51-07:00"
+  duration: PT69M13S
+"78nAhnbLvns":
+  name: "Star Citizen | Behind the Ships: Ground Vehicles in Alpha 5.0"
+  uploaded: "2026-12-04T08:10:18-08:00"
+  duration: PT6M58S
 "8A-HPDOd7gU":
   name: "Alien Teaser | Star Citizen Machinima"
   uploaded: "2020-07-07T09:00:04-07:00"
   duration: PT1M0S
+"8cEJd5gdS84":
+  name: "Full Lore Of The RSI Perseus | Star Citizen Lore"
+  uploaded: "2025-11-20T08:00:21-08:00"
+  duration: PT28M27S
+"8lsIBg7XOfs":
+  name: "Star Citizen Drake Cutter Rambler Trailer | Exploration Starter Ship"
+  uploaded: "2026-12-30T11:26:35-08:00"
+  duration: PT0M13S
+  picture: drake-cutter-rambler-trailer
+  fill: 1.281
 "8mkgfJ9ltEs":
   name: "Star Citizen - Flight of the Constellation v2 (Machinima with modded assets)"
   uploaded: "2016-02-14T16:51:27-08:00"
   duration: PT17M3S
+"8T_x36KbyFo":
+  name: "Inside Star Citizen: School of Rock | Fall 2019"
+  uploaded: "2019-12-19T12:03:15-08:00"
+  duration: PT10M5S
+"9COdE4XXsPM":
+  name: "Stella Fortuna: Introducing the All-New Cyclone MT"
+  uploaded: "2021-03-12T08:01:48-08:00"
+  duration: PT0M34S
+"9gYBBb_FsCE":
+  name: "Inside Star Citizen: Report Purport | Summer 2021"
+  uploaded: "2021-09-23T13:31:03-07:00"
+  duration: PT17M21S
+"9pzSi7Nwu78":
+  name: "Inside Star Citizen: Labors of Hercules | Spring 2021"
+  uploaded: "2021-05-27T16:42:27-07:00"
+  duration: PT10M45S
+"9VCLU-P62Is":
+  name: "Star Citizen: Calling All Devs - Life Support & Phoenix Update"
+  uploaded: "2018-06-04T11:58:02-07:00"
+  duration: PT15M59S
+"_a2BWmFZWKY":
+  name: "Star Citizen | Behind the Ships: RSI Hermes"
+  uploaded: "2026-01-28T12:44:35-08:00"
+  duration: PT5M34S
 "_aCE7gxQOVY":
   name: "Squadron 42: 2019 Visual Teaser"
   uploaded: "2019-12-25T08:29:02-08:00"
   duration: PT3M40S
+"_n9bXJnkgBQ":
+  name: "Star Citizen | CitizenCon Direct: October 11, 2025"
+  uploaded: "2025-10-11T14:31:47-07:00"
+  duration: PT173M20S
+"_pBehf-UKMk":
+  name: "Star Citizen: RSI Ursa Medivac"
+  uploaded: "2024-05-17T09:00:02-07:00"
+  duration: PT1M2S
+"_RmaaxMW2uQ":
+  name: "Star Citizen: Anvil Aerospace - Valkyrie 2948"
+  uploaded: "2018-10-10T12:28:49-07:00"
+  duration: PT2M11S
+"_smPJZ63cGI":
+  name: "Inside Star Citizen: Riders of the Range | 3.5 Ep. 3"
+  uploaded: "2019-05-09T12:00:06-07:00"
+  duration: PT11M23S
 "_SpsjUHj_II":
   jpg: true
   name: "Star Citizen - Galactic Gear Reviews the Origin M50"
   uploaded: "2014-09-12T09:18:05-07:00"
   duration: PT3M35S
+"_XhngLncdVU":
+  name: "Star Citizen: Gatac Syulen - Embrace Innovation"
+  uploaded: "2023-11-17T08:00:10-08:00"
+  duration: PT1M33S
+"a-bs-KjlaYM":
+  name: "Star Citizen | Origin M60"
+  uploaded: "2026-12-16T09:01:19-08:00"
+  duration: PT0M28S
+"A1m2ETYj5DQ":
+  name: "Star Citizen: CitizenCon 2949 - Ship Talk"
+  uploaded: "2019-11-30T17:37:45-08:00"
+  duration: PT50M39S
 "A2vgYRiO07M":
   name: "Star Citizen: Meet the Aopoa Nox"
   uploaded: "2017-08-23T08:22:28-07:00"
   duration: PT0M55S
+"a4ZFqDYRHQA":
+  name: "Star Citizen | Behind the Ships: Argo ATLS GEO"
+  uploaded: "2025-03-20T08:00:00-07:00"
+  duration: PT3M51S
+"a5Eavy8txyA":
+  name: "Star Citizen | Behind the Ships: Mirai Guardian MX"
+  uploaded: "2025-05-19T09:02:27-07:00"
+  duration: PT4M3S
+"A5G9beD9Lko":
+  name: "Star Citizen | Behind the Ships: Anvil Liberator"
+  uploaded: "2026-11-15T08:01:03-08:00"
+  duration: PT6M20S
 "A7jfwd5q6mk":
   name: "Around the Verse: Episode 1.33 (2015.02.26)"
   uploaded: "2015-02-26T09:00:07-08:00"
   duration: PT42M28S
+"A_KFpA5oKRI":
+  name: "Star Citizen Anvil Centurion Trailer | Anti-Aircraft Ground Vehicle"
+  uploaded: "2026-12-30T11:23:33-08:00"
+  duration: PT0M15S
+  picture: anvil-centurion-trailer
+  fill: 1.281
+"ABeiovt6D7A":
+  name: "Inside Star Citizen: What's Mine Is Yours | Summer 2019"
+  uploaded: "2019-08-29T12:00:02-07:00"
+  duration: PT12M4S
+"AEtC_9R92AU":
+  name: "Star Citizen RSI Scorpius Antares Trailer | EMP Heavy Fighter"
+  uploaded: "2026-12-30T11:31:38-08:00"
+  duration: PT0M12S
+  picture: rsi-scorpius-antares-trailer
+  fill: 1.281
+"aI4nAuwO1fE":
+  name: "Star Citizen: The Super Hornet Mk II Heartseeker"
+  uploaded: "2025-02-11T08:01:08-08:00"
+  duration: PT1M7S
+"AlH5gFhdvP0":
+  name: "Star Citizen Anvil Centurion Walkaround | HM6 Anti-Aircraft Vehicle Tour"
+  uploaded: "2026-12-30T12:29:26-08:00"
+  duration: PT0M40S
+  picture: anvil-centurion-walkaround
+  fill: 1.2
+"aMeyPCQuaDw":
+  name: "Star Citizen | Introducing the RSI Meteor"
+  uploaded: "2025-07-17T14:30:15-07:00"
+  duration: PT1M25S
 "aomcCXt3300":
   name: "Holiday Livestream 2015: Ship Pipeline - Part One"
   uploaded: "2015-12-16T14:12:04-08:00"
@@ -101,18 +369,68 @@
   name: "The new Avenger and PBR Rendering"
   uploaded: "2013-11-26T22:12:22-08:00"
   duration: PT2M38S
+"az5Z8ZT1xNM":
+  name: "IAE 2952: Part 1"
+  uploaded: "2022-11-18T08:00:08-08:00"
+  duration: PT3M39S
+"b3G34-lgGV8":
+  name: "IAE 2952: Part 5"
+  uploaded: "2022-11-22T07:59:11-08:00"
+  duration: PT1M50S
 "b53soFhKM3E":
   name: "Star Citizen Alpha 3.0: Travels Through The Verse"
   uploaded: "2018-01-25T13:01:27-08:00"
   duration: PT2M53S
+"BA7E1z8vMQE":
+  name: "Star Citizen: Drake Vulture"
+  uploaded: "2023-03-10T15:45:46-08:00"
+  duration: PT1M4S
+"baOd4MLeFkM":
+  name: "Star Citizen: ATV Anniversary Special - Consolidated Outland & UEE Land Claim Licenses"
+  uploaded: "2017-11-28T13:02:55-08:00"
+  duration: PT40M39S
+"BboxisOEKlo":
+  name: "Full Lore Of The Aegis Idris Frigate | Star Citizen Lore"
+  uploaded: "2025-05-14T19:00:16-07:00"
+  duration: PT31M39S
+"Bdvs_Le3c7k":
+  name: "Star Citizen: Reverse the Verse - A Wild Hammerhead Appears"
+  uploaded: "2018-09-21T11:04:16-07:00"
+  duration: PT46M50S
+"BfR28RYBx0A":
+  name: "Star Citizen Drake Cutter Rambler Walkaround | Starter Ship Tour"
+  uploaded: "2026-12-30T12:29:53-08:00"
+  duration: PT1M1S
+  picture: drake-cutter-rambler-walkaround
+  fill: 1.2
+"bGhgNgIH4FM":
+  name: "Star Citizen | Behind the Ships: RSI Meteor"
+  uploaded: "2025-07-10T09:01:06-07:00"
+  duration: PT5M7S
+"bGZB26Ca0Vg":
+  name: "Star Citizen | Introducing the RSI Hermes"
+  uploaded: "2026-01-28T12:37:36-08:00"
+  duration: PT1M49S
 "BHR1aEdTA4M":
   name: "Squadron 42: Pre-Alpha WIP Gameplay - Vertical Slice"
   uploaded: "2017-12-22T21:52:22-08:00"
   duration: PT67M15S
+"Bki-JCdpn7g":
+  name: "Breaking The Galactic Speed Limit: Origin 300i | Star Citizen Lore"
+  uploaded: "2023-09-23T10:00:09-07:00"
+  duration: PT11M55S
+"BNTSRI8TRW0":
+  name: "Inside Star Citizen: Freight Mate | Fall 2021"
+  uploaded: "2021-11-25T08:00:28-08:00"
+  duration: PT9M35S
 "Bo77GDdDAtE":
   name: "Star Citizen: Drake Cutlass Blue"
   uploaded: "2020-05-30T12:00:14-07:00"
   duration: PT0M38S
+"bpFmuF6jHEQ":
+  name: "Inside Star Citizen: Galaxy Class | Fall 2022"
+  uploaded: "2022-11-24T10:07:09-08:00"
+  duration: PT10M52S
 "BR07oZC0QHU":
   name: "Star Citizen: Consolidated Outland Mustang Commercial"
   uploaded: "2014-12-19T15:52:42-08:00"
@@ -121,14 +439,27 @@
   name: "Holiday Livestream 2015: Javelin Blockout"
   uploaded: "2015-12-16T14:12:34-08:00"
   duration: PT3M32S
+"c-szHTzIRGI":
+  name: "Inside Star Citizen: Plan of Gatac | Spring 2021"
+  uploaded: "2021-06-10T16:35:27-07:00"
+  duration: PT17M11S
 "c2z-1ki1P3Q":
   name: "ATV Ship Shape: The Starfarer"
   uploaded: "2016-03-18T12:36:07-07:00"
   duration: PT34M45S
+"c74-JBDlrL8":
+  name: "Drake Cutlass Commercial - 3D Version"
+  uploaded: "2014-10-14T17:39:45-07:00"
+  duration: PT2M31S
+  jpg: true
 "C8BwbAYMnIQ":
   name: "One Minute Cinematic"
   uploaded: "2018-01-06T11:48:32-08:00"
   duration: PT1M24S
+"cB8TqvND-xw":
+  name: "MISC Prospector: From Cold Boot To Cold Cash | Star Citizen Lore"
+  uploaded: "2023-05-13T14:15:37-07:00"
+  duration: PT11M43S
 "ceBbcT7S2_Q":
   jpg: true
   name: "Star Citizen \"Imagine\" Original Fan Trailer"
@@ -138,30 +469,124 @@
   name: "Star Citizen | History of Anvil Aerospace Carrack"
   uploaded: "2020-07-30T14:51:42-07:00"
   duration: PT10M29S
+"CFoQp6wRjPo":
+  name: "Star Citizen Live | DefenseCon Showcase: Odin Battlecruiser"
+  uploaded: "2026-05-24T09:04:54-07:00"
+  duration: PT66M1S
+"ChzKZtIbcdM":
+  name: "Star Citizen: IAE 2949 - Kruger Intergalactic"
+  uploaded: "2019-11-26T06:03:16-08:00"
+  duration: PT1M37S
 "cJ5crDaTGYY":
   name: "Star Citizen: ATV Anniversary Special - Roberts Space Industries"
   uploaded: "2017-11-29T11:58:34-08:00"
   duration: PT26M43S
+"cMYv4S-f3Co":
+  name: "Inside Star Citizen: Expanse Glance | Winter 2022"
+  uploaded: "2022-03-31T13:11:42-07:00"
+  duration: PT15M2S
+"CNFh1SxcCQ4":
+  name: "Around the Verse: Episode 1.51 (2015.07.02)"
+  uploaded: "2015-07-02T12:02:20-07:00"
+  duration: PT26M37S
+"cNRhBR8mSQI":
+  name: "Star Citizen: RSI Scorpius Antares"
+  uploaded: "2023-03-10T15:45:51-08:00"
+  duration: PT1M17S
+"CP_GTmqs2Zg":
+  name: "Squadron 42: Around the Verse - The Living Idris"
+  uploaded: "2018-02-22T12:04:35-08:00"
+  duration: PT32M4S
+"cSUAMJOAcFE":
+  name: "Inside Star Citizen: ROC and Roll | Summer 2020"
+  uploaded: "2020-07-30T14:18:56-07:00"
+  duration: PT10M2S
 "cTW5BPRrxSU":
   name: "Star Citizen | Galactic Historian: The Lore Behind Aegis Ships"
   uploaded: "2019-08-07T11:00:05-07:00"
   duration: PT14M18S
+"cZwVYbpYPmQ":
+  name: "Star Citizen | Behind the Ships: Kruger L-22 Alpha Wolf"
+  uploaded: "2025-11-24T07:53:08-08:00"
+  duration: PT5M53S
 "DaMF6ujw3Rk":
   name: "Star Citizen by Terada"
   uploaded: "2019-07-05T08:53:22-07:00"
   duration: PT1M25S
+"DDzk0hJh1EA":
+  name: "Star Citizen Anvil Terrapin Medic Trailer | Armored Medical Ship"
+  uploaded: "2026-12-30T11:26:02-08:00"
+  duration: PT0M18S
+  picture: anvil-terrapin-medic-trailer
+  fill: 1.281
+"DFSvBqSlt9k":
+  name: "Inside Star Citizen: Vulture Venture | Summer 2022"
+  uploaded: "2022-09-15T13:23:06-07:00"
+  duration: PT9M14S
+"DH9qDTKTR7U":
+  name: "Star Citizen: Around the Verse - Vulture Views and Weapons 2"
+  uploaded: "2018-06-14T12:27:02-07:00"
+  duration: PT28M59S
 "dOgprntxnsU":
   name: "Around the Verse: Episode 1.60 (2015.09.10)"
   uploaded: "2015-09-10T12:00:35-07:00"
   duration: PT39M3S
+"DQs2b8KtXJ4":
+  name: "Around the Verse: Episode 1.18 (2014.10.23)"
+  uploaded: "2014-10-23T09:00:18-07:00"
+  duration: PT32M19S
 "dvQjYBwjRqY":
   name: "Star Citizen | The story of the Idris Frigate"
   uploaded: "2020-08-12T14:23:54-07:00"
   duration: PT13M5S
+"eGPhpIZRVBU":
+  name: "The Alien Response To Humanity: Aopoa San'tok.yai  | Star Citizen Lore"
+  uploaded: "2024-02-24T12:00:11-08:00"
+  duration: PT13M0S
 "EJbItSsu8A8":
   name: "Star Citizen: Kruger P-52 Merlin and P-72 Archimedes"
   uploaded: "2019-07-19T18:38:05-07:00"
   duration: PT0M44S
+"er8eoQNqtxQ":
+  name: "Star Citizen: Aegis Sabre Peregrine"
+  uploaded: "2024-08-28T19:24:19-07:00"
+  duration: PT0M44S
+"ewEVp3Ulcao":
+  name: "Around the Verse: Episode 2.33"
+  uploaded: "2016-05-26T11:50:08-07:00"
+  duration: PT54M54S
+"EWl4qrMgaWU":
+  name: "The Weird History of the Origin M50 | Star Citizen Lore"
+  uploaded: "2022-12-03T16:00:06-08:00"
+  duration: PT12M26S
+"exJi4m7oZwU":
+  name: "Star Citizen: IAE 2949 – Anvil Aerospace"
+  uploaded: "2019-11-24T06:08:15-08:00"
+  duration: PT2M42S
+"F-eJb7pwZrY":
+  name: "Star Citizen | Behind the Ships: RSI Salvation"
+  uploaded: "2025-11-20T07:59:54-08:00"
+  duration: PT4M53S
+"F23Wu2PURR0":
+  name: "Inside Star Citizen: On Racing"
+  uploaded: "2023-09-07T14:14:47-07:00"
+  duration: PT12M9S
+"f6GfmxAz38w":
+  name: "Star Citizen | Hyūn - IAE 2956"
+  uploaded: "2026-11-21T10:00:53-08:00"
+  duration: PT0M26S
+"f9-agcr9Wrk":
+  name: "Star Citizen: IAE 2949 - MISC, ARGO"
+  uploaded: "2019-11-27T05:59:53-08:00"
+  duration: PT1M47S
+"f_9tEqGdy9s":
+  name: "Star Citizen | Behind the Ships: Anvil Asgard"
+  uploaded: "2025-05-23T09:01:08-07:00"
+  duration: PT3M30S
+"fS8SBxkXF7c":
+  name: "Star Citizen: MISC Razor Ship Shape"
+  uploaded: "2016-12-16T17:44:55-08:00"
+  duration: PT3M44S
 "fU-vZrKq9rk":
   name: "Star Citizen - RSI Constellation Fly-Around"
   uploaded: "2014-08-15T13:44:35-07:00"
@@ -174,23 +599,94 @@
   name: "Aegis Retaliator Pre-Flight Check"
   uploaded: "2015-03-07T16:39:29-08:00"
   duration: PT3M19S
+"fYjD1wiTBmM":
+  name: "Origin 300 Series . 350r Racing"
+  uploaded: "2013-07-02T14:24:53-07:00"
+  duration: PT1M3S
+"G-3eyGVwbvY":
+  name: "Star Citizen Gatac Tyilui Trailer | Xi'an Snub Fighter Carrier"
+  uploaded: "2026-12-30T11:26:55-08:00"
+  duration: PT0M37S
+  picture: gatac-tyilui-trailer
+  fill: 1.281
+"g0gZES2pTWk":
+  name: "Star Citizen: Official Anvil Aerospace Hornet Commercial"
+  uploaded: "2013-10-22T10:05:38-07:00"
+  duration: PT2M59S
+  jpg: true
 "gbCSQDhPOlk":
   name: "Star Citizen: Origin Jumpworks 600i"
   uploaded: "2017-08-25T13:07:10-07:00"
   duration: PT2M34S
+"gC7onjXyex0":
+  name: "CitizenCon2951: Ship Talk"
+  uploaded: "2021-10-09T11:36:04-07:00"
+  duration: PT77M59S
+"gCSlnDlZq68":
+  name: "Star Citizen | Introducing the Kruger S-65 Stingray"
+  uploaded: "2026-08-26T11:32:21-07:00"
+  duration: PT1M32S
+"GDnF0GkZoZw":
+  name: "Inside Star Citizen: Storm Warning"
+  uploaded: "2023-05-25T12:44:48-07:00"
+  duration: PT15M19S
+"GieY5c59s1o":
+  name: "RSI Zeus Mk II - Become Legendary"
+  uploaded: "2024-10-17T18:30:35-07:00"
+  duration: PT1M48S
 "gLOY9_Luvn4":
   name: "Star Citizen: Welcome Hub"
   uploaded: "2019-11-18T12:31:03-08:00"
   duration: PT1M37S
+"GLUWkAMlspU":
+  name: "Star Citizen: Reverse the Verse - Mercury Star Runner Town Hall"
+  uploaded: "2018-08-24T23:22:52-07:00"
+  duration: PT55M38S
+"gopmjdgD9gk":
+  name: "Star Citizen RSI Scorpius Antares Walkaround | EMP Heavy Fighter Tour"
+  uploaded: "2026-12-30T12:31:04-08:00"
+  duration: PT0M44S
+  picture: rsi-scorpius-antares-walkaround
+  fill: 1.2
+"gWdOey3RkAg":
+  name: "Star Citizen | Behind the Ships: Anvil Super Hornet Mk II"
+  uploaded: "2025-02-11T07:50:40-08:00"
+  duration: PT3M9S
 "H1brsAnmNsA":
   name: "Star Citizen: Bugsmashers! - Breaking up with the Sabre"
   uploaded: "2017-09-27T13:33:01-07:00"
   duration: PT10M33S
+"HGDzedGcmL0":
+  name: "Star Citizen: Around the Verse - Lights, Flavors, Action | 3.4 Ep. 11"
+  uploaded: "2019-03-21T14:26:05-07:00"
+  duration: PT11M24S
+"hGIKKpZJDeg":
+  name: "Star Citizen Live: IAE 2951 All Ships Q&A"
+  uploaded: "2021-12-03T12:17:59-08:00"
+  duration: PT66M3S
 "Hmnh_EafsRE":
   jpg: true
   name: "Star Citizen Foundry 42 Ship Update Video"
   uploaded: "2014-10-14T17:49:55-07:00"
   duration: PT0M37S
+"HP3c_dtHxFs":
+  name: "Star Citizen Anvil Paladin Trailer | Heavy Turret Gunship"
+  uploaded: "2026-12-30T11:24:58-08:00"
+  duration: PT0M29S
+  picture: anvil-paladin-trailer
+  fill: 1.281
+"HPUBMu1fav4":
+  name: "Star Citizen: Around the Verse - Super Hornet & Multi-Region Servers"
+  uploaded: "2017-02-16T15:58:38-08:00"
+  duration: PT43M58S
+"hS9CRj3JiMM":
+  name: "Star Citizen | Introducing the Origin M80"
+  uploaded: "2026-05-16T09:00:30-07:00"
+  duration: PT1M6S
+"hUqhFlcol70":
+  name: "Whitley’s Guide 2951 IAE Special – Part 1"
+  uploaded: "2021-11-19T07:59:56-08:00"
+  duration: PT5M19S
 "hXmbmWYF5Go":
   name: "Star Citizen: Meet the MISC Prospector"
   uploaded: "2017-08-24T04:10:11-07:00"
@@ -199,10 +695,22 @@
   name: "Squadron 42 | Official Wishlist Trailer | The Oath"
   uploaded: "2026-10-10T08:04:14-07:00"
   duration: PT3M34S
+"i9ygMRN1A8I":
+  name: "From Disaster to Icon: Anvil Gladiator | Star Citizen Lore"
+  uploaded: "2023-01-25T13:00:07-08:00"
+  duration: PT23M5S
 "IBIFpEPl8kk":
   name: "Star Citizen - Aegis DynamicsGladius Showcase"
   uploaded: "2014-11-01T05:01:26-07:00"
   duration: PT1M9S
+"idFmqkJzXe8":
+  name: "Star Citizen | Behind the Ships: Aegis Idris-P"
+  uploaded: "2025-05-15T09:01:00-07:00"
+  duration: PT9M8S
+"IDtjzLzs7V8":
+  name: "Squadron 42: I Held The Line"
+  uploaded: "2023-10-22T16:55:57-07:00"
+  duration: PT26M30S
 "iEoEINAlsLY":
   name: "Around the Verse: Episode 1.50 (2015.06.25)"
   uploaded: "2015-06-25T12:00:09-07:00"
@@ -219,30 +727,162 @@
   name: "Star Citizen: ATV Anniversary Special - Musashi Industrial and Starflight Concern"
   uploaded: "2017-11-30T12:54:16-08:00"
   duration: PT17M9S
+"iqVnBrYu2Ns":
+  name: "Star Citizen: Around the Verse - The Labours of Hercules"
+  uploaded: "2018-05-03T12:15:38-07:00"
+  duration: PT36M31S
+"IY6Ju2UR0hA":
+  name: "Star Citizen: Around the Verse - Cyclone and Ship Persistence"
+  uploaded: "2017-07-27T18:05:49-07:00"
+  duration: PT41M2S
 "j-ZpTxWbi4k":
   name: "Star Citizen: ATV Anniversary Special - Anvil Aerospace & Hawk Reveal"
   uploaded: "2017-11-24T11:58:18-08:00"
   duration: PT44M38S
+"J8hoEbs4krE":
+  name: "Inside Star Citizen: Enemy Mine | Spring 2020"
+  uploaded: "2020-06-18T13:27:32-07:00"
+  duration: PT11M33S
+"j9d8GXMtHOs":
+  name: "Inside Star Citizen: Ironclad is Rad"
+  uploaded: "2024-05-23T08:00:45-07:00"
+  duration: PT16M16S
+"jH-CL-ksQsk":
+  name: "Star Citizen: RSI Scorpius - Combat Perfected"
+  uploaded: "2022-05-24T09:09:39-07:00"
+  duration: PT0M39S
 "JHbZ5CHzo9I":
   name: "Drake Interplanetary Cinematic 2950"
   uploaded: "2020-11-24T19:02:12-08:00"
   duration: PT4M15S
+"jHx4ErcLUcY":
+  name: "Star Citizen: Around the Verse - Vanduul Blade & Shops 'n Trade"
+  uploaded: "2018-05-17T13:05:23-07:00"
+  duration: PT34M8S
 "JmAX5P7FuuA":
   name: "Yela Yell Star Citizen"
   uploaded: "2018-09-05T20:45:39-07:00"
   duration: PT1M59S
+"Jn7yM2dg0rI":
+  name: "Star Citizen | Alpha 4.10: Siege of Orison"
+  uploaded: "2026-08-26T11:31:46-07:00"
+  duration: PT1M54S
+"JnfdU2urcUw":
+  name: "Inside Star Citizen: Project Mercury | Fall 2020"
+  uploaded: "2020-11-25T12:50:27-08:00"
+  duration: PT11M16S
+"jQNfHkf1zoo":
+  name: "Star Citizen: Mirai Fury - Shatter the Limits"
+  uploaded: "2023-05-19T08:59:56-07:00"
+  duration: PT0M52S
+"JR8CtbQXLw8":
+  name: "Star Citizen Live: Q&A Crafting and Base Building"
+  uploaded: "2024-12-06T10:00:11-08:00"
+  duration: PT64M2S
+"JrQ0qMRZ_1Q":
+  name: "The 300 Series: The Next Generation is Now"
+  uploaded: "2013-06-21T17:24:29-07:00"
+  duration: PT1M43S
+  jpg: true
 "jtIK0BuYm0U":
   name: "Star Citizen: Alpha 3.1 - Anvil Terrapin"
   uploaded: "2018-03-23T16:18:00-07:00"
   duration: PT1M46S
+"jUcx4xarDVk":
+  name: "Around the Verse: Episode 1.58 (2015.08.27)"
+  uploaded: "2015-08-27T12:03:20-07:00"
+  duration: PT36M34S
+"k-mlcAxu53I":
+  name: "CitizenCon 2954: Captains of Industry"
+  uploaded: "2024-10-23T16:57:18-07:00"
+  duration: PT37M56S
+"K4OGFEQ9HKI":
+  name: "Star Citizen Live Gamedev: Star Kart Racing"
+  uploaded: "2022-08-12T10:41:32-07:00"
+  duration: PT64M46S
+"k8L-X-TFMcI":
+  name: "Star Citizen | Introducing the RSI Constellation Mk V Centaurus"
+  uploaded: "2026-10-15T09:22:28-07:00"
+  duration: PT1M47S
+"kdN5t85kjTo":
+  name: "Around the Verse: Episode 1.11 (2014.08.28)"
+  uploaded: "2014-08-28T09:00:22-07:00"
+  duration: PT47M51S
+  mid: false
+"KGGIZFl2-mw":
+  name: "Star Citizen Live: Mantis and Quantum Enforcement"
+  uploaded: "2019-10-11T15:18:09-07:00"
+  duration: PT62M31S
+"KhPQtXQpiZc":
+  name: "Star Citizen | Behind the Ships: Esperia Prowler Utility"
+  uploaded: "2025-06-12T09:00:33-07:00"
+  duration: PT4M11S
+"kIoRULsccaE":
+  name: "Star Citizen's F-22 Raptor: Anvil F8 Lightning | Star Citizen Lore"
+  uploaded: "2023-10-18T13:00:06-07:00"
+  duration: PT10M39S
+"kmc4k7FOyfo":
+  name: "Star Citizen | Galactic Gear: Drake Marauder"
+  uploaded: "2026-11-17T08:03:22-08:00"
+  duration: PT7M1S
+"KqRPIQMuB1s":
+  name: "Star Citizen | Behind the Ships: Greycat MTC"
+  uploaded: "2025-05-12T08:20:26-07:00"
+  duration: PT3M22S
+"kUseGGO_vXc":
+  name: "Star Citizen: Anvil Ballista"
+  uploaded: "2019-07-31T09:00:37-07:00"
+  duration: PT1M21S
+"Kxn7_0K2A8Y":
+  name: "Inside Star Citizen: SAN'tALK.YāLL"
+  uploaded: "2023-06-15T14:49:17-07:00"
+  duration: PT15M53S
+"KzbqlCLNJZw":
+  name: "Star Citizen | Talkin’ Shop IAE 2955 - Greycat Industrial & Everything In-Between"
+  uploaded: "2025-11-26T07:54:01-08:00"
+  duration: PT15M39S
 "lkl7DftZR6M":
   name: "Inside Star Citizen: Personal Space | Summer 2019"
   uploaded: "2019-09-05T12:16:22-07:00"
   duration: PT7M52S
+"LL_b0ifrMiE":
+  name: "Star Citizen: IAE 2950 – Esperia / Aopoa / Banu"
+  uploaded: "2020-11-26T08:00:11-08:00"
+  duration: PT1M3S
+"LODrpwBoZe4":
+  name: "IAE 2952: Part 9"
+  uploaded: "2022-11-26T07:59:09-08:00"
+  duration: PT2M18S
+"LSM8kao5Q6k":
+  name: "Star Citizen Live: Invictus All-Vehicles Roundtable"
+  uploaded: "2023-05-26T11:22:48-07:00"
+  duration: PT70M46S
+"lzlNuCJ0NqE":
+  name: "Origin 300 Series . 315p explorer"
+  uploaded: "2013-07-02T14:24:32-07:00"
+  duration: PT0M55S
+"M1kaU0yNzvw":
+  name: "Star Citizen ARGO ATLS GEO Trailer | Mining Mech with Jump Pack"
+  uploaded: "2026-12-30T11:26:10-08:00"
+  duration: PT0M21S
+  picture: argo-atls-geo-trailer
+  fill: 1.281
 "m33HxJVJxeM":
   name: "Star Citizen | Combined Arms Part II: Wrath from Orbit [CryEngine]"
   uploaded: "2017-04-18T01:02:06-07:00"
   duration: PT36M25S
+"mAYojpnzcOY":
+  name: "Inside Star Citizen | Alpha 4.1.1: Mission Compossible"
+  uploaded: "2025-05-08T08:01:21-07:00"
+  duration: PT14M59S
+"mb62tLgXGyk":
+  name: "Inside Star Citizen: Driving Force | Winter 2021"
+  uploaded: "2021-03-11T15:59:04-08:00"
+  duration: PT15M7S
+"mH0TSoC8d_k":
+  name: "Star Citizen Live Interview: Vehicle Concept Team"
+  uploaded: "2025-03-06T10:45:03-08:00"
+  duration: PT62M0S
 "Mjc9vKd4NfU":
   name: "Star Citizen Live: The 890 Jump"
   uploaded: "2019-08-23T11:12:37-07:00"
@@ -251,6 +891,32 @@
   name: "Star Citizen: In Motion [4K Time Lapse Cinematic]"
   uploaded: "2020-11-30T05:02:06-08:00"
   duration: PT8M4S
+"MUb4Zbgb2iw":
+  name: "Inside Star Citizen: Get Furious"
+  uploaded: "2023-05-18T11:12:37-07:00"
+  duration: PT12M28S
+"mUBTTVgG3_k":
+  name: "Anvil Legionnaire: Boarding Perfected | Star Citizen Lore"
+  uploaded: "2023-04-29T13:34:30-07:00"
+  duration: PT13M13S
+"MVoVK3whYU8":
+  name: "Star Citizen Hornet Ghost Mk II and Hornet Tracker Mk II Trailer | Anvil"
+  uploaded: "2026-12-30T11:24:37-08:00"
+  duration: PT0M19S
+  picture: anvil-hornet-ghost-tracker-mk-ii-trailer
+  fill: 1.281
+"MVtl2ErwpxI":
+  name: "Inside Star Citizen: A Centurion Among Us | Summer 2022"
+  uploaded: "2022-07-28T12:31:09-07:00"
+  duration: PT11M2S
+"n1Fjctpk2qU":
+  name: "Inside Star Citizen: Finding the North Star | Fall 2022"
+  uploaded: "2022-12-01T13:47:19-08:00"
+  duration: PT12M28S
+"n2Dz3EqtnT8":
+  name: "Star Citizen | The Story of the Esperia Talon"
+  uploaded: "2020-08-19T13:00:13-07:00"
+  duration: PT8M20S
 "n3BTp2I1mJk":
   name: "ATV Ship Shape: RSI Constellation Andromeda"
   uploaded: "2015-11-25T03:21:55-08:00"
@@ -263,6 +929,42 @@
   name: "Star Citizen: Alpha 3.1 - MISC Razor"
   uploaded: "2018-03-23T16:17:16-07:00"
   duration: PT1M50S
+"NbStthUM4uw":
+  name: "Star Citizen Aegis Sabre Peregrine Walkaround | Racing Ship Tour"
+  uploaded: "2026-12-30T12:29:07-08:00"
+  duration: PT1M12S
+  picture: aegis-sabre-peregrine-walkaround
+  fill: 1.2
+"NGzDI2wUqf0":
+  name: "Star Citizen: Around the Verse - Hurricane & Character Customization"
+  uploaded: "2017-03-02T15:32:53-08:00"
+  duration: PT51M35S
+"NhC7034uTys":
+  name: "Star Citizen Aegis Sabre Peregrine Trailer | Fastest Sabre Racing Ship"
+  uploaded: "2026-12-30T11:22:32-08:00"
+  duration: PT0M10S
+  picture: aegis-sabre-peregrine-trailer
+  fill: 1.281
+"ni-Xj71Zmuo":
+  name: "Whitley’s Guide 2951 IAE Special – Part 4"
+  uploaded: "2021-11-27T08:00:15-08:00"
+  duration: PT4M7S
+"NQAFU1eP5ys":
+  name: "Star Citizen: Constellation Taurus"
+  uploaded: "2021-08-06T14:01:46-07:00"
+  duration: PT0M55S
+"nQiSzl9YMWg":
+  name: "Star Citizen | Galactic Gear: Anvil Liberator"
+  uploaded: "2026-11-15T08:00:53-08:00"
+  duration: PT8M18S
+"NYQKyhXii2Y":
+  name: "Star Citizen: ARGO M.O.L.E."
+  uploaded: "2019-12-21T14:56:05-08:00"
+  duration: PT0M47S
+"o2FNBi90l9Q":
+  name: "Star Citizen: IAE 2950 – The All New Nomad"
+  uploaded: "2020-11-21T11:34:38-08:00"
+  duration: PT3M8S
 "o5GlmFJVj5Y":
   name: "Star Citizen | Galactic Historian: The Real Story of Tumbril"
   uploaded: "2019-11-20T12:45:00-08:00"
@@ -271,6 +973,18 @@
   name: "Star Citizen: Banu Defender"
   uploaded: "2019-10-11T06:40:58-07:00"
   duration: PT2M35S
+"obYyuAmYNhA":
+  name: "Star Citizen | Greycat MFC"
+  uploaded: "2026-12-27T09:01:22-08:00"
+  duration: PT0M14S
+"ODDREvwE_g8":
+  name: "Star Citizen: Reverse the Verse LIVE - Argo SRV"
+  uploaded: "2019-02-22T14:04:16-08:00"
+  duration: PT39M38S
+"oGJu4e5olFE":
+  name: "Humanity's Legendary Space Fighter | Star Citizen Lore"
+  uploaded: "2024-09-25T13:00:31-07:00"
+  duration: PT47M32S
 "olxI7X7eac8":
   name: "Star Citizen: Meet the Consolidated Outland Pioneer"
   uploaded: "2017-10-27T12:03:51-07:00"
@@ -279,10 +993,30 @@
   name: "Star Citizen: Esperia Prowler"
   uploaded: "2020-04-29T08:26:02-07:00"
   duration: PT0M51S
+"oPO7lm84LWc":
+  name: "Star Citizen: IAE 2950 – Roberts Space Industries"
+  uploaded: "2020-11-28T08:00:01-08:00"
+  duration: PT2M9S
+"OsA8rglWoEU":
+  name: "10 for the Developers: Episode 06"
+  uploaded: "2016-02-22T14:57:03-08:00"
+  duration: PT52M23S
+"oulQmbwN87M":
+  name: "Star Citizen | Behind the Ships: Gatac Tyilui"
+  uploaded: "2026-06-17T09:42:25-07:00"
+  duration: PT6M7S
 "oVfcX7RYTOQ":
   name: "Star Citizen: Anniversary 2948 - Origin Jumpworks"
   uploaded: "2018-11-25T08:01:53-08:00"
   duration: PT11M11S
+"OvIuzXmkTDY":
+  name: "Origin 300 Series . 325a Interdictor"
+  uploaded: "2013-07-02T14:24:40-07:00"
+  duration: PT0M53S
+"OY7KAo5cIlg":
+  name: "Star Citizen Live | DefenseCon Showcase"
+  uploaded: "2026-05-15T12:56:08-07:00"
+  duration: PT93M59S
 "oZHQYws8MNo":
   name: "ATV Ship Shape: Anvil Crucible"
   uploaded: "2015-11-19T11:31:52-08:00"
@@ -291,14 +1025,60 @@
   name: "Star Citizen: Origin Jumpworks - 600i Touring"
   uploaded: "2018-12-20T10:53:55-08:00"
   duration: PT0M37S
+"P7e04locdHs":
+  name: "MISC Reliant: The Verse's Strangest Hybrid Ship | Star Citizen Lore"
+  uploaded: "2024-01-12T13:00:13-08:00"
+  duration: PT10M32S
+"P9eb-mNg0qc":
+  name: "Inside Star Citizen: Gatac's Back"
+  uploaded: "2023-11-16T14:58:50-08:00"
+  duration: PT22M52S
+"PF8V2NH3g1Y":
+  name: "Inside Star Citizen: Enter Perseus | Fall 2020"
+  uploaded: "2020-12-03T12:02:56-08:00"
+  duration: PT7M46S
+"PfB228kYlhI":
+  name: "Star Citizen: IAE 2950 - Anvil Aerospace"
+  uploaded: "2020-11-22T08:00:08-08:00"
+  duration: PT1M8S
+"PfXB5jnGXBQ":
+  name: "CitizenCon 2948 - Keynote"
+  uploaded: "2018-10-13T01:22:59-07:00"
+  duration: PT100M23S
+"piM7AK-kxQ4":
+  name: "Star Citizen | Behind the Ships: Kruger S-65 Stingray"
+  uploaded: "2026-08-26T11:32:38-07:00"
+  duration: PT6M42S
 "pJR2SuLmjks":
   name: "Star Citizen: Alpha 3.1 - Tumbril Cyclone"
   uploaded: "2018-03-23T16:17:40-07:00"
   duration: PT0M52S
+"PPBaqI6_B-4":
+  name: "Around the Verse: Episode 2.36"
+  uploaded: "2016-06-16T11:45:32-07:00"
+  duration: PT35M29S
+"PpUnRqOsQUM":
+  name: "Star Citizen: Anvil Aerospace - Arrow"
+  uploaded: "2018-11-23T09:48:17-08:00"
+  duration: PT0M59S
+"pQxnN4MiTig":
+  name: "Star Citizen: Mirai Guardian"
+  uploaded: "2024-12-19T21:19:50-08:00"
+  duration: PT1M21S
 "pRMCI-d1rUc":
   name: "Star Citizen: Drake Caterpillar Update"
   uploaded: "2016-06-17T17:20:49-07:00"
   duration: PT1M3S
+"pXR55lxmEVg":
+  name: "STAR CITIZEN: CitizenCon 2947 - The Consolidated Outland Pioneer"
+  uploaded: "2017-10-27T15:14:07-07:00"
+  duration: PT47M59S
+"pzbJXCgvAGI":
+  name: "Star Citizen ARGO MPUV Tractor Walkaround | Tractor Beam Ship Tour"
+  uploaded: "2026-12-30T12:29:44-08:00"
+  duration: PT0M48S
+  picture: argo-mpuv-tractor-walkaround
+  fill: 1.2
 "pzhzH2CnvLA":
   name: "Around the Verse: Episode 1.55 (2015.07.30)"
   uploaded: "2015-07-30T11:59:51-07:00"
@@ -311,6 +1091,18 @@
   name: "Live to Your Own Beat: The Drake Cutlass Commercial"
   uploaded: "2014-10-10T21:05:17-07:00"
   duration: PT2M31S
+"QGMxGdzYVY8":
+  name: "Star Citizen: Origin 100 Series"
+  uploaded: "2020-10-08T12:03:37-07:00"
+  duration: PT0M49S
+"QIM82FpaxIA":
+  name: "Star Citizen | Behind the Ships: Drake Clipper"
+  uploaded: "2025-11-22T07:48:39-08:00"
+  duration: PT8M16S
+"qmfMWzm4KXY":
+  name: "Star Citizen: Mirai Fury LX - Driven by Real Racers"
+  uploaded: "2023-09-19T15:35:19-07:00"
+  duration: PT1M46S
 "Qoa38oaosW4":
   name: "Star Citizen: Meet the Drake Dragonfly"
   uploaded: "2017-09-05T10:51:27-07:00"
@@ -319,18 +1111,68 @@
   name: "Star Citizen: IAE 2950 – Aegis Dynamics"
   uploaded: "2020-11-21T08:00:37-08:00"
   duration: PT0M59S
+"Qrb-StrkUqk":
+  name: "Star Citizen: Consolidated Outland HoverQuad"
+  uploaded: "2022-02-10T08:00:35-08:00"
+  duration: PT0M54S
+"quC7Va6ZrkQ":
+  name: "CitizenCon 2954: Beyond Pyro"
+  uploaded: "2024-10-23T12:13:33-07:00"
+  duration: PT37M49S
+"qwOih2JMvIo":
+  name: "Star Citizen: Reverse the Verse LIVE - Refueling, Repairing & Rearming"
+  uploaded: "2018-02-23T11:41:43-08:00"
+  duration: PT58M31S
+"qx7iwS0mfJc":
+  name: "Inside Star Citizen: Welcome to Invictus | Spring 2020"
+  uploaded: "2020-05-21T13:50:22-07:00"
+  duration: PT10M24S
 "qzFcpQTEVAk":
   name: "Star Citizen Alpha 2.3: Meet the Starfarer"
   uploaded: "2016-03-26T00:15:35-07:00"
   duration: PT4M7S
+"qzJooyFlSKc":
+  name: "Star Citizen: Reverse the Verse LIVE - A Wild Vulture Appears!"
+  uploaded: "2018-06-15T11:01:15-07:00"
+  duration: PT57M31S
 "r-ftltdh0i8":
   name: "Why \"Combined Arms\" won't be continuing"
   uploaded: "2017-11-03T14:56:14-07:00"
   duration: PT2M34S
+"r4bH7_75uSY":
+  name: "Star Citizen Tumbril Storm AA Walkaround | Anti-Aircraft Tank Tour"
+  uploaded: "2026-12-30T12:28:41-08:00"
+  duration: PT0M53S
+  picture: tumbril-storm-aa-walkaround
+  fill: 1.2
+"R97aCFJmPSQ":
+  name: "Star Citizen Live: Ship Showdown Q&A"
+  uploaded: "2025-08-21T11:35:55-07:00"
+  duration: PT88M5S
+"rjiq3XLOXag":
+  name: "Star Citizen | Introducing the Kruger L-21 Wolf"
+  uploaded: "2025-08-14T09:00:49-07:00"
+  duration: PT1M32S
+"RJUMsq_Bdt0":
+  name: "CitizenCon 2953: Destination Adventure"
+  uploaded: "2023-10-26T11:35:01-07:00"
+  duration: PT37M0S
+"RMpwYYnQS6k":
+  name: "Star Citizen: MISC Starlancer"
+  uploaded: "2024-10-20T03:20:08-07:00"
+  duration: PT1M38S
+"Roe2OcyEZAA":
+  name: "Inside Star Citizen: One Fifty"
+  uploaded: "2023-03-30T12:34:50-07:00"
+  duration: PT22M43S
 "RQLRvB9LAlo":
   name: "Star Citizen: Around the Verse - Trouble at Drake"
   uploaded: "2017-04-06T12:07:43-07:00"
   duration: PT37M15S
+"RuDAIUv4wDE":
+  name: "Star Citizen | Introducing the MISC Fortune: A Solo Salvager"
+  uploaded: "2025-01-28T17:18:41-08:00"
+  duration: PT2M10S
 "rvKS70FDZV8":
   name: "Star Citizen: Origin 890 Jump"
   uploaded: "2019-09-06T09:20:19-07:00"
@@ -339,10 +1181,22 @@
   name: "Star Citizen: Alpha 3.2 - Anvil Hurricane"
   uploaded: "2018-06-28T15:44:35-07:00"
   duration: PT1M18S
+"RXvhBi33Vqk":
+  name: "Star Citizen: IAE 2949 - Aegis Dynamics"
+  uploaded: "2019-11-29T05:51:32-08:00"
+  duration: PT1M28S
+"s-giJ2Px3d0":
+  name: "Star Citizen: Argo ATLS"
+  uploaded: "2024-09-13T14:30:17-07:00"
+  duration: PT0M46S
 "s-RqN__m1CA":
   name: "Star Citizen - The Freelancer conceptual model review session"
   uploaded: "2012-12-07T15:25:13-08:00"
   duration: PT2M11S
+"S1kqcsXyYLk":
+  name: "Vanduul Blade: Twin Geniuses , A Playboy, & The UEE Navy | Star Citizen Lore"
+  uploaded: "2023-07-05T13:00:09-07:00"
+  duration: PT11M45S
 "S1yXxrdrfdM":
   name: "Star Citizen: Anvil Aerospace - Hawk"
   uploaded: "2018-12-20T10:49:49-08:00"
@@ -351,6 +1205,14 @@
   name: "Star Citizen Machinima - 'Black Valk Down'"
   uploaded: "2019-05-31T10:09:48-07:00"
   duration: PT7M45S
+"SAzMMvaIz1g":
+  name: "The Ship That Revolutionized Salvage: Drake Vulture | Star Citizen Lore"
+  uploaded: "2022-12-18T07:00:22-08:00"
+  duration: PT11M50S
+"selRp4K8uiQ":
+  name: "Star Citizen | Behind the Ships: MISC Fortune"
+  uploaded: "2025-01-28T08:39:17-08:00"
+  duration: PT4M20S
 "sIEeXIBVjLY":
   name: "Star Citizen: Meet the RSI Constellation Aquila"
   uploaded: "2017-08-26T04:50:38-07:00"
@@ -359,6 +1221,18 @@
   name: "RSI Polaris: UEE Militia Mobilization Initiative"
   uploaded: "2016-10-10T17:26:58-07:00"
   duration: PT2M47S
+"SmFMuQrp6yQ":
+  name: "Star Citizen | Talkin' Shop: IAE 2955 - Roberts Space Industries"
+  uploaded: "2025-11-20T07:47:00-08:00"
+  duration: PT20M34S
+"sn7A6En6ROA":
+  name: "Star Citizen: Crusader Ares Star Fighter"
+  uploaded: "2019-12-13T12:50:25-08:00"
+  duration: PT1M0S
+"SNtwvxjF4Zg":
+  name: "Star Citizen: Origin 400i"
+  uploaded: "2021-10-09T10:07:38-07:00"
+  duration: PT1M20S
 "sOPGbBY56zM":
   name: "Star Citizen: Alpha 3.2 - Aegis Eclipse"
   uploaded: "2018-06-28T15:44:35-07:00"
@@ -367,10 +1241,58 @@
   name: "Star Citizen: Around The Verse 3.7 – Austin"
   uploaded: "2016-09-15T12:04:13-07:00"
   duration: PT32M44S
+"sP1nEGmhhcs":
+  name: "Star Citizen Tumbril Storm AA Trailer | Anti-Aircraft Missile Tank"
+  uploaded: "2026-12-30T11:30:21-08:00"
+  duration: PT0M13S
+  picture: tumbril-storm-aa-trailer
+  fill: 1.281
+"SPXJNcLABHE":
+  name: "Star Citizen | Behind the Ships: Gatac Hyūn"
+  uploaded: "2026-11-21T08:00:52-08:00"
+  duration: PT5M45S
+"sr6_sIg8LA0":
+  name: "Inside Star Citizen: Sprin’tok.yāi"
+  uploaded: "2023-10-05T12:47:08-07:00"
+  duration: PT13M49S
+"SsOtI2dtvBc":
+  name: "Inside Star Citizen | Alpha 4.8 Patch Report"
+  uploaded: "2026-05-07T07:58:11-07:00"
+  duration: PT10M3S
+"STwVI6_xWqc":
+  name: "Star Citizen: Around the Verse - Building Solar Systems & Nox Preview"
+  uploaded: "2017-06-22T16:57:43-07:00"
+  duration: PT40M25S
 "Sz08I1L1SgQ":
   name: "The Next Great Starship LIVE Finale"
   uploaded: "2014-06-07T16:10:45-07:00"
   duration: PT67M47S
+"SzMHlkiv4DQ":
+  name: "Star Citizen | Introducing the RSI Aurora Mk II"
+  uploaded: "2026-03-24T08:52:30-07:00"
+  duration: PT2M0S
+"t0Tw8fhqlLM":
+  name: "Star Citizen Anvil C8R Pisces Trailer | Medical Rescue Ship"
+  uploaded: "2026-12-30T11:23:25-08:00"
+  duration: PT0M14S
+  picture: anvil-c8r-pisces-trailer
+  fill: 1.281
+"t6qh1mjaPAU":
+  name: "Star Citizen: Meet the RSI Ursa Rover"
+  uploaded: "2017-08-24T04:09:58-07:00"
+  duration: PT1M1S
+"tA_WeaJbqmg":
+  name: "Star Citizen | Behind the Ships: Origin M60"
+  uploaded: "2026-12-16T09:00:16-08:00"
+  duration: PT4M36S
+"taA9h_A-2mY":
+  name: "Inside Star Citizen: Star Kart Racing | Summer 2022"
+  uploaded: "2022-08-04T13:28:22-07:00"
+  duration: PT8M6S
+"TamoB9ubodE":
+  name: "Star Citizen: Crusader Hercules Starlifter"
+  uploaded: "2021-05-25T09:04:08-07:00"
+  duration: PT1M5S
 "TcVPdtSfeuo":
   name: "Humble | Star Citizen"
   uploaded: "2018-09-02T14:07:33-07:00"
@@ -379,6 +1301,40 @@
   name: "Introducing the Drake Buccaneer"
   uploaded: "2019-03-03T20:14:48-08:00"
   duration: PT2M14S
+"TIvtuGU2o7g":
+  name: "Star Citizen Anvil Auxilia Trailer | HM6 Medical and Crafting Vehicle"
+  uploaded: "2026-12-30T11:23:42-08:00"
+  duration: PT0M23S
+  picture: anvil-hm6-auxilia-trailer
+  fill: 1.281
+"to1kDbR4L4I":
+  name: "Star Citizen: Drake Interplanetary - Kraken 2948"
+  uploaded: "2018-10-10T12:09:02-07:00"
+  duration: PT2M43S
+"tPa8KIgSh3Y":
+  name: "Squadron 42: Around the Verse - Scanners Aglow, Torpedoes in Tow"
+  uploaded: "2018-05-31T12:29:03-07:00"
+  duration: PT26M57S
+"tpVzJiarjvc":
+  name: "Squadron 42: Around the Verse - Holiday Special 2017"
+  uploaded: "2017-12-22T19:58:33-08:00"
+  duration: PT132M42S
+"tqZ4jwhJs7o":
+  name: "Star Citizen | Behind the Ships: RSI Perseus"
+  uploaded: "2025-11-19T14:24:49-08:00"
+  duration: PT9M42S
+"tR8MHGFum7E":
+  name: "Star Citizen Live: All-Vehicles Q&A"
+  uploaded: "2022-08-19T10:46:36-07:00"
+  duration: PT64M22S
+"tSJF-E_V0yw":
+  name: "Star Citizen | Drake Marauder - IAE 2956 Day 5"
+  uploaded: "2026-11-17T12:01:14-08:00"
+  duration: PT0M20S
+"TsMvQtRtLfw":
+  name: "Inside Star Citizen | Alpha 4.7 Patch Report"
+  uploaded: "2026-03-19T08:59:13-07:00"
+  duration: PT8M5S
 "tTbVy5vxUE8":
   name: "Inside Star Citizen: Can You Banu? | 3.5 Ep.2"
   uploaded: "2019-05-02T12:25:00-07:00"
@@ -387,22 +1343,60 @@
   name: "Star Citizen | Alpha 5.0: New Horizons"
   uploaded: "2026-12-22T08:00:17-08:00"
   duration: PT4M21S
+"tTP2lPWNNdE":
+  name: "Previewing the MISC Prospector"
+  uploaded: "2017-02-17T10:08:05-08:00"
+  duration: PT1M42S
+"TUgbW4UuFgI":
+  name: "Star Citizen Anvil C8R Pisces Walkaround | Medical Ship Tour"
+  uploaded: "2026-12-30T12:29:20-08:00"
+  duration: PT0M30S
+  picture: anvil-c8r-pisces-walkaround
+  fill: 1.2
+"tyiTOAqHoCA":
+  name: "Anvil F7 MkII - Rise Above"
+  uploaded: "2024-03-15T06:59:55-07:00"
+  duration: PT1M15S
 "tYQCtaP54qQ":
   name: "Star Citizen: Galactic Tour Aegis Ships"
   uploaded: "2016-11-25T14:28:24-08:00"
   duration: PT1M36S
+"u4r2golEmyw":
+  name: "CitizenCon 2952: Talking Ship"
+  uploaded: "2022-10-08T10:50:22-07:00"
+  duration: PT18M49S
 "uFGfDDlAsUc":
   name: "Inside Star Citizen: 890 Reasons | 3.5 Ep. 4"
   uploaded: "2019-05-16T12:00:09-07:00"
   duration: PT10M35S
+"UGRKdRcSk74":
+  name: "Inside Star Citizen: Pack Mule | Spring 2022"
+  uploaded: "2022-05-26T13:11:29-07:00"
+  duration: PT8M3S
+"ui921Uom_PY":
+  name: "Star Citizen | Introducing the RSI Perseus"
+  uploaded: "2025-11-20T07:59:22-08:00"
+  duration: PT3M41S
 "uI_iI4vpQnA":
   name: "Star Citizen: Eviction [DOOM style cinematic]"
   uploaded: "2019-01-29T03:58:34-08:00"
   duration: PT3M25S
+"uJAxvz8kdpQ":
+  name: "Star Citizen: Greycat ROC Dual Seat"
+  uploaded: "2021-04-22T12:05:47-07:00"
+  duration: PT0M42S
+"uKcCqzHbDmY":
+  name: "Star Citizen: Calling All Devs - Idris and Multicrew"
+  uploaded: "2020-03-27T12:00:45-07:00"
+  duration: PT24M10S
 "uRvyW9o4sp0":
   name: "Letters From Vega - Part 1 [Star Citizen Machinima]"
   uploaded: "2018-03-13T06:42:47-07:00"
   duration: PT15M40S
+"UsxZ_9eDsUQ":
+  name: "Star Citizen: Crusader A1 Spirit - Forge a Safer Future"
+  uploaded: "2023-10-19T15:05:37-07:00"
+  duration: PT1M4S
 "UvDs7RDKCag":
   name: "Introducing the 2944 Aurora"
   uploaded: "2013-10-13T02:24:21-07:00"
@@ -416,10 +1410,30 @@
   name: "Star Citizen - Retaliator Greyboxing Report"
   uploaded: "2014-09-26T09:24:24-07:00"
   duration: PT3M11S
+"V0AEp9vhgx0":
+  name: "Inside Star Citizen: Idris Attack | Winter 2020"
+  uploaded: "2020-03-05T13:28:48-08:00"
+  duration: PT12M1S
+"va1XZbkCOBA":
+  name: "Star Citizen: IAE 2949 – Roberts Space Industries"
+  uploaded: "2019-11-25T08:19:20-08:00"
+  duration: PT2M29S
 "VcEsq9k9UAQ":
   name: "Star Citizen: Alpha 3.2 - Vanduul Blade"
   uploaded: "2018-06-28T15:44:35-07:00"
   duration: PT1M28S
+"VF_iW8j3Lp0":
+  name: "Inside Star Citizen: Spartan Warrior | Fall 2021"
+  uploaded: "2021-11-18T12:04:50-08:00"
+  duration: PT9M48S
+"VGEwCHu8Wa8":
+  name: "Star Citizen: Anniversary 2948 - Anvil Aerospace"
+  uploaded: "2018-11-23T11:03:09-08:00"
+  duration: PT14M11S
+"vJP9PWVljR8":
+  name: "Star Citizen | Introducing Drake Golem: For the Workers"
+  uploaded: "2025-03-27T12:29:41-07:00"
+  duration: PT1M37S
 "vKvI_eDpOgg":
   name: "Introducing Inside Star Citizen | 3.5 Ep. 1"
   uploaded: "2019-04-25T13:04:33-07:00"
@@ -433,6 +1447,34 @@
   name: "Star Citizen Alpha 3.0 | Time-lapse reel"
   uploaded: "2017-11-25T15:01:27-08:00"
   duration: PT3M16S
+"vrZKHoMlOlA":
+  name: "Ships That Saved Shipping: Hull Series | Star Citizen Lore"
+  uploaded: "2022-12-15T07:00:29-08:00"
+  duration: PT10M2S
+"Vs3qmjNT_7k":
+  name: "Star Citizen: C1 Spirit - One Ship, Endless Possibilities"
+  uploaded: "2023-11-19T07:59:55-08:00"
+  duration: PT1M13S
+"vSg8eNvLqCo":
+  name: "Vanduul Scythe Redesigned with PBR"
+  uploaded: "2014-02-13T16:07:55-08:00"
+  duration: PT2M24S
+  jpg: true
+"vtGNTL1A7Nc":
+  name: "Star Citizen | Behind the Ships: RSI Aurora Mk II"
+  uploaded: "2026-03-25T10:03:48-07:00"
+  duration: PT9M7S
+"VUy7A3jFMnk":
+  name: "Star Citizen Esperia Prowler Utility Trailer | Tevarin Stealth Cargo Ship"
+  uploaded: "2026-12-30T11:26:43-08:00"
+  duration: PT0M21S
+  picture: esperia-prowler-utility-trailer
+  fill: 2.4
+  shift: 10.0%
+"Vvimc3d3d_I":
+  name: "Star Citizen: The IAE Show Episode 2"
+  uploaded: "2024-11-24T08:00:09-08:00"
+  duration: PT18M10S
 "vYC80Y3mPWw":
   name: "277 shades of Star Citizen"
   uploaded: "2019-02-10T13:18:29-08:00"
@@ -441,22 +1483,82 @@
   name: "Star Citizen: Around the Verse - Reclamation Now"
   uploaded: "2018-03-15T12:12:36-07:00"
   duration: PT36M36S
+"wGN_kUF8cAw":
+  name: "Star Citizen Live | Lots of Ship Talk"
+  uploaded: "2025-11-27T09:55:04-08:00"
+  duration: PT111M32S
+"whpBNeYsJQA":
+  name: "Star Citizen | Behind the Ships: Grey’s Market Basher"
+  uploaded: "2026-07-15T19:32:56-07:00"
+  duration: PT8M24S
+"wInMHkzkEIc":
+  name: "Star Citizen: Around the Verse - Pirate Swarm"
+  uploaded: "2017-01-19T12:07:03-08:00"
+  duration: PT19M54S
+"wjevxbGRi24":
+  name: "Aegis Hammerhead: Face Of A New Navy | Star Citizen Lore"
+  uploaded: "2023-06-07T13:00:11-07:00"
+  duration: PT22M12S
+"WOFwUsmEZ4E":
+  name: "Whitley’s Guide 2951 IAE Special – Part 3"
+  uploaded: "2021-11-23T08:00:09-08:00"
+  duration: PT3M46S
+"WpgUuGunU0o":
+  name: "Squadron 42 - Full Cinematic Trailer"
+  uploaded: "2012-10-15T19:42:59-07:00"
+  duration: PT5M10S
 "WqENl_KkIVY":
   name: "Star Citizen: MISC Prospector Ship Commercial"
   uploaded: "2018-09-08T07:25:53-07:00"
   duration: PT1M57S
+"WqFZzjhOJzI":
+  name: "Star Citizen | RSI Skylark: IAE 2956 Day 1"
+  uploaded: "2026-11-13T12:00:26-08:00"
+  duration: PT0M25S
+"wSvx94GtAew":
+  name: "Star Citizen:  The Long Haul - MISC Hull C"
+  uploaded: "2023-09-19T15:38:03-07:00"
+  duration: PT1M52S
+"x-wK7-V1tDE":
+  name: "RSI Polaris: Power Personified | Star Citizen Lore"
+  uploaded: "2023-05-27T13:00:07-07:00"
+  duration: PT17M8S
+"X2OFObiypT4":
+  name: "Star Citizen | The Idris Is Here"
+  uploaded: "2025-05-14T09:00:48-07:00"
+  duration: PT1M44S
 "X3g8aBnBiwE":
   name: "Happy Hour Gamedev: Javelin Basketball"
   uploaded: "2017-03-24T13:43:22-07:00"
   duration: PT60M39S
+"X5ye_kmtgfk":
+  name: "Star Citizen | Introducing the MISC Starlite"
+  uploaded: "2026-05-18T08:59:18-07:00"
+  duration: PT1M53S
+"xAxt4JU2n98":
+  name: "Star Citizen: MISC - Reliant"
+  uploaded: "2019-03-29T10:35:16-07:00"
+  duration: PT1M0S
 "xeXtMPMMVfY":
   name: "pe_29470505_foraiii_tl-confiscated.spc"
   uploaded: "2017-05-15T15:24:01-07:00"
   duration: PT0M54S
+"Xh35kuWo0a4":
+  name: "Star Citizen | Behind the Ships: Gatac Railen"
+  uploaded: "2026-06-11T08:10:23-07:00"
+  duration: PT8M13S
+"xhv_SLk7kZo":
+  name: "Star Citizen | Behind the Ships: Drake Golem"
+  uploaded: "2025-03-25T08:01:15-07:00"
+  duration: PT3M37S
 "Xj0CHMYDIZg":
   name: "An Architect Reviews the 890J Super Yacht - Star Citizen"
   uploaded: "2019-08-30T18:30:17-07:00"
   duration: PT34M47S
+"XjB_DvVQAPg":
+  name: "Star Citizen: ATV Anniversary Special - Aegis Dynamics & Hammerhead Reveal"
+  uploaded: "2017-11-25T11:58:27-08:00"
+  duration: PT44M33S
 "Xl9Oi_Tm8ds":
   name: "Star Citizen | Hardspace #6 (2019) | Cinematic Series"
   uploaded: "2019-06-20T10:27:42-07:00"
@@ -465,26 +1567,126 @@
   name: "Star Citizen: MISC - Freelancer"
   uploaded: "2018-12-20T10:53:24-08:00"
   duration: PT0M45S
+"xP4SKNOyCYE":
+  name: "Star Citizen | Introducing the MISC Starlancer TAC: Built For Battle"
+  uploaded: "2025-05-19T09:01:45-07:00"
+  duration: PT1M42S
+"XspOuBBVlaw":
+  name: "Star Citizen | Galactic Gear: RSI Galaxy"
+  uploaded: "2026-11-13T08:00:12-08:00"
+  duration: PT7M9S
 "y6sXlLIW_jI":
   name: "Star Citizen | Combined Arms Part I: The Fleet Arrives [CryEngine]"
   uploaded: "2016-12-15T03:55:05-08:00"
   duration: PT14M19S
+"y95K1h9Jz94":
+  name: "Star Citizen | Behind the Ships: Greycat MDC"
+  uploaded: "2025-11-26T07:58:58-08:00"
+  duration: PT5M41S
 "yi7OMugknAw":
   name: "Star Citizen: The Ships of 2.6"
   uploaded: "2016-11-18T15:59:11-08:00"
   duration: PT9M25S
+"YjjKjlFalFw":
+  name: "Star Citizen RSI Aurora Mk I SE Trailer | Special Edition Starter Ship"
+  uploaded: "2026-12-30T11:30:29-08:00"
+  duration: PT0M26S
+  picture: rsi-aurora-mk-i-se-trailer
+  fill: 1.281
+"YlCsuz6kwAk":
+  name: "Star Citizen: Around the Verse 3.1 – LA"
+  uploaded: "2016-07-28T14:59:06-07:00"
+  duration: PT19M53S
+"ymJbGOpYDPk":
+  name: "Inside Star Citizen: Shipping Out"
+  uploaded: "2023-12-14T14:22:33-08:00"
+  duration: PT16M21S
+"YSrbOooZrxA":
+  name: "Crusader Spirit: Passion Project to Backbone | Star Citizen Lore"
+  uploaded: "2023-11-16T11:00:24-08:00"
+  duration: PT12M52S
+"YtaFSD9lPyo":
+  name: "Star Citizen: Greycat ROC"
+  uploaded: "2020-08-05T11:00:58-07:00"
+  duration: PT1M23S
+"YtbvV8FrtvY":
+  name: "Inside Star Citizen: Firebird Is The Word"
+  uploaded: "2024-05-16T08:00:26-07:00"
+  duration: PT12M33S
 "YTBzrUwB6Qo":
   name: "300 Series Commercial - Director's Cut"
   uploaded: "2013-07-01T14:20:24-07:00"
   duration: PT2M48S
+"yUUiA1h9hNU":
+  name: "Star Citizen: Ship Shape - The Mercury Star Runner"
+  uploaded: "2018-08-24T09:12:51-07:00"
+  duration: PT7M56S
+"YY60Ia4BJvQ":
+  name: "Inside Star Citizen: A Fresh Start | Summer 2020"
+  uploaded: "2020-09-10T13:25:09-07:00"
+  duration: PT8M3S
+"YYeBhPvhybk":
+  name: "Star Citizen: Galactic Tour Origin Ships"
+  uploaded: "2016-11-23T14:16:55-08:00"
+  duration: PT1M44S
+"z0rjaxR0ufg":
+  name: "Star Citizen | Behind the Ships: Kruger L-21 Wolf"
+  uploaded: "2025-08-11T10:42:20-07:00"
+  duration: PT4M22S
+"Z1F4d-0tJN0":
+  name: "Star Citizen ARGO MPUV Tractor Trailer | Tractor Beam Cargo Ship"
+  uploaded: "2026-12-30T11:26:28-08:00"
+  duration: PT0M20S
+  picture: argo-mpuv-tractor-trailer
+  fill: 1.281
+"Z7HTAsHf6w4":
+  name: "Star Citizen | Behind the Ships: Drake Golem OX"
+  uploaded: "2025-11-22T07:52:36-08:00"
+  duration: PT4M24S
+"zAS9RLqdweY":
+  name: "Inside Star Citizen: A Cut Above | Fall 2022"
+  uploaded: "2022-11-17T15:02:08-08:00"
+  duration: PT21M22S
 "zG-82TakEqk":
   name: "Roberts Space Industries Constellation Commercial"
   uploaded: "2014-08-15T13:44:18-07:00"
   duration: PT3M38S
+"zHYhi7se4F8":
+  name: "Inside Star Citizen: Alpha 3.24.2 - Zeus and MFDs"
+  uploaded: "2024-09-12T08:01:06-07:00"
+  duration: PT18M27S
+"ZJPWyUwk-eg":
+  name: "Star Citizen: The IAE Show Episode 1"
+  uploaded: "2024-11-22T08:02:39-08:00"
+  duration: PT17M45S
+"zLKITAHORdY":
+  name: "Inside Star Citizen: Flight of the Talon | Fall 2020"
+  uploaded: "2020-12-10T12:27:02-08:00"
+  duration: PT13M13S
+"zNL_FgoTrjA":
+  name: "Star Citizen | Behind the Ships: RSI Constellation Mk V Centaurus"
+  uploaded: "2026-10-14T09:11:53-07:00"
+  duration: PT13M57S
 "ZnMdQXl0vyg":
   name: "Star Citizen: Meet the Sabre Raven"
   uploaded: "2017-10-27T09:03:07-07:00"
   duration: PT2M43S
+"ZNV-Y5hauZ0":
+  name: "Star Citizen: Around the Verse 3.2 - UK"
+  uploaded: "2016-08-04T16:05:15-07:00"
+  duration: PT34M22S
+"ZnwVOvyVQH8":
+  name: "Inside Star Citizen: Year In Review | Fall 2021"
+  uploaded: "2021-12-16T15:04:38-08:00"
+  duration: PT18M4S
+"zPSX_K8UyQk":
+  name: "Star Citizen: Drake Cutlass Steel"
+  uploaded: "2021-12-22T08:59:24-08:00"
+  duration: PT0M41S
+"ZQV3HnBS9Jg":
+  name: "Drake Corsair: Sail the Stars ASMR"
+  uploaded: "2022-11-18T08:10:06-08:00"
+  duration: PT5M42S
 "ZtXSxvDejIg":
   name: "Star Citizen: Invictus Launch Week 2950 - Be Inspired"
   uploaded: "2020-05-22T15:23:45-07:00"
@@ -493,6 +1695,12 @@
   name: "180228 RTVFX Idris destruction demo1"
   uploaded: "2018-02-28T04:22:58-08:00"
   duration: PT1M59S
+"134442911":
+  name: "Star Citizen - Merlin in Flight"
+  uploaded: "2015-07-24"
+  duration: PT1M20S
+  vimeo: true
+  still: "https://i.vimeocdn.com/video/527943841-3926d66bd50fba1bebc220f85f6f54bc071886b73e1557141f47bea0bdc969b9-d_640?region=us"
 "120215201":
   name: "RSI Orion Mining Platform Concept"
   uploaded: "2015-02-20"

@@ -2,6 +2,7 @@
 layout: page
 ---
 {%- assign says = page.words -%}
+{{ content }}
 {% include opening.html headline=says.headline enlist=says.enlist about=says.about %}
 {% capture words %}
 <h2 class="t2 center"><strong>{{ says.game.heading }}</strong></h2>

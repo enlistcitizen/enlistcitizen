@@ -37,7 +37,26 @@
       "mainEntityOfPage": "{{ address }}",
       "author": { "@id": "{{ club }}" },
       "publisher": { "@id": "{{ club }}" },
-      "about": { "@type": "Thing", "name": "Star Citizen" }
+      {% if page.url == "/star-citizen-ship-sales-timeline/" %}
+      {% assign ships = site.pages | where: "layout", "ship" | sort: "first_published" %}
+      "mainEntity": {
+        "@type": "ItemList",
+        "name": {{ page.title | jsonify }},
+        "numberOfItems": {{ ships | size }},
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "itemListElement": [
+          {%- for ship in ships %}
+          { "@type": "ListItem", "position": {{ forloop.index }}, "name": {{ ship.title | jsonify }}, "url": "{{ site.url }}{{ ship.url }}" }{% unless forloop.last %},{% endunless %}
+          {%- endfor %}
+        ]
+      },
+      {% endif %}
+      "about": [
+        {% if page.layout == "ship" %}
+        { "@type": "Thing", "name": {{ page.title | jsonify }}{% if page.keywords contains "Ground Vehicles" %}, "disambiguatingDescription": "Star Citizen vehicle"{% elsif page.keywords contains "News" %}{% else %}, "disambiguatingDescription": "Star Citizen ship"{% endif %} },
+        {% endif %}
+        { "@type": "Thing", "name": "Star Citizen" }
+      ]
     }
     {% elsif page.schema == "WebPage" %}
     ,{
@@ -65,12 +84,13 @@
     {% endif %}
     {% assign parts = content | split: '" class="play ' %}
     {% for part in parts %}
-    {% assign id = part | split: '<a href="' | last | split: "/" | last | replace: "watch?v=", "" %}
+    {% assign id = part | split: '<a href="' | last | split: "/" | last | replace: "watch?v=", "" | split: "&" | first %}
     {% assign film = site.data.films[id] %}
     {% if film and forloop.last == false %}
     {% assign watch = "https://www.youtube.com/watch?v=" | append: id %}
     {% assign embed = "https://www.youtube.com/embed/" | append: id %}
     {% assign still = "https://i.ytimg.com/vi/" | append: id | append: "/hqdefault.jpg" %}
+    {% if film.picture %}{% assign still = site.url | append: "/images/" | append: film.picture | append: "-1280.webp" %}{% endif %}
     {% if film.vimeo %}
     {% assign watch = "https://vimeo.com/" | append: id %}
     {% assign embed = "https://player.vimeo.com/video/" | append: id %}

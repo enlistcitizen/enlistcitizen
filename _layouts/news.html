@@ -4,6 +4,7 @@ layout: page
 {%- assign entries = site.pages | sort: "first_published" | reverse -%}
 {%- assign last = page.news_page | times: 10 -%}
 {%- assign before = last | minus: 10 -%}
+{{ content }}
 <section class="fleet-news band wide">
   <div class="in">
     <h1 class="hidden">{{ page.title }}</h1>
@@ -38,6 +39,7 @@ layout: page
       {% if entry.first_published and forloop.index > before %}
       {% unless forloop.index > last %}
       {% assign picture = entry.second_picture | default: entry.picture %}
+      {% assign alt = entry.picture_alt | default: "" %}
       {% assign shape = site.data.pictures[picture] %}
       {% comment %} A picture fills its frame, so a flat one is drawn wider than the frame {% endcomment %}
       {% assign ratio = shape.width | times: 1.0 | divided_by: shape.height %}
@@ -52,7 +54,7 @@ layout: page
       {% assign place = forloop.index | minus: before %}
       {% if place == 1 %}{% assign load = "first" %}{% elsif place < 4 %}{% assign load = "now" %}{% else %}{% assign load = "late" %}{% endif %}
       <li{% if entry.news_size %} class="{{ entry.news_size }}"{% endif %} data-published="{{ entry.first_published }}" data-keywords="{{ entry.keywords | join: "|" }}" data-about="{{ entry.description | escape }}">
-        <a href="{{ entry.url }}" tabindex="-1" aria-hidden="true">{% include picture.html name=picture sizes=sizes load=load %}</a>
+        <a href="{{ entry.url }}" tabindex="-1" aria-hidden="true">{% include picture.html name=picture sizes=sizes alt=alt load=load %}</a>
         <div class="named">
           <h2 class="t2"{% if entry.lang %} lang="{{ entry.lang }}"{% endif %}{% if entry.direction %} dir="{{ entry.direction }}"{% endif %}><a href="{{ entry.url }}">{{ entry.short_title | default: entry.title }}</a></h2>
           <time datetime="{{ entry.first_published | date: "%Y-%m-%d" }}">{% include day.html of=entry.first_published short=true %}</time>
